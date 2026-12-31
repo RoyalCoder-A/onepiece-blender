@@ -1,0 +1,4 @@
+interface:
+  display_name: "One Piece Scene"
+  short_description: "Low-quality blocking scenes from shot lists"
+  default_prompt: "Use $onepiece-scene to build the low-quality scene for this chapter."

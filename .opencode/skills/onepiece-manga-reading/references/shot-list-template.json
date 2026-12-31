@@ -1,0 +1,27 @@
+{
+  "chapter": 1,
+  "source_pages": 0,
+  "shots": [
+    {
+      "id": "s01",
+      "source_page": 1,
+      "panel": "panel 1",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "Describe poses and positions in plain words.",
+      "action": "What happens during the shot.",
+      "assets": ["char_luffy", "loc_harbor"],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "char_luffy",
+      "kind": "character",
+      "best_reference": "p1, panel 2",
+      "notes": "Front view; hat visible. Back of head only on p3."
+    }
+  ]
+}

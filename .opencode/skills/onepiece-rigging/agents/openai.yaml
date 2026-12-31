@@ -1,0 +1,4 @@
+interface:
+  display_name: "One Piece Rigging"
+  short_description: "Rig messy meshes with Rigify on the remote host"
+  default_prompt: "Use $onepiece-rigging to rig the meshes in this chapter."

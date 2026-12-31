@@ -1,0 +1,4 @@
+interface:
+  display_name: "One Piece Pipeline"
+  short_description: "Chapter folders, manifest and stage gates"
+  default_prompt: "Use $onepiece-pipeline to scaffold or advance this chapter."

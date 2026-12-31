@@ -1,0 +1,4 @@
+interface:
+  display_name: "One Piece Reference Crops"
+  short_description: "Crop manga panels into mesh references"
+  default_prompt: "Use $onepiece-reference-crops to crop references for this chapter."

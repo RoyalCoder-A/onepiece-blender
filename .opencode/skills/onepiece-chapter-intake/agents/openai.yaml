@@ -1,0 +1,4 @@
+interface:
+  display_name: "One Piece Chapter Intake"
+  short_description: "Unzip a manga chapter into sorted PNG pages"
+  default_prompt: "Use $onepiece-chapter-intake to unpack this chapter's zip into PNG pages."

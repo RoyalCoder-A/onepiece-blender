@@ -1,0 +1,4 @@
+interface:
+  display_name: "One Piece Handoff"
+  short_description: "Pack frames, references and prompts for the video model"
+  default_prompt: "Use $onepiece-handoff to pack this chapter for the video model."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "One Piece Manga Reading"
+  short_description: "Read a manga chapter into notes and a shot list"
+  default_prompt: "Use $onepiece-manga-reading to read this chapter and write its shot list."

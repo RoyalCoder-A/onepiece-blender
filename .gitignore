@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+chapters/*/source/pages/
+chapters/*/renders/
+chapters/*/handoff/frames/

@@ -1,0 +1,15 @@
+{
+  "chapter": 1,
+  "references": [
+    {
+      "asset": "char_luffy",
+      "file": "char_luffy.png",
+      "source": "page-12.png",
+      "page": 12,
+      "panel": "panel 3",
+      "view": "front",
+      "box": [100, 60, 660, 920],
+      "source_size": [1200, 1600]
+    }
+  ]
+}

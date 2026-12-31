@@ -1,0 +1,4 @@
+interface:
+  display_name: "One Piece Blender Host"
+  short_description: "Run Blender 5.3.1 directly on this Mac, SSH fallback"
+  default_prompt: "Use $onepiece-blender-host to run Blender locally for this chapter."
