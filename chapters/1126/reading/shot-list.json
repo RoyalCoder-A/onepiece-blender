@@ -1,0 +1,1458 @@
+{
+  "chapter": 1126,
+  "title": "Taking Responsibility",
+  "source_pages": 16,
+  "shots": [
+    {
+      "id": "s01",
+      "source_page": 1,
+      "panel": "panel 1 (cover)",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "Horned woman seated at an outdoor counter under a striped umbrella, bowl in hands, drinking through a straw; Some (checkered kimono, hair in bun) standing right, looking at her. Soba building, barrel and trees behind.",
+      "action": "Cover image only: Yamato eats soba while Some stands watching. No story action or dialogue.",
+      "assets": [
+        "char_yamato",
+        "char_some",
+        "loc_gartel_island"
+      ],
+      "dialogue": "",
+      "uncertain": true,
+      "notes": "Cover, not a numbered story panel. Caption identifies the scene as a Kuri soba shop reporting missing girls. Formerly 'Holly' \u2014 web cover-story ID is Some."
+    },
+    {
+      "id": "s02",
+      "source_page": 3,
+      "panel": "panel 1",
+      "camera": "wide",
+      "duration_hint_s": 5,
+      "blocking": "Crowd of horn-helmeted giants fills the Sunny deck, laughing and raising barrels; a giant profile at left, a giant's horned back at right. Music notes and party SFX.",
+      "action": "Giants celebrate having re-armed and returned to Elbaf's captains, trading stories of a duel to the death.",
+      "assets": [
+        "char_giant_warrior_pirates",
+        "loc_sunny_deck",
+        "prop_booze_barrels"
+      ],
+      "dialogue": "You think a punch is enough to take down these stubborn oafs?",
+      "uncertain": false,
+      "notes": "p2 is a scanlator colour page and is excluded from story shots."
+    },
+    {
+      "id": "s03",
+      "source_page": 3,
+      "panel": "panel 2",
+      "camera": "medium",
+      "duration_hint_s": 4,
+      "blocking": "Oimo (left, light hair, flat nose) and Kashii (right, dark hair, beard) front-facing, horn helmets, laughing close to camera.",
+      "action": "They explain they went to Little Garden themselves after leaving the Straw Hats at Water 7.",
+      "assets": [
+        "char_oimo",
+        "char_kashii",
+        "char_giant_warrior_pirates"
+      ],
+      "dialogue": "We couldn't wait to see the captains again, so we went to Little Garden ourselves!!!",
+      "uncertain": false,
+      "notes": "Web ID: Oimo and Kashii explain how Dorry and Brogy returned from Little Garden. Caption: 'CATCHING UP WITH THE GIANTS!!'"
+    },
+    {
+      "id": "s04",
+      "source_page": 3,
+      "panel": "panel 3",
+      "camera": "close_up",
+      "duration_hint_s": 3,
+      "blocking": "Luffy close-up, eyes squeezed shut, mouth open, hands on a giant's belly as he is held / jostled.",
+      "action": "Luffy laughs about being curious after 100 years and says that is what happened.",
+      "assets": [
+        "char_luffy",
+        "char_giant_warrior_pirates"
+      ],
+      "dialogue": "Anyone'd be curious after 100 years!! Daha ha ha",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s05",
+      "source_page": 3,
+      "panel": "panel 4",
+      "camera": "wide",
+      "duration_hint_s": 5,
+      "blocking": "Usopp close in foreground centre (back/profile, '50' jacket, headphones, long nose); Brook silhouette left with guitar; Sanji middle blond holding a barrel; Nami at right holding a barrel up. Small Straw Hat figures in background.",
+      "action": "Usopp warns Nami that absinthe, 'the Green Fairy', is strong booze that may make her hallucinate; Nami says she is done.",
+      "assets": [
+        "char_usopp",
+        "char_brook",
+        "char_sanji",
+        "char_nami",
+        "char_robin",
+        "loc_sunny_deck",
+        "prop_booze_barrels"
+      ],
+      "dialogue": "It's called absinthe: 'The Green Fairy!' \u2026 Careful, there's a chance it'll make you hallucinate!!",
+      "uncertain": false,
+      "notes": "CORRECTED: centre figure is Usopp, not Brook (draft char_brook). Brook is the left guitar silhouette. Sanji is the blond middle figure; Robin is the dark-haired figure at right-middle."
+    },
+    {
+      "id": "s06",
+      "source_page": 3,
+      "panel": "panel 5",
+      "camera": "close_up",
+      "duration_hint_s": 3,
+      "blocking": "Nami close-up, long blonde hair, bandage-like mark near her eye, mouth open in surprise.",
+      "action": "Nami asks whether the giants are still fighting and went for new weapons.",
+      "assets": [
+        "char_nami"
+      ],
+      "dialogue": "So you're still fighting?! You went for new weapons?",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s07",
+      "source_page": 3,
+      "panel": "panel 6",
+      "camera": "close_up",
+      "duration_hint_s": 2,
+      "blocking": "Two horn-helmet giants grinning close to camera.",
+      "action": "They answer 'Of course!'",
+      "assets": [
+        "char_giant_warrior_pirates"
+      ],
+      "dialogue": "OF COURSE!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s08",
+      "source_page": 3,
+      "panel": "panel 7",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "The Sunny sailing on rough waves, small crew figures aboard, speed lines and clouds.",
+      "action": "The giants explain they were still going at it bare-handed; sometimes weapons just break.",
+      "assets": [
+        "loc_sunny_deck",
+        "prop_great_eirik"
+      ],
+      "dialogue": "When we got there, these two were still going at it bare-handed!! Sometimes weapons just break!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s09",
+      "source_page": 4,
+      "panel": "panel 1",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Giant shouting / drinking in a vertical panel, a dark bottle held up top-left, a small horned figure laughing / falling below.",
+      "action": "Party drinking continues with music SFX across the top row.",
+      "assets": [
+        "char_giant_warrior_pirates",
+        "prop_booze_barrels"
+      ],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s10",
+      "source_page": 4,
+      "panel": "panel 2",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Tall hat-wearing giant laughing with a long beard; Brook guitar silhouette leaping above; Sanji (blond) with a barrel below.",
+      "action": "Party continues; the guitar figure leaps among the giants.",
+      "assets": [
+        "char_giant_warrior_pirates",
+        "char_brook",
+        "char_sanji",
+        "prop_booze_barrels"
+      ],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": "Guitar silhouette is Brook (afro/guitar). Blond figure below is Sanji."
+    },
+    {
+      "id": "s11",
+      "source_page": 4,
+      "panel": "panel 3",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Giant with horns and a long beard holding a bone; Luffy mid-leap in the background holding a bone; long-dark-haired woman in profile at right, hand near her mouth, smiling.",
+      "action": "Giant and Luffy roughhouse with bones while the woman watches and smiles.",
+      "assets": [
+        "char_giant_warrior_pirates",
+        "char_luffy",
+        "char_robin"
+      ],
+      "dialogue": "",
+      "uncertain": true,
+      "notes": "Woman identified as Robin by visual design only; name not captioned."
+    },
+    {
+      "id": "s12",
+      "source_page": 4,
+      "panel": "panel 4",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Kuma seated on the deck railing, seen from behind/side, holding Bonney (small figure) on his lap. 'EHEHE \u2661'",
+      "action": "The figure says 'EHEHE \u2661' with a giggle SFX.",
+      "assets": [
+        "char_kuma",
+        "char_bonney",
+        "loc_sunny_deck"
+      ],
+      "dialogue": "EHEHE \u2661",
+      "uncertain": false,
+      "notes": "CORRECTED: seated figure is Kuma holding Bonney (web: Bonney sits on Kuma's lap, horizon promise). Identity from web, not captioned."
+    },
+    {
+      "id": "s13",
+      "source_page": 4,
+      "panel": "panel 5",
+      "camera": "close_up",
+      "duration_hint_s": 3,
+      "blocking": "Chopper close-up looking down, wearing his spotted/animal-print hood with ear-like flaps.",
+      "action": "Quiet reaction beat; the character looks down.",
+      "assets": [
+        "char_chopper"
+      ],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": "CORRECTED: spotted hood + ear flaps + muzzle = Chopper."
+    },
+    {
+      "id": "s14",
+      "source_page": 4,
+      "panel": "panel 6",
+      "camera": "close_up",
+      "duration_hint_s": 3,
+      "blocking": "Bonney close-up, long light wavy hair, smiling up.",
+      "action": "Bonney says they finally got to reach (the horizon) together with Kuma.",
+      "assets": [
+        "char_bonney"
+      ],
+      "dialogue": "We finally got to reach it together!",
+      "uncertain": false,
+      "notes": "CORRECTED: NOT Nami \u2014 Jewelry Bonney with Kuma (web horizon promise). Real Nami is p3 panel 5."
+    },
+    {
+      "id": "s15",
+      "source_page": 4,
+      "panel": "panel 7",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "The Sunny tiny on the open sea under a mostly empty sky with a few clouds.",
+      "action": "Horizon shot: the ship heads onward as the crew calls out 'The Horizon!!'",
+      "assets": [
+        "prop_great_eirik"
+      ],
+      "dialogue": "THE HORIZON!!",
+      "uncertain": false,
+      "notes": "Narrow sea strips at the far left are a continuation of this view."
+    },
+    {
+      "id": "s16",
+      "source_page": 5,
+      "panel": "panel 1",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "Coastal island with mountains, a town of pointed-roof buildings and a ship offshore, seen from the sea.",
+      "action": "Narration flashback: just over a month ago, at Gartel Island in the New World, an incident occurred.",
+      "assets": [
+        "loc_gartel_island"
+      ],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": "Narration boxes only; no characters clearly visible."
+    },
+    {
+      "id": "s17",
+      "source_page": 5,
+      "panel": "panel 2",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "City street with crowds seen from behind; a large black skull-and-crossbones flag burning in the upper left.",
+      "action": "Narration: a blatant affront to the Emperor \u2014 the city's flag was burned.",
+      "assets": [
+        "loc_gartel_island",
+        "prop_skull_flag_gartel"
+      ],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": "Foreground figures seen from behind only."
+    },
+    {
+      "id": "s18",
+      "source_page": 5,
+      "panel": "panel 3",
+      "camera": "close_up",
+      "duration_hint_s": 3,
+      "blocking": "Bartolomeo close-up, wild light hair, sharp teeth, grinning at camera.",
+      "action": "Narration identifies him as the pirate Bartolomeo the Cannibal entering Emperor Red-Haired Shanks' territory.",
+      "assets": [
+        "char_bartolomeo"
+      ],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s19",
+      "source_page": 5,
+      "panel": "panel 4",
+      "camera": "wide",
+      "duration_hint_s": 5,
+      "blocking": "Cobblestone plaza before a large arched building: a tall figure in a long white coat and Shanks' crew standing at left, a figure kneeling / prostrated centre, onlookers at right.",
+      "action": "Shanks speaks of his flag and of his friends and allies becoming targets if the insult slides.",
+      "assets": [
+        "char_shanks",
+        "char_bartolomeo",
+        "loc_gartel_island"
+      ],
+      "dialogue": "\u2026rely on my flag. If I just let this slide, people would lose faith in it\u2026 Many crews and islands\u2026",
+      "uncertain": true,
+      "notes": "Kneeling figure is Bartolomeo by context; Shanks' crew faces are mostly small / from behind."
+    },
+    {
+      "id": "s20",
+      "source_page": 6,
+      "panel": "panel 1",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "Low angle on cobbles: a figure in a dark star / flame-patterned outfit prostrated face-down, dust and impact lines; a checkered-trousered leg at right.",
+      "action": "Bartolomeo begs forgiveness, calling it a foolish mistake.",
+      "assets": [
+        "char_bartolomeo"
+      ],
+      "dialogue": "We weren't thinkin'!! It was a foolish mistake!! Please forgive us!!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s21",
+      "source_page": 6,
+      "panel": "panel 2",
+      "camera": "close_up",
+      "duration_hint_s": 3,
+      "blocking": "Shanks in profile, blonde hair and beard stubble, black coat with a high collar, looking down seriously.",
+      "action": "Quiet reaction beat to the apology.",
+      "assets": [
+        "char_shanks"
+      ],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s22",
+      "source_page": 6,
+      "panel": "panel 3",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Three older men in hats on a street of pointed-roof buildings: a large man with an anchor tattoo, a bearded man with a pipe, a white-haired man speaking and gesturing.",
+      "action": "Street reaction / discussion among the older men; small background figures.",
+      "assets": [
+        "char_gartel_street_men"
+      ],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": "None of the three men is named on the page."
+    },
+    {
+      "id": "s23",
+      "source_page": 6,
+      "panel": "panel 4",
+      "camera": "medium",
+      "duration_hint_s": 5,
+      "blocking": "Two horn-helmeted giants shouting; inset close-up of Bartolomeo snarling; lower inset of a hand holding a small coffin-shaped bottle with a skull.",
+      "action": "The giants say the matter can be overlooked if Bartolomeo's boss takes responsibility, and describe the poison's pain; Bartolomeo objects that they could not do that to Luffy-senpai.",
+      "assets": [
+        "char_giant_warrior_pirates",
+        "char_bartolomeo",
+        "prop_poison_bottle"
+      ],
+      "dialogue": "We can overlook this if your boss takes responsibility. \u2026 There's no way we could do that to Luffy-senpai\u2026!!",
+      "uncertain": false,
+      "notes": "Poison bottle is only clearly visible in the lower inset."
+    },
+    {
+      "id": "s24",
+      "source_page": 6,
+      "panel": "panel 5",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Hongo, light-haired man in a light coat, crouching and pointing a finger, facing Bartolomeo seen from behind at right.",
+      "action": "The crouching man orders that Straw Hat Luffy take the deadly poison within a month.",
+      "assets": [
+        "char_hongo",
+        "char_bartolomeo",
+        "prop_poison_bottle"
+      ],
+      "dialogue": "See to it that Straw Hat Luffy takes this within a month!! This is a deadly poison.",
+      "uncertain": false,
+      "notes": "CORRECTED: crouching man is Hongo (web: Hongo presents the poison, p6 panel 5)."
+    },
+    {
+      "id": "s25",
+      "source_page": 7,
+      "panel": "panel 1",
+      "camera": "medium",
+      "duration_hint_s": 2,
+      "blocking": "Two giants shouting at camera.",
+      "action": "They react in shock: 'What?! Boss!!'",
+      "assets": [
+        "char_giant_warrior_pirates"
+      ],
+      "dialogue": "WHAT?! BOSS!!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s26",
+      "source_page": 7,
+      "panel": "panel 2",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Bartolomeo from behind / side tilting the coffin bottle to his mouth and drinking.",
+      "action": "Bartolomeo drinks the poison himself.",
+      "assets": [
+        "char_bartolomeo",
+        "prop_poison_bottle"
+      ],
+      "dialogue": "GULP",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s27",
+      "source_page": 7,
+      "panel": "panel 3",
+      "camera": "close_up",
+      "duration_hint_s": 3,
+      "blocking": "Bartolomeo biting / snapping the bottle opening with his teeth; a hand reaches in from the left.",
+      "action": "Bartolomeo bites the bottle open and reacts with 'Huh?'",
+      "assets": [
+        "char_bartolomeo",
+        "prop_poison_bottle"
+      ],
+      "dialogue": "BITE!! HUH?",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s28",
+      "source_page": 7,
+      "panel": "panel 4",
+      "camera": "medium",
+      "duration_hint_s": 4,
+      "blocking": "Shanks in profile at left, breathing hard; behind him Hongo with shoulder-length hair holding a long polearm.",
+      "action": "Shanks says that is fine by him, warning it will kill the drinker and make their blood spurt out.",
+      "assets": [
+        "char_shanks",
+        "char_hongo"
+      ],
+      "dialogue": "That's fine by me!! \u2026 It'll kill you and make your blood spurt out!!",
+      "uncertain": true,
+      "notes": "Man behind Shanks likely Hongo (polearm, web Hongo in this sequence); not captioned."
+    },
+    {
+      "id": "s29",
+      "source_page": 7,
+      "panel": "panel 5",
+      "camera": "wide",
+      "duration_hint_s": 3,
+      "blocking": "Distant view down a cobblestone street: two standing figures at left, two kneeling figures at right, one drinking.",
+      "action": "The crew shout for Bartolomeo to stop \u2014 he is going to die \u2014 as he gulps the poison.",
+      "assets": [
+        "char_bartolomeo"
+      ],
+      "dialogue": "STOP, BOSS!! YOU'RE GONNA DIE!!",
+      "uncertain": false,
+      "notes": "Figures are tiny; only the drinking / kneeling poses are clear."
+    },
+    {
+      "id": "s30",
+      "source_page": 7,
+      "panel": "panel 6",
+      "camera": "extreme_close_up",
+      "duration_hint_s": 5,
+      "blocking": "Bartolomeo fills the frame, mouth wide open showing large teeth, eyes squeezed shut, sweat / tears.",
+      "action": "Bartolomeo declares Luffy's time is too precious to waste on him, that Luffy never asked them to share the sake or take up his flag, and he will not get Luffy involved in his mess.",
+      "assets": [
+        "char_bartolomeo"
+      ],
+      "dialogue": "Luffy-senpai never asked us to share that sake or take up his flag!! I ain't gonna get him involved in my mess!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s31",
+      "source_page": 8,
+      "panel": "panel 1",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Two giants shouting, mouths open.",
+      "action": "The giants call out 'Bossss!! It's up to you guys now!'",
+      "assets": [
+        "char_giant_warrior_pirates"
+      ],
+      "dialogue": "BOSSSS!! IT'S UP TO YOU GUYS NOW!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s32",
+      "source_page": 8,
+      "panel": "panel 2",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "A ship at a harbour / coastal town under clouds, a figure shouting in the foreground.",
+      "action": "Bartolomeo's voice: he threw the chance away like an idiot.",
+      "assets": [
+        "prop_barto_ship",
+        "loc_gartel_island"
+      ],
+      "dialogue": "Damn it all!! I threw that chance away like an idiot!!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s33",
+      "source_page": 8,
+      "panel": "panel 3",
+      "camera": "close_up",
+      "duration_hint_s": 3,
+      "blocking": "Close-up of Bartolomeo's teeth / face shouting.",
+      "action": "Bartolomeo says he wishes he could have seen Luffy-senpai become Pirate King.",
+      "assets": [
+        "char_bartolomeo"
+      ],
+      "dialogue": "Aww man, I wish I coulda seen Luffy-senpai become Pirate King!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s34",
+      "source_page": 8,
+      "panel": "panel 4",
+      "camera": "close_up",
+      "duration_hint_s": 2,
+      "blocking": "Partial close-up of a face with stubble / cheek visible, looking on from the right edge.",
+      "action": "Quiet reaction beat.",
+      "assets": [],
+      "dialogue": "",
+      "uncertain": true,
+      "notes": "Face is cropped at the page edge and not captioned; identity by context only."
+    },
+    {
+      "id": "s35",
+      "source_page": 8,
+      "panel": "panel 5",
+      "camera": "medium",
+      "duration_hint_s": 2,
+      "blocking": "Bartolomeo standing in a spotted / patterned top, looking up with a '?' mark.",
+      "action": "Bartolomeo looks up, confused.",
+      "assets": [
+        "char_bartolomeo"
+      ],
+      "dialogue": "?",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s36",
+      "source_page": 8,
+      "panel": "panel 6",
+      "camera": "wide",
+      "duration_hint_s": 3,
+      "blocking": "Bartolomeo seated alone on cobbles, small in frame, with indistinct crowd silhouettes behind him.",
+      "action": "Bartolomeo burps after drinking the poison.",
+      "assets": [
+        "char_bartolomeo"
+      ],
+      "dialogue": "BURP!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s37",
+      "source_page": 8,
+      "panel": "panel 7",
+      "camera": "close_up",
+      "duration_hint_s": 3,
+      "blocking": "Bartolomeo's face close, smiling / resigned.",
+      "action": "Bartolomeo says 'See you around\u2026 \u2026guys.'",
+      "assets": [
+        "char_bartolomeo"
+      ],
+      "dialogue": "See you around\u2026 \u2026guys.",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s38",
+      "source_page": 8,
+      "panel": "panel 8",
+      "camera": "medium",
+      "duration_hint_s": 4,
+      "blocking": "Two Barto crew members: a large horned figure shouting in the foreground, a smaller man behind him.",
+      "action": "The crew say the Emperors were meant to be ruthless, that the poison was fake and would not have hurt Luffy-senpai, and that Shanks was softer than expected.",
+      "assets": [
+        "char_barto_crew"
+      ],
+      "dialogue": "Looks like that poison was a fake; it wouldn't have hurt Luffy-senpai at all!! He was softer than I expected!!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s39",
+      "source_page": 8,
+      "panel": "panel 9",
+      "camera": "medium",
+      "duration_hint_s": 4,
+      "blocking": "A Barto Club crew member in a bucket hat and vest, smiling, standing in front of the Barto Club ship in rough seas. No Luffy in this panel.",
+      "action": "A Barto crew member cheers as the crew decide to get as far away as possible; the ship was just left to be.",
+      "assets": [
+        "prop_barto_ship",
+        "char_barto_crew"
+      ],
+      "dialogue": "Let's get as faaar away as possible! Wow!! They just left us be!!",
+      "uncertain": true,
+      "notes": "CORRECTED: figure is a Barto crew member (bucket hat, not straw hat), NOT Luffy. Ship is the asset. Real Luffy crop is p3 panel 3."
+    },
+    {
+      "id": "s40",
+      "source_page": 9,
+      "panel": "panel 1",
+      "camera": "close_up",
+      "duration_hint_s": 3,
+      "blocking": "A Barto crew member with dreadlocks and a large round eye-like marking, shouting close to camera.",
+      "action": "A crew member says they still gotta teach Shanks' crew a lesson.",
+      "assets": [
+        "char_barto_crew"
+      ],
+      "dialogue": "We still gotta teach 'em a lesson!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s41",
+      "source_page": 9,
+      "panel": "panel 2",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Back of Yasopp's star-patterned coat with a long rifle held up; Shanks in dark coat at right.",
+      "action": "A voice asks the boss to mind stepping out the way.",
+      "assets": [
+        "char_yasopp",
+        "char_shanks"
+      ],
+      "dialogue": "Hey, boss, mind stepping out the way?",
+      "uncertain": false,
+      "notes": "CORRECTED: star-coat back is Yasopp (web: Yasopp shoots the ship)."
+    },
+    {
+      "id": "s42",
+      "source_page": 9,
+      "panel": "panel 3",
+      "camera": "close_up",
+      "duration_hint_s": 3,
+      "blocking": "Beckman smirking in profile, long hair/beard, hand near mouth, speaking to Shanks off-panel.",
+      "action": "The speaker notes Bartolomeo is so dedicated to Luffy that it is hard not to smile.",
+      "assets": [
+        "char_beckman"
+      ],
+      "dialogue": "He's so dedicated to Luffy! Isn't it hard not to smile?",
+      "uncertain": false,
+      "notes": "CORRECTED: smirking long-haired man is Beckman, not Shanks (Shanks is blond)."
+    },
+    {
+      "id": "s43",
+      "source_page": 9,
+      "panel": "panel 4",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Beckman smirking in profile at right with cigar near his mouth; Shanks (short blond hair) in light coat leaning in background left.",
+      "action": "The background man asks what the smirking man is smirking about.",
+      "assets": [
+        "char_beckman",
+        "char_shanks"
+      ],
+      "dialogue": "What're you smirking about?",
+      "uncertain": true,
+      "notes": "Background left man is Shanks by blond hair/context; Beckman is the smirking man at right."
+    },
+    {
+      "id": "s44",
+      "source_page": 9,
+      "panel": "panel 5",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "A huge black explosion / smoke plume rising from the sea; a ship at a harbour with pointed roofs at the right edge.",
+      "action": "Narration: on this day, by Gartel Island, the Barto Club pirate ship was sunk. BOOM!!",
+      "assets": [
+        "prop_barto_ship",
+        "loc_gartel_island"
+      ],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s45",
+      "source_page": 9,
+      "panel": "panel 6",
+      "camera": "wide",
+      "duration_hint_s": 3,
+      "blocking": "Only the top of a panel is legible: a diagonal weapon / staff and a large dark hat at right.",
+      "action": "Narration: it is unknown if there are any survivors. The action is cut off at the page edge.",
+      "assets": [],
+      "dialogue": "",
+      "uncertain": true,
+      "notes": "Panel is partial in the scan and does not resolve on p10 (which cuts to Hachinosu). Do not invent a final image."
+    },
+    {
+      "id": "s46",
+      "source_page": 10,
+      "panel": "panel 1",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "Hachinosu: a giant cracked skull with bandages, a town built below it, palms, sea in the foreground.",
+      "action": "Narration introduces Hachinosu, 'Pirate Island'. Pizarro is asked how Koby was let happen; he answers it is not that simple.",
+      "assets": [
+        "loc_hachinosu",
+        "char_pizarro"
+      ],
+      "dialogue": "How the hell did ya let this happen, Pizarro?!",
+      "uncertain": false,
+      "notes": "Koby and Moria are mentioned only, not shown."
+    },
+    {
+      "id": "s47",
+      "source_page": 10,
+      "panel": "panel 2",
+      "camera": "wide",
+      "duration_hint_s": 5,
+      "blocking": "Blackbeard in tricorn hat, clover trousers and fur-trimmed coat grabbing / pulling the huge horn-helmeted giant Pizarro by the head; Pizarro's mouth open wide.",
+      "action": "Teach berates Pizarro for Koby getting away, warning the Government and Navy will not stand by and the Emperors must tear each other apart over the Poneglyphs. Pizarro apologises.",
+      "assets": [
+        "char_teach",
+        "char_pizarro"
+      ],
+      "dialogue": "Koby was our ace in the hole, and you're tellin' me he got away?! \u2026 The world is on the brink!!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s48",
+      "source_page": 11,
+      "panel": "panel 1",
+      "camera": "close_up",
+      "duration_hint_s": 2,
+      "blocking": "Cluster of Blackbeard's crew shouting, including a horn-helmeted figure.",
+      "action": "The crew shout 'COMMODORE!!'",
+      "assets": [
+        "char_teach"
+      ],
+      "dialogue": "COMMODORE!!",
+      "uncertain": true,
+      "notes": "Crew members are not individually named on this panel; Teach asset used for the group context."
+    },
+    {
+      "id": "s49",
+      "source_page": 11,
+      "panel": "panel 2",
+      "camera": "medium",
+      "duration_hint_s": 4,
+      "blocking": "Pizarro, shirtless with spiky hair / beard and a spotted sash, holding a small building / shop in both hands; the skull island behind him, buildings falling.",
+      "action": "Teach asks why Moria escaped too; Pizarro asks where the shop goes and tells someone to watch their ass and go to the left.",
+      "assets": [
+        "char_pizarro",
+        "loc_hachinosu"
+      ],
+      "dialogue": "And you let Moria escape, too?! \u2026 Where does this shop go?",
+      "uncertain": false,
+      "notes": "Moria is mentioned only, not shown."
+    },
+    {
+      "id": "s50",
+      "source_page": 11,
+      "panel": "panel 3",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "Crowd of Blackbeard pirates cheering with swords / weapons raised, seen from behind / below, in front of the skull island; a central figure in a skull-backed coat faces them.",
+      "action": "The crew rally: Blackbeard is the one who will take over the world and claim the One Piece; they are ready for anything.",
+      "assets": [
+        "char_teach",
+        "loc_hachinosu"
+      ],
+      "dialogue": "Everyone knows you're the man\u2026 We're ready for anything!!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s51",
+      "source_page": 12,
+      "panel": "panel 1",
+      "camera": "wide",
+      "duration_hint_s": 5,
+      "blocking": "Deck/stone interior: far-left close face (possible Pudding, uncaptioned); Pizarro arms crossed at left; Kuzan in long black coat as silhouette from behind at centre; Blackbeard reclining/laughing with a crew member in clover trousers at right; bottles on the floor.",
+      "action": "The crew celebrate catching Garp as a consolation prize while Koby got away; Teach turns to Kuzan and says they have to take advantage of it.",
+      "assets": [
+        "char_pizarro",
+        "char_teach",
+        "char_kuzan"
+      ],
+      "dialogue": "Well, we caught Garp. Koby got away\u2026 Buuut? Now, lemme hear it, Kuzan.",
+      "uncertain": true,
+      "notes": "Centre silhouette is Kuzan (web: Kuzan stands with his back to viewer). Far-left face uncaptioned. Garp and Koby mentioned only."
+    },
+    {
+      "id": "s52",
+      "source_page": 12,
+      "panel": "panel 2",
+      "camera": "close_up",
+      "duration_hint_s": 2,
+      "blocking": "Pudding, blonde woman with three eyes / third-eye marking, arms crossed, flanked by a dark-haired figure.",
+      "action": "She says 'HMPH!!'",
+      "assets": [
+        "char_pudding"
+      ],
+      "dialogue": "HMPH!!",
+      "uncertain": false,
+      "notes": "CORRECTED: 'three-eyed girly' is Charlotte Pudding (web). Formerly char_three_eyed_girl."
+    },
+    {
+      "id": "s53",
+      "source_page": 12,
+      "panel": "panel 3",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Blackbeard holding/presenting Pudding, grinning.",
+      "action": "Teach announces they also snagged the three-eyed woman and tells someone to get Lafitte on the line.",
+      "assets": [
+        "char_teach",
+        "char_pudding"
+      ],
+      "dialogue": "We also snagged this three-eyed girly here!! Hey!! Get Lafitte on the line!!",
+      "uncertain": false,
+      "notes": "Lafitte named in dialogue only, not shown here."
+    },
+    {
+      "id": "s54",
+      "source_page": 12,
+      "panel": "panel 4",
+      "camera": "close_up",
+      "duration_hint_s": 2,
+      "blocking": "A crew member's open mouth laughing, filling the panel.",
+      "action": "The crew laugh: the winds of fortune are favoring them.",
+      "assets": [
+        "char_teach"
+      ],
+      "dialogue": "Looks like the winds of fortune are favoring us!! Weeha ha ha!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s55",
+      "source_page": 12,
+      "panel": "panel 5",
+      "camera": "medium",
+      "duration_hint_s": 4,
+      "blocking": "Garp, weathered bandaged face with chains around neck/torso, looking down, speaking to Kuzan.",
+      "action": "Garp says don't be hard on yourself, Kuzan; it was a team effort, but he survived, and he was going for the kill.",
+      "assets": [
+        "char_garp"
+      ],
+      "dialogue": "Don't be hard on yerself, Kuzan. \u2026 But he survived. I was going for the kill\u2026",
+      "uncertain": false,
+      "notes": "CORRECTED: chained/bandaged face is Garp, not Kuzan (user + web: Kuzan captured bandaged, chained Garp)."
+    },
+    {
+      "id": "s56",
+      "source_page": 12,
+      "panel": "panel 6",
+      "camera": "close_up",
+      "duration_hint_s": 2,
+      "blocking": "An older man in a hat with glasses, hand to his mouth / chin, cropped at the right edge.",
+      "action": "He begins: 'To be honest\u2026'",
+      "assets": [
+        "char_unknown_p12_glasses_man"
+      ],
+      "dialogue": "To be honest\u2026",
+      "uncertain": true,
+      "notes": "Name not captioned; only head / shoulders visible."
+    },
+    {
+      "id": "s57",
+      "source_page": 13,
+      "panel": "panel 1",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "A busy port / harbour town with cranes, tall ships, pointed roofs, smoke and small fires.",
+      "action": "Narration introduces the Navy 'Umit Shipping' HQ; Teach asks what the revolutionaries are up to.",
+      "assets": [
+        "loc_umit_shipping_hq"
+      ],
+      "dialogue": "What're those revolutionaries up to?! Yes, Commodore Teach?",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s58",
+      "source_page": 13,
+      "panel": "panel 2",
+      "camera": "medium",
+      "duration_hint_s": 4,
+      "blocking": "A schematic map: grid with 'MARY GEOISE' and 'NAVY HQ' labels, X marks and arrows pointing toward Navy HQ.",
+      "action": "Narration: foreign supply shipments have been halted and sabotaged Bondolas keep crashing even when the Navy secures food.",
+      "assets": [
+        "loc_umit_shipping_hq"
+      ],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": "Map is a schematic, not a physical location mesh."
+    },
+    {
+      "id": "s59",
+      "source_page": 13,
+      "panel": "panel 3",
+      "camera": "close_up",
+      "duration_hint_s": 4,
+      "blocking": "Laffitte's grinning face fills the right half (long nose, gold earring, top hat); background shows a Bondola crashing/falling over domed buildings.",
+      "action": "Teach says the Red Port's Bondolas keep breaking down whenever food is loaded and the siege is proving effective.",
+      "assets": [
+        "char_laffitte",
+        "loc_red_port",
+        "prop_bondola"
+      ],
+      "dialogue": "Seems like their siege is proving effective\u2026",
+      "uncertain": false,
+      "notes": "CORRECTED: face is Laffitte reporting from Umit Shipping HQ, not Teach."
+    },
+    {
+      "id": "s60",
+      "source_page": 13,
+      "panel": "panel 4",
+      "camera": "close_up",
+      "duration_hint_s": 2,
+      "blocking": "Blackbeard grinning, spotted headband / hat visible.",
+      "action": "Teach says he understood and to get ready.",
+      "assets": [
+        "char_teach"
+      ],
+      "dialogue": "Hehe\u2026 understood!! \u2026Get ready!!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s61",
+      "source_page": 13,
+      "panel": "panel 5",
+      "camera": "medium",
+      "duration_hint_s": 4,
+      "blocking": "Blackbeard seated on a rooftop edge, legs crossed, looking down at a port crane and a crate below, smoke / clouds behind.",
+      "action": "Teach laughs that the Celestial Dragons may start to starve at this rate \u2014 unprecedented, and engaging.",
+      "assets": [
+        "char_teach",
+        "loc_umit_shipping_hq"
+      ],
+      "dialogue": "The Celestial Dragons may really start to starve at this rate\u2026 It's all quite unprecedented, really! Not to mention engaging!!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s62",
+      "source_page": 14,
+      "panel": "panel 1",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "Hachinosu skull island at left in the sea; Blackbeard's large ship with black sails and a barrel / log-shaped hull approaching in heavy waves at right.",
+      "action": "The crew spot Devon and say they have arrived at Pirate Island.",
+      "assets": [
+        "loc_hachinosu",
+        "prop_blackbeard_ship",
+        "char_devon"
+      ],
+      "dialogue": "Nyaaah! It's Devon! Pizarro, we've arrived!!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s63",
+      "source_page": 14,
+      "panel": "panel 2",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "Devon, a huge stone / tiled skull-headed creature with long arms, reaching with both hands and grabbing the Blackbeard ship in front of its face.",
+      "action": "Devon complains he is injured and docking them is always such a pain; the ship is caught in his grip.",
+      "assets": [
+        "char_devon",
+        "prop_blackbeard_ship",
+        "loc_hachinosu"
+      ],
+      "dialogue": "Docking you guys is always such a pain, nyaah!!",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s64",
+      "source_page": 14,
+      "panel": "panel 3",
+      "camera": "close_up",
+      "duration_hint_s": 2,
+      "blocking": "Blackbeard grinning close to camera.",
+      "action": "Teach says: 'Pick us up.'",
+      "assets": [
+        "char_teach"
+      ],
+      "dialogue": "Pick us up.",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s65",
+      "source_page": 14,
+      "panel": "panel 4",
+      "camera": "medium",
+      "duration_hint_s": 4,
+      "blocking": "Interior/deck: Augur, tall dark silhouette in black cape with long rifle at left; a laughing crew member centre; Caribou shouting at right, face partly cut off, arms up.",
+      "action": "A captive panics: it is a monster, do not take him \u2014 big bro, big sis, save me \u2014 while the crew tell him to quit jabberin'.",
+      "assets": [
+        "char_augur",
+        "char_caribou"
+      ],
+      "dialogue": "Oh\u2026 Hell nah!!! It's a monster!!! Don't take me!!! Big bro!! Big sis!! Save me!!",
+      "uncertain": true,
+      "notes": "CORRECTED: left silhouette is Augur (cape + rifle), right shouting captive is Caribou (web: Devon/Augur arrive with Caribou). Centre laughing figure unnamed."
+    },
+    {
+      "id": "s66",
+      "source_page": 15,
+      "panel": "panel 1",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "The Sunny / Great Eirik sailing in rough seas, a huge striped black-and-white fish alongside / surfacing at right.",
+      "action": "Narration: it has been two days since the Giant Warrior Pirates set off from Egghead, yet with the Great Eirik's speed they have not arrived at Elbaf.",
+      "assets": [
+        "prop_great_eirik",
+        "char_giant_warrior_pirates"
+      ],
+      "dialogue": "",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s67",
+      "source_page": 15,
+      "panel": "panel 2",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "Inside / on the Sunny: a silhouette with an afro holding a guitar; a giant's horned helmet shouting in the background; another giant's face at right.",
+      "action": "The crew wonder what caused this, whether they all passed out drunk, and where the Sunny has gone.",
+      "assets": [
+        "char_brook",
+        "char_giant_warrior_pirates",
+        "loc_sunny_deck"
+      ],
+      "dialogue": "Did we all pass out drunk?! What's going on?! I can't see it!! Where's the Sunny gone?!",
+      "uncertain": true,
+      "notes": "Guitar silhouette identified as Brook by visual design only."
+    },
+    {
+      "id": "s68",
+      "source_page": 15,
+      "panel": "panel 3",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "Narrow panel: a view down / through the water showing a small ship and a large striped fish shape below.",
+      "action": "A voice calls out: 'Luffy!!! Where did you go?!'",
+      "assets": [
+        "prop_great_eirik"
+      ],
+      "dialogue": "Luffy!!! Where did you go?!",
+      "uncertain": true,
+      "notes": "Exact framing is unclear from the narrow panel; do not over-build the fish / ship position."
+    },
+    {
+      "id": "s69",
+      "source_page": 15,
+      "panel": "panel 4",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "Deck: Franky (scarred, hat, chain necklace, fist up) at left; Robin (long dark hair, finger to lips) at centre; background right: Jinbe (uncertain, partly obscured), Bonney (small blonde back turned) and Lilith (child with backpack).",
+      "action": "The crew debate whether the fish here are so massive they might have swallowed them, and decide they have to find Luffy before heading to Elbaf.",
+      "assets": [
+        "char_franky",
+        "char_robin",
+        "char_jinbe",
+        "char_bonney",
+        "char_lilith",
+        "loc_sunny_deck"
+      ],
+      "dialogue": "Maybe they were swallowed by a fish. We've got to find them! We can't head to Elbaf like this!!",
+      "uncertain": true,
+      "notes": "CORRECTED: Luffy/Nami are gone with the Sunny \u2014 not in this panel. Right background is Jinbe (uncertain, face obscured), Bonney (back) and Lilith (child). Franky/Robin by visual + remaining-crew web list."
+    },
+    {
+      "id": "s70",
+      "source_page": 16,
+      "panel": "panel 1",
+      "camera": "wide",
+      "duration_hint_s": 3,
+      "blocking": "Black background only, no figures visible; speech bursts at left and right.",
+      "action": "Off-panel voices shout 'Hey!! Wake up!!' and 'Nami!!'",
+      "assets": [
+        "char_nami"
+      ],
+      "dialogue": "HEY!! WAKE UP!! Nami!!",
+      "uncertain": true,
+      "notes": "No speaker figures are drawn; do not invent who is shouting."
+    },
+    {
+      "id": "s71",
+      "source_page": 16,
+      "panel": "panel 2",
+      "camera": "medium",
+      "duration_hint_s": 3,
+      "blocking": "A woman with light wavy / curly hair, arm over her face, dark feather-collared outfit, hand at her forehead.",
+      "action": "She says she must have had too much to drink.",
+      "assets": [
+        "char_nami"
+      ],
+      "dialogue": "Ooh\u2026 I must've had too much to drink\u2026",
+      "uncertain": true,
+      "notes": "Identity as Nami rests on the p16 panel 1 call and hair / features."
+    },
+    {
+      "id": "s72",
+      "source_page": 16,
+      "panel": "panel 3",
+      "camera": "extreme_close_up",
+      "duration_hint_s": 2,
+      "blocking": "One eye, mascara-lined, blinking, a tear at the corner.",
+      "action": "Beat SFX: 'BLINK'.",
+      "assets": [
+        "char_nami"
+      ],
+      "dialogue": "BLINK",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "id": "s73",
+      "source_page": 16,
+      "panel": "panel 4",
+      "camera": "close_up",
+      "duration_hint_s": 2,
+      "blocking": "The same woman, hand over her face, mouth open.",
+      "action": "She groans 'Ugh\u2026'.",
+      "assets": [
+        "char_nami"
+      ],
+      "dialogue": "Ugh\u2026",
+      "uncertain": true,
+      "notes": "Identity as Nami as in s71."
+    },
+    {
+      "id": "s74",
+      "source_page": 16,
+      "panel": "panel 5",
+      "camera": "wide",
+      "duration_hint_s": 4,
+      "blocking": "Low angle: the woman seated on stone steps, looking up, mouth open, a sword over her shoulder, black feather-collared top, circle-marked necklace, dark pants. Behind her: a chandelier, arched architecture, buildings, a large studded barrel at right and a flower planter at left.",
+      "action": "She asks 'Huh? Where is this foreboding place?' Chapter end mark: '\u2026CH. 1126 / END.'",
+      "assets": [
+        "char_nami",
+        "loc_nami_unknown_place"
+      ],
+      "dialogue": "HUH? Where is this foreboding place?",
+      "uncertain": true,
+      "notes": "Web confirms Nami wakes in a Viking-like outfit in a studded-block room; outfit change is intentional, not a different character. Identity from 'Nami!!' call in panel 1."
+    }
+  ],
+  "assets": [
+    {
+      "id": "char_yamato",
+      "kind": "character",
+      "best_reference": "p1, panel 1 (cover)",
+      "notes": "Cover only, seated, partly behind counter; no standing pose."
+    },
+    {
+      "id": "char_some",
+      "kind": "character",
+      "best_reference": "p1, panel 1 (cover)",
+      "notes": "Formerly char_holly (wrong). Standing three-quarter only."
+    },
+    {
+      "id": "char_luffy",
+      "kind": "character",
+      "best_reference": "p3, panel 3",
+      "notes": "Close-up face/hands only; mesh face/expression, not body. NOT p8 panel 9 (that figure is a Barto crew member)."
+    },
+    {
+      "id": "char_nami",
+      "kind": "character",
+      "best_reference": "p3, panel 5",
+      "notes": "Face close-up only. Real Nami; p4 panel 6 is Bonney, not Nami."
+    },
+    {
+      "id": "char_usopp",
+      "kind": "character",
+      "best_reference": "p3, panel 4, centre",
+      "notes": "Back/profile, bottom truncated. Formerly mislabelled char_brook (p3 panel 4 centre)."
+    },
+    {
+      "id": "char_brook",
+      "kind": "character",
+      "best_reference": "p15, panel 2",
+      "notes": "Silhouette/back only, no face. Real Brook; p3 panel 4 left silhouette also Brook, p15 is clearest afro+guitar."
+    },
+    {
+      "id": "char_sanji",
+      "kind": "character",
+      "best_reference": "p3, panel 4, middle",
+      "notes": "Small, blond hair partly obscured by barrel. Added; was missed in draft."
+    },
+    {
+      "id": "char_franky",
+      "kind": "character",
+      "best_reference": "p15, panel 4, foreground left",
+      "notes": "Name not captioned; visual + remaining-crew web list. Bottom truncated."
+    },
+    {
+      "id": "char_robin",
+      "kind": "character",
+      "best_reference": "p15, panel 4, centre",
+      "notes": "Name not captioned; visual + remaining-crew list. Bottom truncated."
+    },
+    {
+      "id": "char_giant_warrior_pirates",
+      "kind": "character",
+      "best_reference": "p3, panel 2",
+      "notes": "Pair crop = Oimo (left) + Kashii (right); see individual crops."
+    },
+    {
+      "id": "char_oimo",
+      "kind": "character",
+      "best_reference": "p3, panel 2, left",
+      "notes": "Left of pair; identification by web pair + flat nose/light hair, not captioned."
+    },
+    {
+      "id": "char_kashii",
+      "kind": "character",
+      "best_reference": "p3, panel 2, right",
+      "notes": "Right of pair; identification by web pair + dark hair/beard, not captioned."
+    },
+    {
+      "id": "char_shanks",
+      "kind": "character",
+      "best_reference": "p6, panel 2",
+      "notes": "Profile only, face cropped at left edge; no front view."
+    },
+    {
+      "id": "char_bartolomeo",
+      "kind": "character",
+      "best_reference": "p5, panel 3",
+      "notes": "Close-up, no full body here."
+    },
+    {
+      "id": "char_barto_crew",
+      "kind": "character",
+      "best_reference": "p8, panel 8",
+      "notes": "Two distinct designs in one crop, none named."
+    },
+    {
+      "id": "char_teach",
+      "kind": "character",
+      "best_reference": "p10, panel 2",
+      "notes": "Best full-body view; Pizarro partly in frame at left."
+    },
+    {
+      "id": "char_pizarro",
+      "kind": "character",
+      "best_reference": "p11, panel 2",
+      "notes": "Full body."
+    },
+    {
+      "id": "char_garp",
+      "kind": "character",
+      "best_reference": "p12, panel 5",
+      "notes": "Formerly char_kuzan (p12 panel 5). Upper body only."
+    },
+    {
+      "id": "char_kuzan",
+      "kind": "character",
+      "best_reference": "p12, panel 1, centre silhouette",
+      "notes": "Back/silhouette only, no face. Real Kuzan; chained face is Garp."
+    },
+    {
+      "id": "char_devon",
+      "kind": "character",
+      "best_reference": "p14, panel 2",
+      "notes": "Only this one action."
+    },
+    {
+      "id": "char_pudding",
+      "kind": "character",
+      "best_reference": "p12, panel 2",
+      "notes": "Formerly char_three_eyed_girl. Third eye not clearly visible in this crop; identity from web + three-eyed dialogue."
+    },
+    {
+      "id": "char_unknown_p12_glasses_man",
+      "kind": "character",
+      "best_reference": "p12, panel 6",
+      "notes": "Unnamed, head/shoulders only, cropped at right edge."
+    },
+    {
+      "id": "char_gartel_street_men",
+      "kind": "character",
+      "best_reference": "p6, panel 3",
+      "notes": "Generic town extras."
+    },
+    {
+      "id": "char_hongo",
+      "kind": "character",
+      "best_reference": "p6, panel 5",
+      "notes": "Added; was missed in draft (draft left panel unnamed)."
+    },
+    {
+      "id": "char_beckman",
+      "kind": "character",
+      "best_reference": "p9, panel 4, right",
+      "notes": "Name not captioned; web dialogue tie-breaker. Profile only."
+    },
+    {
+      "id": "char_laffitte",
+      "kind": "character",
+      "best_reference": "p13, panel 3, right",
+      "notes": "Formerly mislabelled char_teach in draft shot s59. Face only."
+    },
+    {
+      "id": "char_caribou",
+      "kind": "character",
+      "best_reference": "p14, panel 4, right",
+      "notes": "Formerly char_unknown_p14_captive. Face partly cut, identification by web arrival + dialogue."
+    },
+    {
+      "id": "char_chopper",
+      "kind": "character",
+      "best_reference": "p4, panel 5",
+      "notes": "Formerly shot_s13 (unknown). Face close-up."
+    },
+    {
+      "id": "char_bonney",
+      "kind": "character",
+      "best_reference": "p4, panel 6",
+      "notes": "Formerly char_nami (p4 panel 6). Face close-up only."
+    },
+    {
+      "id": "loc_sunny_deck",
+      "kind": "location",
+      "best_reference": "p3, panel 1",
+      "notes": "Crowd/SFX, deck geometry is context only."
+    },
+    {
+      "id": "loc_gartel_island",
+      "kind": "location",
+      "best_reference": "p5, panel 1",
+      "notes": "Distant view, narration boxes overlay."
+    },
+    {
+      "id": "loc_hachinosu",
+      "kind": "location",
+      "best_reference": "p10, panel 1",
+      "notes": ""
+    },
+    {
+      "id": "loc_umit_shipping_hq",
+      "kind": "location",
+      "best_reference": "p13, panel 1",
+      "notes": "Narration/dialogue boxes overlay."
+    },
+    {
+      "id": "loc_red_port",
+      "kind": "location",
+      "best_reference": "p13, panel 3",
+      "notes": "Background only; right face is Laffitte, not Teach."
+    },
+    {
+      "id": "loc_nami_unknown_place",
+      "kind": "location",
+      "best_reference": "p16, panel 5",
+      "notes": "Unnamed location; do not label as known place."
+    },
+    {
+      "id": "prop_great_eirik",
+      "kind": "prop",
+      "best_reference": "p15, panel 1",
+      "notes": "Ship bow/sail only, waves/clouds overlay."
+    },
+    {
+      "id": "prop_blackbeard_ship",
+      "kind": "prop",
+      "best_reference": "p14, panel 1",
+      "notes": "Distance, sail tops cropped."
+    },
+    {
+      "id": "prop_poison_bottle",
+      "kind": "prop",
+      "best_reference": "p6, panel 4, lower inset",
+      "notes": "Detail only."
+    },
+    {
+      "id": "prop_skull_flag_gartel",
+      "kind": "prop",
+      "best_reference": "p5, panel 2",
+      "notes": "Burning/hanging only."
+    },
+    {
+      "id": "char_kuma",
+      "kind": "character",
+      "best_reference": "p4, panel 4",
+      "notes": "Side/back, head partly cut. Kuma holding Bonney; identity from web, not captioned."
+    },
+    {
+      "id": "char_lilith",
+      "kind": "character",
+      "best_reference": "p15, panel 4, right background",
+      "notes": "Back view only, small, truncated at bottom. Added, uncertain."
+    },
+    {
+      "id": "char_yasopp",
+      "kind": "character",
+      "best_reference": "p9, panel 2",
+      "notes": "Back only, face not shown. Added."
+    },
+    {
+      "id": "char_augur",
+      "kind": "character",
+      "best_reference": "p14, panel 4, left",
+      "notes": "Silhouette/side only, face not shown. Added."
+    },
+    {
+      "id": "char_jinbe",
+      "kind": "character",
+      "best_reference": "p15, panel 4, top-right background",
+      "notes": "UNCERTAIN: face partly obscured, identification by elimination only. Do not rely on this alone for mesh."
+    },
+    {
+      "id": "prop_barto_ship",
+      "kind": "prop",
+      "best_reference": "p8, panel 9",
+      "notes": "Figure in front is a Barto crew member in bucket hat, NOT Luffy. Hull partly occluded."
+    },
+    {
+      "id": "prop_booze_barrels",
+      "kind": "prop",
+      "best_reference": "p3, panel 4, Nami's barrel",
+      "notes": "Generic barrel, no labels."
+    },
+    {
+      "id": "prop_bondola",
+      "kind": "prop",
+      "best_reference": "p13, panel 3",
+      "notes": "Small/background, partly broken."
+    }
+  ]
+}

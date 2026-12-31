@@ -1,0 +1,1105 @@
+{
+  "chapter": 1126,
+  "references": [
+    {
+      "asset": "char_yamato",
+      "file": "char_yamato.png",
+      "source": "page-001.png",
+      "page": 1,
+      "panel": "panel 1 (cover)",
+      "view": "front",
+      "box": [
+        169,
+        605,
+        651,
+        1505
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "cover caption 'ONI CHILD YAMATO'; web: Yamato cover story Vol.14",
+      "features_matched": "horns, long hair, seated eating soba, dark skirt, sandals",
+      "uncertain": true,
+      "notes": "Cover only, seated, partly behind counter; no standing pose."
+    },
+    {
+      "asset": "char_some",
+      "file": "char_some.png",
+      "source": "page-001.png",
+      "page": 1,
+      "panel": "panel 1 (cover)",
+      "view": "three_quarter",
+      "box": [
+        567,
+        657,
+        753,
+        1503
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "https://one-piecewiki.com/wiki/some/ ; cover story: Some, soba-shop waitress in Kuri",
+      "features_matched": "wavy pink hair in bun, orange/white checkered kimono top, yellow obi, bag",
+      "uncertain": true,
+      "notes": "Formerly char_holly (wrong). Standing three-quarter only."
+    },
+    {
+      "asset": "char_luffy",
+      "file": "char_luffy.png",
+      "source": "page-003.png",
+      "page": 3,
+      "panel": "panel 3",
+      "view": "front",
+      "box": [
+        1676,
+        579,
+        2200,
+        981
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; dialogue 'Anyone'd be curious after 100 years!!'",
+      "features_matched": "black spiky hair, scar under eye, laughing, hands on giant's belly",
+      "uncertain": false,
+      "notes": "Close-up face/hands only; mesh face/expression, not body. NOT p8 panel 9 (that figure is a Barto crew member)."
+    },
+    {
+      "asset": "char_nami",
+      "file": "char_nami.png",
+      "source": "page-003.png",
+      "page": 3,
+      "panel": "panel 5",
+      "view": "front",
+      "box": [
+        1287,
+        1084,
+        1483,
+        1321
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; dialogue 'SO YOU'RE STILL FIGHTING?! YOU WENT FOR NEW WEAPONS?'",
+      "features_matched": "long blonde hair, bandage/plaster on cheek, surprised face",
+      "uncertain": false,
+      "notes": "Face close-up only. Real Nami; p4 panel 6 is Bonney, not Nami."
+    },
+    {
+      "asset": "char_nami_p16",
+      "file": "char_nami_p16.png",
+      "source": "page-016.png",
+      "page": 16,
+      "panel": "panel 5",
+      "view": "front",
+      "box": [
+        222,
+        911,
+        838,
+        1606
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p16 panel 1 call 'NAMI!!'; web: Nami wakes in Viking-like outfit, studded-block room",
+      "features_matched": "blonde braided hair, feather-collared black top, circle necklace, sword over shoulder",
+      "uncertain": true,
+      "notes": "Second Nami outfit (Viking-like), differs from p3. Seated low angle, bottom truncated."
+    },
+    {
+      "asset": "char_usopp",
+      "file": "char_usopp.png",
+      "source": "page-003.png",
+      "page": 3,
+      "panel": "panel 4, centre",
+      "view": "back",
+      "box": [
+        476,
+        1222,
+        904,
+        1634
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "user correction + dialogue 'YOU TELL HER, USOPP!!'; web Usopp: long nose, headphones post-timeskip",
+      "features_matched": "long nose in profile, headphones, '50' jacket back, smoking, muscular",
+      "uncertain": true,
+      "notes": "Back/profile, bottom truncated. Formerly mislabelled char_brook (p3 panel 4 centre)."
+    },
+    {
+      "asset": "char_brook",
+      "file": "char_brook.png",
+      "source": "page-015.png",
+      "page": 15,
+      "panel": "panel 2",
+      "view": "back",
+      "box": [
+        304,
+        532,
+        546,
+        938
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web Brook: skeleton, afro, guitar (shark/skull guitar); p15 panel 2 silhouette",
+      "features_matched": "afro, skeleton silhouette, skull guitar held in hand",
+      "uncertain": true,
+      "notes": "Silhouette/back only, no face. Real Brook; p3 panel 4 left silhouette also Brook, p15 is clearest afro+guitar."
+    },
+    {
+      "asset": "char_sanji",
+      "file": "char_sanji.png",
+      "source": "page-003.png",
+      "page": 3,
+      "panel": "panel 4, middle",
+      "view": "three_quarter",
+      "box": [
+        378,
+        1301,
+        562,
+        1579
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; p3 panel 4 blond man holding barrel, 'YOU TELL HER, USOPP!!'",
+      "features_matched": "blond hair, black coat, holding barrel, sitting",
+      "uncertain": true,
+      "notes": "Small, blond hair partly obscured by barrel. Added; was missed in draft."
+    },
+    {
+      "asset": "char_franky",
+      "file": "char_franky.png",
+      "source": "page-015.png",
+      "page": 15,
+      "panel": "panel 4, foreground left",
+      "view": "front",
+      "box": [
+        296,
+        1146,
+        644,
+        1606
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web remaining crew p15: Franky, Robin, Jinbe, Bonney, Lilith, Brook; Franky: hat, chain necklace, scars, fist",
+      "features_matched": "hat, chain necklace, scar stitches, large fist up",
+      "uncertain": true,
+      "notes": "Name not captioned; visual + remaining-crew web list. Bottom truncated."
+    },
+    {
+      "asset": "char_robin",
+      "file": "char_robin.png",
+      "source": "page-015.png",
+      "page": 15,
+      "panel": "panel 4, centre",
+      "view": "front",
+      "box": [
+        527,
+        1179,
+        723,
+        1606
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web remaining crew p15; Robin: long dark hair, finger to lips",
+      "features_matched": "long dark hair, finger to lips, black dress",
+      "uncertain": true,
+      "notes": "Name not captioned; visual + remaining-crew list. Bottom truncated."
+    },
+    {
+      "asset": "char_giant_warrior_pirates",
+      "file": "char_giant_warrior_pirates.png",
+      "source": "page-003.png",
+      "page": 3,
+      "panel": "panel 2",
+      "view": "front",
+      "box": [
+        1454,
+        237,
+        2200,
+        578
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; speakers are Oimo and Kashii (web), generic giants otherwise",
+      "features_matched": "horn helmets, beards, laughing front view",
+      "uncertain": false,
+      "notes": "Pair crop = Oimo (left) + Kashii (right); see individual crops."
+    },
+    {
+      "asset": "char_oimo",
+      "file": "char_oimo.png",
+      "source": "page-003.png",
+      "page": 3,
+      "panel": "panel 2, left",
+      "view": "front",
+      "box": [
+        1482,
+        237,
+        1888,
+        578
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "https://onepiecewiki.org/characters/oimo ; web pair Oimo/Kashii p3 panel 2",
+      "features_matched": "flat/pig-like nose, light long hair, crested helmet, chin stubble",
+      "uncertain": true,
+      "notes": "Left of pair; identification by web pair + flat nose/light hair, not captioned."
+    },
+    {
+      "asset": "char_kashii",
+      "file": "char_kashii.png",
+      "source": "page-003.png",
+      "page": 3,
+      "panel": "panel 2, right",
+      "view": "front",
+      "box": [
+        1833,
+        237,
+        2200,
+        578
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "https://onepiece.fandom.com/wiki/Kashii ; web pair Oimo/Kashii p3 panel 2",
+      "features_matched": "dark long hair, semi-beard, horned viking helmet",
+      "uncertain": true,
+      "notes": "Right of pair; identification by web pair + dark hair/beard, not captioned."
+    },
+    {
+      "asset": "char_shanks",
+      "file": "char_shanks.png",
+      "source": "page-006.png",
+      "page": 6,
+      "panel": "panel 2",
+      "view": "side",
+      "box": [
+        0,
+        376,
+        264,
+        804
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p6 panel 2 profile; web Shanks: blond hair, beard stubble, black high-collar coat",
+      "features_matched": "blond hair, stubble, high-collar black coat, profile",
+      "uncertain": false,
+      "notes": "Profile only, face cropped at left edge; no front view."
+    },
+    {
+      "asset": "char_bartolomeo",
+      "file": "char_bartolomeo.png",
+      "source": "page-005.png",
+      "page": 5,
+      "panel": "panel 3",
+      "view": "front",
+      "box": [
+        760,
+        479,
+        1100,
+        926
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p5 panel 3 narration 'pirate Bartolomeo the Cannibal'",
+      "features_matched": "wild light hair, sharp teeth, grinning front",
+      "uncertain": false,
+      "notes": "Close-up, no full body here."
+    },
+    {
+      "asset": "char_barto_crew",
+      "file": "char_barto_crew.png",
+      "source": "page-008.png",
+      "page": 8,
+      "panel": "panel 8",
+      "view": "front",
+      "box": [
+        0,
+        1151,
+        508,
+        1606
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p8 panel 8 dialogue; web Barto Club crew, unnamed",
+      "features_matched": "horned large figure shouting + smaller man behind, patterned tops",
+      "uncertain": false,
+      "notes": "Two distinct designs in one crop, none named."
+    },
+    {
+      "asset": "char_teach",
+      "file": "char_teach.png",
+      "source": "page-010.png",
+      "page": 10,
+      "panel": "panel 2",
+      "view": "three_quarter",
+      "box": [
+        474,
+        606,
+        1100,
+        1606
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p10 panel 2 dialogue 'Koby was our ace in the hole'; web Teach/Blackbeard",
+      "features_matched": "tricorn hat, beard, clover trousers, fur-trimmed coat, gun",
+      "uncertain": false,
+      "notes": "Best full-body view; Pizarro partly in frame at left."
+    },
+    {
+      "asset": "char_pizarro",
+      "file": "char_pizarro.png",
+      "source": "page-011.png",
+      "page": 11,
+      "panel": "panel 2",
+      "view": "front",
+      "box": [
+        512,
+        68,
+        1100,
+        707
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p10-11 dialogue 'Pizarro'; web Avalo Pizarro",
+      "features_matched": "spiky hair/beard, shirtless, spotted sash, holding small building",
+      "uncertain": false,
+      "notes": "Full body."
+    },
+    {
+      "asset": "char_garp",
+      "file": "char_garp.png",
+      "source": "page-012.png",
+      "page": 12,
+      "panel": "panel 5",
+      "view": "front",
+      "box": [
+        1206,
+        1004,
+        1844,
+        1634
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "user correction + web: Garp bandaged, chained, captured by Kuzan; dialogue 'Don't be hard on yerself, Kuzan... I was going for the kill'",
+      "features_matched": "bandaged/weathered face, chains around neck/torso, looking down",
+      "uncertain": false,
+      "notes": "Formerly char_kuzan (p12 panel 5). Upper body only."
+    },
+    {
+      "asset": "char_kuzan",
+      "file": "char_kuzan.png",
+      "source": "page-012.png",
+      "page": 12,
+      "panel": "panel 1, centre silhouette",
+      "view": "back",
+      "box": [
+        856,
+        0,
+        1204,
+        1101
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; web: Kuzan stands silently with his back to viewer p12 panel 1; dialogue 'Now, lemme hear it, Kuzan'",
+      "features_matched": "tall long black coat, back silhouette only",
+      "uncertain": true,
+      "notes": "Back/silhouette only, no face. Real Kuzan; chained face is Garp."
+    },
+    {
+      "asset": "char_devon",
+      "file": "char_devon.png",
+      "source": "page-014.png",
+      "page": 14,
+      "panel": "panel 2",
+      "view": "front",
+      "box": [
+        0,
+        335,
+        851,
+        1085
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p14 panel 2 dialogue 'Docking you guys is always such a pain'; web Catarina Devon",
+      "features_matched": "huge stone/tiled skull head, long arms, grabbing ship",
+      "uncertain": false,
+      "notes": "Only this one action."
+    },
+    {
+      "asset": "char_pudding",
+      "file": "char_pudding.png",
+      "source": "page-012.png",
+      "page": 12,
+      "panel": "panel 2",
+      "view": "front",
+      "box": [
+        0,
+        1036,
+        205,
+        1634
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "web: Blackbeard snagged Pudding p12; dialogue 'three-eyed girly'; Pudding: blonde, third eye",
+      "features_matched": "blonde hair, third-eye marking (partly under hair in B&W), 'HMPH!!', held by Teach",
+      "uncertain": true,
+      "notes": "Formerly char_three_eyed_girl. Third eye not clearly visible in this crop; identity from web + three-eyed dialogue."
+    },
+    {
+      "asset": "char_unknown_p12_glasses_man",
+      "file": "char_unknown_p12_glasses_man.png",
+      "source": "page-012.png",
+      "page": 12,
+      "panel": "panel 6",
+      "view": "front",
+      "box": [
+        1840,
+        1093,
+        2200,
+        1634
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "p12 panel 6 'To be honest...' \u2014 name not captioned",
+      "features_matched": "older man, hat, glasses, beard, hand to mouth",
+      "uncertain": true,
+      "notes": "Unnamed, head/shoulders only, cropped at right edge."
+    },
+    {
+      "asset": "char_gartel_street_men",
+      "file": "char_gartel_street_men.png",
+      "source": "page-006.png",
+      "page": 6,
+      "panel": "panel 3",
+      "view": "wide",
+      "box": [
+        471,
+        376,
+        1100,
+        804
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p6 panel 3 \u2014 none named on page",
+      "features_matched": "three older men in hats: anchor tattoo, pipe, white-haired speaker",
+      "uncertain": false,
+      "notes": "Generic town extras."
+    },
+    {
+      "asset": "char_hongo",
+      "file": "char_hongo.png",
+      "source": "page-006.png",
+      "page": 6,
+      "panel": "panel 5",
+      "view": "front",
+      "box": [
+        552,
+        953,
+        818,
+        1497
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "https://onepiecewiki.org/characters/hongo ; web: Hongo presents poison, p6 panel 5; dialogue 'See to it that Straw Hat Luffy takes this within a month!!'",
+      "features_matched": "dirty-blond slicked hair tied back, light coat, pointing, holding bottle",
+      "uncertain": false,
+      "notes": "Added; was missed in draft (draft left panel unnamed)."
+    },
+    {
+      "asset": "char_beckman",
+      "file": "char_beckman.png",
+      "source": "page-009.png",
+      "page": 9,
+      "panel": "panel 4, right",
+      "view": "side",
+      "box": [
+        808,
+        57,
+        987,
+        393
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web: Beckman asks Shanks why he is smiling, p9 panel 4; dialogue 'What're you smirking about?'",
+      "features_matched": "long hair, beard, cigar/pipe near mouth, smirking profile",
+      "uncertain": true,
+      "notes": "Name not captioned; web dialogue tie-breaker. Profile only."
+    },
+    {
+      "asset": "char_laffitte",
+      "file": "char_laffitte.png",
+      "source": "page-013.png",
+      "page": 13,
+      "panel": "panel 3, right",
+      "view": "front",
+      "box": [
+        766,
+        501,
+        1100,
+        1069
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "https://onepiece.fandom.com/wiki/Laffitte ; web: Laffitte at Umit Shipping HQ reporting, p13 panel 3",
+      "features_matched": "tall pale, long nose, gold earring, black top hat, wide grin",
+      "uncertain": false,
+      "notes": "Formerly mislabelled char_teach in draft shot s59. Face only."
+    },
+    {
+      "asset": "char_caribou",
+      "file": "char_caribou.png",
+      "source": "page-014.png",
+      "page": 14,
+      "panel": "panel 4, right",
+      "view": "front",
+      "box": [
+        453,
+        1029,
+        707,
+        1481
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web: Caribou arrives with Devon/Augur p14; dialogue 'BIG BRO!! BIG SIS!! SAVE ME!!!'",
+      "features_matched": "tall dark hair, long nose, laughing/shouting, patterned coat",
+      "uncertain": true,
+      "notes": "Formerly char_unknown_p14_captive. Face partly cut, identification by web arrival + dialogue."
+    },
+    {
+      "asset": "char_chopper",
+      "file": "char_chopper.png",
+      "source": "page-004.png",
+      "page": 4,
+      "panel": "panel 5",
+      "view": "front",
+      "box": [
+        433,
+        640,
+        687,
+        1000
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web Chopper: spotted hood with ear flaps; p4 panel 5 face looking down",
+      "features_matched": "spotted/animal-print hood, ear flaps, muzzle",
+      "uncertain": false,
+      "notes": "Formerly shot_s13 (unknown). Face close-up."
+    },
+    {
+      "asset": "char_bonney",
+      "file": "char_bonney.png",
+      "source": "page-004.png",
+      "page": 4,
+      "panel": "panel 6",
+      "view": "front",
+      "box": [
+        707,
+        709,
+        893,
+        996
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "user correction + web: Bonney sits on Kuma's lap, 'We finally got to reach it together!'; dialogue p4 panel 6",
+      "features_matched": "long light wavy hair, smiling up, young face",
+      "uncertain": false,
+      "notes": "Formerly char_nami (p4 panel 6). Face close-up only."
+    },
+    {
+      "asset": "loc_sunny_deck",
+      "file": "loc_sunny_deck.png",
+      "source": "page-003.png",
+      "page": 3,
+      "panel": "panel 1",
+      "view": "wide",
+      "box": [
+        0,
+        0,
+        1607,
+        1033
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; p3 panel 1 Sunny deck party",
+      "features_matched": "deck crowd, horn-helmet giants, barrels, SFX",
+      "uncertain": false,
+      "notes": "Crowd/SFX, deck geometry is context only."
+    },
+    {
+      "asset": "loc_gartel_island",
+      "file": "loc_gartel_island.png",
+      "source": "page-005.png",
+      "page": 5,
+      "panel": "panel 1",
+      "view": "wide",
+      "box": [
+        0,
+        0,
+        1100,
+        273
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p5 panel 1 narration 'Here at Gartel Island in the New World'",
+      "features_matched": "coastal town, pointed roofs, mountains, ship offshore",
+      "uncertain": false,
+      "notes": "Distant view, narration boxes overlay."
+    },
+    {
+      "asset": "loc_hachinosu",
+      "file": "loc_hachinosu.png",
+      "source": "page-010.png",
+      "page": 10,
+      "panel": "panel 1",
+      "view": "wide",
+      "box": [
+        0,
+        0,
+        1100,
+        506
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p10 panel 1 narration 'HACHINOSU - PIRATE ISLAND'",
+      "features_matched": "giant cracked/bandaged skull, town below, palms, sea",
+      "uncertain": false,
+      "notes": ""
+    },
+    {
+      "asset": "loc_umit_shipping_hq",
+      "file": "loc_umit_shipping_hq.png",
+      "source": "page-013.png",
+      "page": 13,
+      "panel": "panel 1",
+      "view": "wide",
+      "box": [
+        0,
+        0,
+        1100,
+        448
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p13 panel 1 narration 'NAVY UMIT SHIPPING HQ'",
+      "features_matched": "port, cranes, tall ships, pointed roofs, smoke/fires",
+      "uncertain": false,
+      "notes": "Narration/dialogue boxes overlay."
+    },
+    {
+      "asset": "loc_red_port",
+      "file": "loc_red_port.png",
+      "source": "page-013.png",
+      "page": 13,
+      "panel": "panel 3",
+      "view": "wide",
+      "box": [
+        320,
+        369,
+        1100,
+        1081
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p13 panel 3 dialogue 'the Red Port's Bondolas keep breaking down'",
+      "features_matched": "domed buildings, crashing Bondola, Laffitte face right",
+      "uncertain": false,
+      "notes": "Background only; right face is Laffitte, not Teach."
+    },
+    {
+      "asset": "loc_nami_unknown_place",
+      "file": "loc_nami_unknown_place.png",
+      "source": "page-016.png",
+      "page": 16,
+      "panel": "panel 5",
+      "view": "wide",
+      "box": [
+        0,
+        600,
+        1100,
+        1606
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p16 panel 5 dialogue 'Where is this foreboding place?' \u2014 location unnamed",
+      "features_matched": "stone steps, chandelier, arched architecture, studded barrel, planter",
+      "uncertain": true,
+      "notes": "Unnamed location; do not label as known place."
+    },
+    {
+      "asset": "prop_great_eirik",
+      "file": "prop_great_eirik.png",
+      "source": "page-015.png",
+      "page": 15,
+      "panel": "panel 1",
+      "view": "front",
+      "box": [
+        463,
+        36,
+        717,
+        384
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p15 panel 1 narration Great Eirik; web Thousand Sunny",
+      "features_matched": "striped sail, bow figurehead, hull, wheels",
+      "uncertain": false,
+      "notes": "Ship bow/sail only, waves/clouds overlay."
+    },
+    {
+      "asset": "prop_blackbeard_ship",
+      "file": "prop_blackbeard_ship.png",
+      "source": "page-014.png",
+      "page": 14,
+      "panel": "panel 1",
+      "view": "wide",
+      "box": [
+        217,
+        0,
+        993,
+        334
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p14 panel 1 Blackbeard ship approaching Hachinosu",
+      "features_matched": "black sails, barrel/log hull, shiphouse",
+      "uncertain": false,
+      "notes": "Distance, sail tops cropped."
+    },
+    {
+      "asset": "prop_poison_bottle",
+      "file": "prop_poison_bottle.png",
+      "source": "page-006.png",
+      "page": 6,
+      "panel": "panel 4, lower inset",
+      "view": "detail",
+      "box": [
+        312,
+        1373,
+        458,
+        1552
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p6 panel 4 dialogue poison; Hongo presents it",
+      "features_matched": "small coffin-shaped bottle with skull, held in hand",
+      "uncertain": false,
+      "notes": "Detail only."
+    },
+    {
+      "asset": "prop_skull_flag_gartel",
+      "file": "prop_skull_flag_gartel.png",
+      "source": "page-005.png",
+      "page": 5,
+      "panel": "panel 2",
+      "view": "detail",
+      "box": [
+        242,
+        322,
+        428,
+        658
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p5 panel 2 narration 'burned the city's flag'",
+      "features_matched": "black skull-and-crossbones flag, burning, flames",
+      "uncertain": false,
+      "notes": "Burning/hanging only."
+    },
+    {
+      "asset": "shot_s34",
+      "file": "shot_s34.png",
+      "source": "page-008.png",
+      "page": 8,
+      "panel": "panel 4",
+      "view": "detail",
+      "box": [
+        774,
+        0,
+        1100,
+        425
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p8 panel 4 \u2014 face not captioned",
+      "features_matched": "partial face, stubble, long hair, looking on; Bartolomeo teeth left",
+      "uncertain": true,
+      "notes": "Shot-only, identity not assigned. Right face likely Shanks by context, not confirmed."
+    },
+    {
+      "asset": "shot_s45",
+      "file": "shot_s45.png",
+      "source": "page-009.png",
+      "page": 9,
+      "panel": "panel 6",
+      "view": "wide",
+      "box": [
+        0,
+        1216,
+        1100,
+        1606
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p9 panel 6 narration 'It is unknown if there are any survivors'",
+      "features_matched": "partial panel: diagonal staff/weapon, large dark hat, smoke",
+      "uncertain": true,
+      "notes": "Cut off at page edge; do not invent rest. Shot-only."
+    },
+    {
+      "asset": "char_kuma",
+      "file": "char_kuma.png",
+      "source": "page-004.png",
+      "page": 4,
+      "panel": "panel 4",
+      "view": "side",
+      "box": [
+        228,
+        669,
+        412,
+        981
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web: Bonney sits on Kuma's lap, horizon promise, p4 panel 4; dialogue 'EHEHE \u2661'",
+      "features_matched": "large dark coat, patterned pants, seated on railing holding small figure",
+      "uncertain": true,
+      "notes": "Side/back, head partly cut. Kuma holding Bonney; identity from web, not captioned."
+    },
+    {
+      "asset": "char_lilith",
+      "file": "char_lilith.png",
+      "source": "page-015.png",
+      "page": 15,
+      "panel": "panel 4, right background",
+      "view": "back",
+      "box": [
+        932,
+        1330,
+        1058,
+        1606
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web remaining crew p15 includes Lilith; child with backpack right background",
+      "features_matched": "small child, light hair, dark coat/backpack, back view",
+      "uncertain": true,
+      "notes": "Back view only, small, truncated at bottom. Added, uncertain."
+    },
+    {
+      "asset": "char_yasopp",
+      "file": "char_yasopp.png",
+      "source": "page-009.png",
+      "page": 9,
+      "panel": "panel 2",
+      "view": "back",
+      "box": [
+        185,
+        139,
+        330,
+        451
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web: Yasopp shoots Going Luffy-senpai p9; dialogue 'Hey, boss, mind stepping out the way?'",
+      "features_matched": "back view, star-patterned coat, long rifle held up",
+      "uncertain": true,
+      "notes": "Back only, face not shown. Added."
+    },
+    {
+      "asset": "char_augur",
+      "file": "char_augur.png",
+      "source": "page-014.png",
+      "page": 14,
+      "panel": "panel 4, left",
+      "view": "side",
+      "box": [
+        160,
+        1222,
+        310,
+        1606
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web: Van Augur arrives with Devon + Caribou p14; Augur: tall, black cape, long rifle Senriku",
+      "features_matched": "tall black cape silhouette, hat, long rifle diagonal",
+      "uncertain": true,
+      "notes": "Silhouette/side only, face not shown. Added."
+    },
+    {
+      "asset": "char_jinbe",
+      "file": "char_jinbe.png",
+      "source": "page-015.png",
+      "page": 15,
+      "panel": "panel 4, top-right background",
+      "view": "front",
+      "box": [
+        808,
+        1163,
+        992,
+        1417
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web remaining crew p15 includes Jinbe; face top-right background",
+      "features_matched": "dark hair, spotted hat/face, shouting, behind Robin/giant",
+      "uncertain": true,
+      "notes": "UNCERTAIN: face partly obscured, identification by elimination only. Do not rely on this alone for mesh."
+    },
+    {
+      "asset": "prop_barto_ship",
+      "file": "prop_barto_ship.png",
+      "source": "page-008.png",
+      "page": 8,
+      "panel": "panel 9",
+      "view": "wide",
+      "box": [
+        384,
+        1226,
+        616,
+        1584
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p8 panel 9 'BARTO CLUB' ship; narration p9 ship sunk",
+      "features_matched": "Barto Club hull, black/white marking, waves; crew figure in front",
+      "uncertain": true,
+      "notes": "Figure in front is a Barto crew member in bucket hat, NOT Luffy. Hull partly occluded."
+    },
+    {
+      "asset": "prop_booze_barrels",
+      "file": "prop_booze_barrels.png",
+      "source": "page-003.png",
+      "page": 3,
+      "panel": "panel 4, Nami's barrel",
+      "view": "detail",
+      "box": [
+        950,
+        1288,
+        1105,
+        1462
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "p3 panel 4 absinthe party, Nami holding barrel",
+      "features_matched": "wooden drinking barrel raised overhead",
+      "uncertain": false,
+      "notes": "Generic barrel, no labels."
+    },
+    {
+      "asset": "prop_bondola",
+      "file": "prop_bondola.png",
+      "source": "page-013.png",
+      "page": 13,
+      "panel": "panel 3",
+      "view": "detail",
+      "box": [
+        484,
+        791,
+        716,
+        929
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "p13 panel 3 dialogue Bondolas crashing over Red Port domes",
+      "features_matched": "small airship/Bondola falling, broken, over domes",
+      "uncertain": false,
+      "notes": "Small/background, partly broken."
+    }
+  ]
+}

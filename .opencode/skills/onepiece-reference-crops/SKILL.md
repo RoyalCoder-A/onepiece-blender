@@ -4,7 +4,7 @@ description: Crop reference images from manga pages, one per asset or shot, for 
 license: MIT
 metadata:
   author: onepiece-pipeline
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Cropping references
@@ -12,6 +12,26 @@ metadata:
 Input: `chapters/NNN/source/pages/` PNGs + `chapters/NNN/reading/shot-list.json`.
 Output: `chapters/NNN/references/<asset_id>.png` + `references/index.json`
 (template: `references/index-template.json`).
+
+## Web-first identity check (do this BEFORE cropping)
+
+Never identify a character from the manga panel alone — visual-only IDs
+are unreliable (ch1126: a "Brook" was Usopp, "Nami" was Bonney, "Kuzan"
+was Garp, "Holly" was Some, a "Luffy front" was the Barto ship).
+
+1. For every named asset, search the web first (One Piece Wiki / chapter
+   summary) for: identity, distinguishing features (hair, hat, outfit,
+   markings), and whether they actually appear in this chapter / panel.
+2. Match those features against the comic page, using in-panel captions
+   and dialogue as the tie-breaker. If no feature matches, the panel
+   belongs to someone else — find the right panel, or mark `uncertain`.
+3. Crop from the comic PNG only. Web images are for identification, never
+   saved as the reference crop itself.
+4. Record the evidence in `index.json` per entry: `identity_source`
+   (web URL / caption / dialogue) plus the distinguishing features matched.
+5. After first-pass crops, do a second-pass audit: re-open every crop and
+   re-check it against its web reference. Fix or rename any mismatch
+   before presenting the gate. Do not trust the first pass.
 
 ## Crop rule
 
