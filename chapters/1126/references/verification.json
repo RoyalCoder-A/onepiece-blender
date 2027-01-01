@@ -1,0 +1,4254 @@
+{
+  "chapter": 1126,
+  "status": "all_ok",
+  "round": 4,
+  "verdicts": [
+    {
+      "asset": "char_yamato",
+      "file": "char_yamato.png",
+      "page": 1,
+      "panel": "panel 1 (cover)",
+      "verdict": "ok",
+      "claimed": "char_yamato",
+      "actual": "char_yamato",
+      "evidence": [
+        "https://www.escapistmagazine.com/all-one-piece-chapter-1126-spoilers-recap/",
+        "https://onepiece.fandom.com/wiki/Yamato"
+      ],
+      "features_matched": [
+        "Caption 'ONI CHILD YAMATO'",
+        "oni horns",
+        "long wavy hair tied with rods",
+        "seated eating soba"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_some",
+      "file": "char_some.png",
+      "page": 1,
+      "panel": "panel 1 (cover)",
+      "verdict": "ok",
+      "claimed": "char_some",
+      "actual": "char_some",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Some",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "wavy hair in bun",
+        "checkerboard kimono top",
+        "obi/bag strap",
+        "soba-shop waitress, Kuri"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_luffy",
+      "file": "char_luffy.png",
+      "page": 3,
+      "panel": "panel 3",
+      "verdict": "ok",
+      "claimed": "char_luffy",
+      "actual": "char_luffy",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "black spiky hair",
+        "scar under eye",
+        "squeezed-shut laughing eyes",
+        "hands on giant's belly"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_nami_p16",
+      "file": "char_nami_p16.png",
+      "page": 16,
+      "panel": "panel 5",
+      "verdict": "ok",
+      "claimed": "char_nami_p16",
+      "actual": "char_nami_p16",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126",
+        "https://onepiece.fandom.com/wiki/Nami"
+      ],
+      "features_matched": [
+        "braided hair",
+        "feathered cape, black buckled top",
+        "circle necklace",
+        "sword over shoulder",
+        "studded-block hall"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_usopp",
+      "file": "char_usopp.png",
+      "page": 3,
+      "panel": "panel 4, centre",
+      "verdict": "ok",
+      "claimed": "char_usopp",
+      "actual": "char_usopp",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Usopp",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "long nose in profile",
+        "black curly hair",
+        "headphones",
+        "'50' jacket back",
+        "cigarette"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_brook",
+      "file": "char_brook.png",
+      "page": 15,
+      "panel": "panel 2",
+      "verdict": "ok",
+      "claimed": "char_brook",
+      "actual": "char_brook",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Brook",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "afro silhouette",
+        "skeleton in black coat",
+        "skull/shark guitar"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_sanji",
+      "file": "char_sanji.png",
+      "page": 3,
+      "panel": "panel 4, middle",
+      "verdict": "ok",
+      "claimed": "char_sanji",
+      "actual": "char_sanji",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Sanji",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "blond hair in profile, black suit, white collar",
+        "holding striped barrel, 'THIS IS SOME STRONG BOOZE!!' speaker",
+        "tight recrop between Brook and Usopp"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_franky",
+      "file": "char_franky.png",
+      "page": 15,
+      "panel": "panel 4, foreground left",
+      "verdict": "ok",
+      "claimed": "char_franky",
+      "actual": "char_franky",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Franky",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "dark hat",
+        "chain necklace",
+        "stitch scars",
+        "oversized iron fist"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_robin",
+      "file": "char_robin.png",
+      "page": 15,
+      "panel": "panel 4, centre",
+      "verdict": "ok",
+      "claimed": "char_robin",
+      "actual": "char_robin",
+      "evidence": [
+        "https://one-piecewiki.com/wiki/nico-robin/",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "long dark hair",
+        "black dress",
+        "finger to lips"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_giant_warrior_pirates",
+      "file": "char_giant_warrior_pirates.png",
+      "page": 3,
+      "panel": "panel 2",
+      "verdict": "ok",
+      "claimed": "char_giant_warrior_pirates",
+      "actual": "char_giant_warrior_pirates (Oimo left, Kashii right)",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "horn/crested helmets, laughing",
+        "left: light hair, flat nose, chin stubble (Oimo)",
+        "right: dark hair, semi-beard (Kashii)"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_oimo",
+      "file": "char_oimo.png",
+      "page": 3,
+      "panel": "panel 2, left",
+      "verdict": "ok",
+      "claimed": "char_oimo",
+      "actual": "char_oimo",
+      "evidence": [
+        "https://onepiecewiki.org/characters/oimo"
+      ],
+      "features_matched": [
+        "flat/pig-like nose",
+        "light long hair",
+        "chin stubble",
+        "crested helmet"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_kashii",
+      "file": "char_kashii.png",
+      "page": 3,
+      "panel": "panel 2, right",
+      "verdict": "ok",
+      "claimed": "char_kashii",
+      "actual": "char_kashii",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Kashii",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "long dark hair",
+        "semi-bearded chin",
+        "horned viking helmet"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_shanks",
+      "file": "char_shanks.png",
+      "page": 6,
+      "panel": "panel 2",
+      "verdict": "ok",
+      "claimed": "char_shanks",
+      "actual": "char_shanks",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Shanks",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "light/grey-filled hair in B&W",
+        "beard stubble",
+        "high-collar black coat",
+        "serious profile"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_bartolomeo",
+      "file": "char_bartolomeo.png",
+      "page": 5,
+      "panel": "panel 3",
+      "verdict": "ok",
+      "claimed": "char_bartolomeo",
+      "actual": "char_bartolomeo",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Bartolomeo",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "caption 'BARTOLOMEO THE CANNIBAL'",
+        "wild light hair, no eyebrows",
+        "sharp fangs, grinning"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_barto_crew",
+      "file": "char_barto_crew.png",
+      "page": 8,
+      "panel": "panel 8",
+      "verdict": "ok",
+      "claimed": "char_barto_crew",
+      "actual": "char_barto_crew",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126",
+        "https://onepiece.fandom.com/wiki/Barto_Club"
+      ],
+      "features_matched": [
+        "two unnamed Barto Club figures only, panel 9 figure excluded by x=384 trim",
+        "left: long hair, shouting, fangs",
+        "right: neckerchief, dark vest",
+        "'HE WAS SOFTER THAN I EXPECTED!!' fake-poison context"
+      ],
+      "features_mismatched": [
+        "right figure short light hair, not strictly bald; right arm slightly clipped at x=384"
+      ],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_teach",
+      "file": "char_teach.png",
+      "page": 10,
+      "panel": "panel 2",
+      "verdict": "ok",
+      "claimed": "char_teach",
+      "actual": "char_teach",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Marshall_D._Teach",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "tricorn hat, skull Jolly Roger",
+        "split beard",
+        "fur-trimmed coat",
+        "clover trousers",
+        "pistol"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_sanjuan_wolf",
+      "file": "char_sanjuan_wolf.png",
+      "page": 11,
+      "panel": "panel 2",
+      "verdict": "ok",
+      "claimed": "char_sanjuan_wolf",
+      "actual": "char_sanjuan_wolf",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Sanjuan_Wolf",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "spiky round hair/beard",
+        "round eyes with dark markings",
+        "shirtless broad torso, studded belt",
+        "holding small shop over Hachinosu",
+        "no Pizarro horns/cat eyes/cyan mane"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_garp",
+      "file": "char_garp.png",
+      "page": 12,
+      "panel": "panel 5",
+      "verdict": "ok",
+      "claimed": "char_garp",
+      "actual": "char_garp",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Monkey_D._Garp",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "old weathered/bandaged face, grey beard",
+        "heavy chains around neck/torso",
+        "dialogue about Kuzan / going for the kill"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_kuzan",
+      "file": "char_kuzan.png",
+      "page": 12,
+      "panel": "panel 1, centre silhouette",
+      "verdict": "ok",
+      "claimed": "char_kuzan",
+      "actual": "char_kuzan",
+      "evidence": [
+        "https://one-piecewiki.com/wiki/kuzan/",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "tall slim back-to-viewer silhouette",
+        "long dark trench coat past knees",
+        "line 'WELL, WE CAUGHT GARP' / 'NOW, LEMME HEAR IT, KUZAN'"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_pizarro",
+      "file": "char_pizarro.png",
+      "page": 14,
+      "panel": "panel 2",
+      "verdict": "ok",
+      "claimed": "char_pizarro",
+      "actual": "char_pizarro",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Shima_Shima_no_Mi",
+        "https://onepiece.fandom.com/wiki/Avalo_Pizarro"
+      ],
+      "features_matched": [
+        "huge tiled skull head with bandage patches",
+        "long island arms docking a ship",
+        "Shima Shima no Mi Hachinosu form"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_pudding",
+      "file": "char_pudding.png",
+      "page": 12,
+      "panel": "panel 2",
+      "verdict": "ok",
+      "claimed": "char_pudding",
+      "actual": "char_pudding",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Charlotte_Pudding",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "light pigtail hair, bangs covering forehead/third eye",
+        "round eyes, pouting lips, 'HMPH!!'",
+        "held by Teach; sole three-eyed young woman"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_kuzan_p12_front",
+      "file": "char_kuzan_p12_front.png",
+      "page": 12,
+      "panel": "panel 6",
+      "verdict": "ok",
+      "claimed": "char_kuzan_p12_front",
+      "actual": "char_kuzan_p12_front",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Kuzan",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "round glasses being adjusted",
+        "dark bandana, fanned curly tips",
+        "thin moustache/beard",
+        "'TO BE HONEST...' in Kuzan/Garp sequence"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_gartel_street_men",
+      "file": "char_gartel_street_men.png",
+      "page": 6,
+      "panel": "panel 3",
+      "verdict": "ok",
+      "claimed": "char_gartel_street_men",
+      "actual": "char_gartel_street_men",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "three older men in hats/coats, Gartel street",
+        "anchor tattoo",
+        "bearded pipe-smoker",
+        "white-haired speaker"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_hongo",
+      "file": "char_hongo.png",
+      "page": 6,
+      "panel": "panel 5",
+      "verdict": "ok",
+      "claimed": "char_hongo",
+      "actual": "char_hongo",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Hongo",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "dirty-blond slicked hair tied back",
+        "lean man, open coat",
+        "holding poison bottle, pointing",
+        "'STRAW HAT LUFFY TAKES THIS WITHIN A MONTH!!'"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_beckman",
+      "file": "char_beckman.png",
+      "page": 9,
+      "panel": "panel 4, right",
+      "verdict": "ok",
+      "claimed": "char_beckman",
+      "actual": "char_beckman",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Benn_Beckman",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "X-shaped scar on temple",
+        "slicked-back hair in profile",
+        "cigarette",
+        "'WHAT'RE YOU SMIRKING ABOUT?' to Shanks"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_laffitte",
+      "file": "char_laffitte.png",
+      "page": 13,
+      "panel": "panel 3, right",
+      "verdict": "ok",
+      "claimed": "char_laffitte",
+      "actual": "char_laffitte",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Laffitte",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "black top hat",
+        "gold hoop earring",
+        "long nose, wide grin, dark lips",
+        "siege dialogue"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_caribou",
+      "file": "char_caribou.png",
+      "page": 14,
+      "panel": "panel 4, right",
+      "verdict": "ok",
+      "claimed": "char_caribou",
+      "actual": "char_caribou",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Caribou",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "dark shoulder-length hair, long nose",
+        "wide toothy grin, tongue out",
+        "spotted coat",
+        "'BIG BRO!! BIG SIS!! SAVE ME!!!'"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_bonney",
+      "file": "char_bonney.png",
+      "page": 4,
+      "panel": "panel 6",
+      "verdict": "ok",
+      "claimed": "char_bonney",
+      "actual": "char_bonney",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Jewelry_Bonney",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "long light hair",
+        "youthful face, distinct from Nami",
+        "smiling up; Bonney on Kuma's lap, horizon promise"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "loc_great_eirik_deck",
+      "file": "loc_great_eirik_deck.png",
+      "page": 3,
+      "panel": "panel 1",
+      "verdict": "ok",
+      "claimed": "loc_great_eirik_deck",
+      "actual": "loc_great_eirik_deck",
+      "evidence": [
+        "https://onepiecewiki.com/wiki/chapter-1126/",
+        "https://onepiecewiki.com/wiki/great-eirik/"
+      ],
+      "features_matched": [
+        "horn-helmet giants partying, barrel, rigging",
+        "Elbaf/duel dialogue aboard Great Eirik",
+        "recrop [0,0,1440,900] contains only panel 1"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "loc_gartel_island",
+      "file": "loc_gartel_island.png",
+      "page": 5,
+      "panel": "panel 1",
+      "verdict": "ok",
+      "claimed": "loc_gartel_island",
+      "actual": "loc_gartel_island",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Gartel_Island",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "narration 'HERE AT GARTEL ISLAND IN THE NEW WORLD'",
+        "coastal town, pointed roofs, ship offshore",
+        "mountains behind"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "loc_hachinosu",
+      "file": "loc_hachinosu.png",
+      "page": 10,
+      "panel": "panel 1",
+      "verdict": "ok",
+      "claimed": "loc_hachinosu",
+      "actual": "loc_hachinosu",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Hachinosu",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "sign 'HACHINOSU - PIRATE ISLAND'",
+        "giant cracked skull, bandage patches",
+        "town below, palms, sea"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "loc_umit_shipping_hq",
+      "file": "loc_umit_shipping_hq.png",
+      "page": 13,
+      "panel": "panel 1",
+      "verdict": "ok",
+      "claimed": "loc_umit_shipping_hq",
+      "actual": "loc_umit_shipping_hq",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "narration 'NAVY UMIT SHIPPING HQ'",
+        "port, cranes, tall ships, pointed roofs",
+        "smoke/fires"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "loc_red_port",
+      "file": "loc_red_port.png",
+      "page": 13,
+      "panel": "panel 3",
+      "verdict": "ok",
+      "claimed": "loc_red_port",
+      "actual": "loc_red_port",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126",
+        "https://onepiece.fandom.com/wiki/Laffitte"
+      ],
+      "features_matched": [
+        "dialogue 'RED PORT'S BONDOLAS KEEP BREAKING DOWN'",
+        "domed buildings",
+        "crashing Bondola",
+        "Laffitte at right, not Teach"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "loc_nami_unknown_place",
+      "file": "loc_nami_unknown_place.png",
+      "page": 16,
+      "panel": "panel 5",
+      "verdict": "ok",
+      "claimed": "loc_nami_unknown_place",
+      "actual": "loc_nami_unknown_place",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "'WHERE IS THIS FOREBODING PLACE?' + CH.1126/END",
+        "chandelier, arched vaulted ceiling",
+        "studded-block walls, barrel, planter"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed. Keep unnamed in index (later sources name it Bigstein Castle; not settled on p16)."
+    },
+    {
+      "asset": "prop_great_eirik",
+      "file": "prop_great_eirik.png",
+      "page": 15,
+      "panel": "panel 1",
+      "verdict": "ok",
+      "claimed": "prop_great_eirik",
+      "actual": "prop_great_eirik",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "Norse longship bow, horned cow-skull figurehead (not Sunny lion)",
+        "black-and-white striped sail",
+        "shield/wheel-lined hull"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "prop_blackbeard_ship",
+      "file": "prop_blackbeard_ship.png",
+      "page": 14,
+      "panel": "panel 1",
+      "verdict": "ok",
+      "claimed": "prop_blackbeard_ship",
+      "actual": "prop_blackbeard_ship",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Saber_of_Xebec",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "Blackbeard warship, black sails",
+        "log/barrel hull",
+        "multi-window shiphouse",
+        "Hachinosu skull at left"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "prop_poison_bottle",
+      "file": "prop_poison_bottle.png",
+      "page": 6,
+      "panel": "panel 4, lower inset",
+      "verdict": "ok",
+      "claimed": "prop_poison_bottle",
+      "actual": "prop_poison_bottle",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126",
+        "https://onepiece.fandom.com/wiki/Hongo"
+      ],
+      "features_matched": [
+        "coffin-shaped bottle, skull-and-crossbones emblem",
+        "held in hand",
+        "Hongo presents poison, p6"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "prop_skull_flag_gartel",
+      "file": "prop_skull_flag_gartel.png",
+      "page": 5,
+      "panel": "panel 2",
+      "verdict": "ok",
+      "claimed": "prop_skull_flag_gartel",
+      "actual": "prop_skull_flag_gartel",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Gartel_Island",
+        "https://onepiece.fandom.com/wiki/Red_Hair_Pirates"
+      ],
+      "features_matched": [
+        "black skull flag, crossed sabres (Red Hair Jolly Roger)",
+        "burning, flames/smoke"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "shot_s34",
+      "file": "shot_s34.png",
+      "page": 8,
+      "panel": "panel 4",
+      "verdict": "ok",
+      "claimed": "shot_s34",
+      "actual": "shot_s34",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Shanks",
+        "https://onepiecewiki.org/chapters/one-piece-1126"
+      ],
+      "features_matched": [
+        "three diagonal scars above eye \u2014 Shanks' trademark",
+        "light hair, stubble",
+        "box starts at gutter, excluding panel-3 Bartolomeo teeth; confirms panel 4"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "shot_s45",
+      "file": "shot_s45.png",
+      "page": 9,
+      "panel": "panel 6",
+      "verdict": "ok",
+      "claimed": "shot_s45",
+      "actual": "shot_s45",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "narration 'IT IS UNKNOWN IF THERE ARE ANY SURVIVORS.'",
+        "diagonal rifle/staff, large dark hat",
+        "cut off at page edge after Barto Club ship sinking"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_kuma",
+      "file": "char_kuma.png",
+      "page": 4,
+      "panel": "panel 4",
+      "verdict": "ok",
+      "claimed": "char_kuma",
+      "actual": "char_kuma",
+      "evidence": [
+        "https://onepiecewiki.org/characters/bartholomew-kuma",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "enormous seated figure, dark long coat, back view",
+        "spotted pants leg, bear-ear/curly hair mass",
+        "Bonney in lap, 'EHEHE' bubble"
+      ],
+      "features_mismatched": [
+        "glasses and chest emblem not visible from back view"
+      ],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_lilith",
+      "file": "char_lilith.png",
+      "page": 15,
+      "panel": "panel 4, right background",
+      "verdict": "ok",
+      "claimed": "char_lilith",
+      "actual": "char_lilith",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Lilith",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "short wild light hair, distinct from long-haired Bonney",
+        "dark hooded coat, back view, Great Eirik panel 4",
+        "tight recrop excludes Bonney"
+      ],
+      "features_mismatched": [
+        "helmet, Punk-02, earpiece, pink jumpsuit not visible in back B&W crop (not contradicted)"
+      ],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_augur",
+      "file": "char_augur.png",
+      "page": 14,
+      "panel": "panel 4, left",
+      "verdict": "ok",
+      "claimed": "char_augur",
+      "actual": "char_augur",
+      "evidence": [
+        "https://onepiecewiki.org/characters/van-augur",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "broad black hat",
+        "long black cape silhouette",
+        "long rifle Senriku diagonally",
+        "arriving with Devon/Caribou"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_barto_crew_panel9",
+      "file": "char_barto_crew_panel9.png",
+      "page": 8,
+      "panel": "panel 9",
+      "verdict": "ok",
+      "claimed": "char_barto_crew_panel9",
+      "actual": "char_barto_crew_panel9",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126",
+        "https://onepiece.fandom.com/wiki/Barto_Club"
+      ],
+      "features_matched": [
+        "bucket hat full brim, smiling dot eyes, dark vest",
+        "before Going Luffy-senpai hull in panel 9",
+        "distinct from panel 8 goggles figure and Luffy"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "prop_booze_barrels",
+      "file": "prop_booze_barrels.png",
+      "page": 3,
+      "panel": "panel 4, Nami's barrel",
+      "verdict": "ok",
+      "claimed": "prop_booze_barrels",
+      "actual": "prop_booze_barrels",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "wooden barrel with metal hoops, raised overhead",
+        "p3 panel 4 absinthe party"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "prop_bondola",
+      "file": "prop_bondola.png",
+      "page": 13,
+      "panel": "panel 3",
+      "verdict": "ok",
+      "claimed": "prop_bondola",
+      "actual": "prop_bondola",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Bondola",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "gondola hull tilted in crash",
+        "central enclosure, propeller starburst",
+        "guide ropes; Red Port Bondolas sabotaged/crashing"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_devon",
+      "file": "char_devon.png",
+      "page": 14,
+      "panel": "panel 4, centre",
+      "verdict": "ok",
+      "claimed": "char_devon",
+      "actual": "char_devon",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Catarina_Devon",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "dark hair in two pigtails, long nose in profile, grin",
+        "ornate patterned coat, sword at waist",
+        "between Augur and Caribou, 'YOU BROUGHT THAT GUY, DIDN'TCHA?'"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "prop_barto_ship",
+      "file": "prop_barto_ship.png",
+      "page": 8,
+      "panel": "panel 9",
+      "verdict": "ok",
+      "claimed": "prop_barto_ship",
+      "actual": "prop_barto_ship",
+      "evidence": [
+        "https://onepiecewiki.com/wiki/going-luffy-senpai/",
+        "https://onepiece.fandom.com/wiki/Going_Luffy-senpai"
+      ],
+      "features_matched": [
+        "Luffy-face figurehead with arms stretched back",
+        "planked hull, portholes, black lower hull",
+        "under 'BARTO CLUB' lettering, p8 panel 9"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_kuma_front",
+      "file": "char_kuma_front.png",
+      "page": 4,
+      "panel": "panel 5",
+      "verdict": "ok",
+      "claimed": "char_kuma_front",
+      "actual": "char_kuma_front",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Bartholomew_Kuma",
+        "https://screenrant.com/one-piece-1126-kuma-smiling-bonney-happy-ending"
+      ],
+      "features_matched": [
+        "spotted hat, bear-ear protrusion",
+        "long protruding chin looking down",
+        "p4 Kuma/Bonney sequence; no Chopper muzzle/antlers"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_chopper",
+      "file": "char_chopper.png",
+      "page": 4,
+      "panel": "panel 1",
+      "verdict": "ok",
+      "claimed": "char_chopper",
+      "actual": "char_chopper",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Tony_Tony_Chopper",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "tiny figure beside Franky, spotted cap-hood",
+        "front muzzle/small nose, hair tuft, ear flaps",
+        "falling pose"
+      ],
+      "features_mismatched": [
+        "antlers and blue nose not legible in B&W at this size"
+      ],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_bonney_p3",
+      "file": "char_bonney_p3.png",
+      "page": 3,
+      "panel": "panel 5",
+      "verdict": "ok",
+      "claimed": "char_bonney_p3",
+      "actual": "char_bonney_p3",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Jewelry_Bonney",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "long light hair, childish/young face",
+        "golden anti-eyebrow / under-eye stone marking on cheek",
+        "separate from adult Nami in panel 4"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_nami",
+      "file": "char_nami.png",
+      "page": 3,
+      "panel": "panel 4, right",
+      "verdict": "ok",
+      "claimed": "char_nami",
+      "actual": "char_nami",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Nami",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "adult blonde, light top and shorts, barrel overhead",
+        "addressed by 'C'MON, NAMI!' in same panel",
+        "distinct from Robin and Bonney"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    },
+    {
+      "asset": "char_yasopp",
+      "file": "char_yasopp.png",
+      "page": 9,
+      "panel": "panel 2",
+      "verdict": "ok",
+      "claimed": "char_yasopp",
+      "actual": "char_yasopp",
+      "evidence": [
+        "https://onepiece.fandom.com/wiki/Yasopp",
+        "https://onepiece.fandom.com/wiki/Chapter_1126"
+      ],
+      "features_matched": [
+        "star-patterned cape back, hair",
+        "long rifle held diagonally, tip included",
+        "back view, face not shown"
+      ],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "verdicts": [
+        {
+          "asset": "char_yamato",
+          "file": "char_yamato.png",
+          "page": 1,
+          "panel": "panel 1 (cover)",
+          "verdict": "ok",
+          "claimed": "char_yamato",
+          "actual": "char_yamato",
+          "evidence": [
+            "https://www.escapistmagazine.com/all-one-piece-chapter-1126-spoilers-recap/",
+            "https://onepiece.fandom.com/wiki/Yamato"
+          ],
+          "features_matched": [
+            "Caption 'ONI CHILD YAMATO'",
+            "oni horns",
+            "long wavy hair tied with rods",
+            "seated eating soba"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_some",
+          "file": "char_some.png",
+          "page": 1,
+          "panel": "panel 1 (cover)",
+          "verdict": "ok",
+          "claimed": "char_some",
+          "actual": "char_some",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Some",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "wavy hair in bun",
+            "checkerboard kimono top",
+            "obi/bag strap",
+            "soba-shop waitress, Kuri"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_luffy",
+          "file": "char_luffy.png",
+          "page": 3,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "char_luffy",
+          "actual": "char_luffy",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "black spiky hair",
+            "scar under eye",
+            "squeezed-shut laughing eyes",
+            "hands on giant's belly"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_nami",
+          "file": "char_nami.png",
+          "page": 3,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_nami",
+          "actual": "char_nami",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Nami"
+          ],
+          "features_matched": [
+            "long light hair, centre strand",
+            "cheek bandage",
+            "surprised expression",
+            "adult, not Bonney"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_nami_p16",
+          "file": "char_nami_p16.png",
+          "page": 16,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_nami_p16",
+          "actual": "char_nami_p16",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Nami"
+          ],
+          "features_matched": [
+            "braided hair",
+            "feathered cape, black buckled top",
+            "circle necklace",
+            "sword over shoulder",
+            "studded-block hall"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_usopp",
+          "file": "char_usopp.png",
+          "page": 3,
+          "panel": "panel 4, centre",
+          "verdict": "ok",
+          "claimed": "char_usopp",
+          "actual": "char_usopp",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Usopp",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long nose in profile",
+            "black curly hair",
+            "headphones",
+            "'50' jacket back",
+            "cigarette"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_brook",
+          "file": "char_brook.png",
+          "page": 15,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_brook",
+          "actual": "char_brook",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Brook",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "afro silhouette",
+            "skeleton in black coat",
+            "skull/shark guitar"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_sanji",
+          "file": "char_sanji.png",
+          "page": 3,
+          "panel": "panel 4, middle",
+          "verdict": "uncertain",
+          "claimed": "char_sanji",
+          "actual": "char_sanji",
+          "evidence": [
+            "https://one-piecewiki.com/wiki/sanji/",
+            "https://one-piecewiki.com/wiki/chapter-1126/"
+          ],
+          "features_matched": [
+            "light/blond hair",
+            "dark coat",
+            "seated holding striped barrel",
+            "Sanji's 'strong booze' dialogue in sequence"
+          ],
+          "features_mismatched": [
+            "spiral eyebrows, hair over one eye, cigarette, goatee not legible",
+            "face appears side profile, not three_quarter as labelled",
+            "checkered waist garment may belong to neighbour"
+          ],
+          "fix": "Inspect enlarged page-003 panel 4; confirm barrel-holder's face against Sanji's 'strong booze' dialogue; if confirmed, change view to side and tighten box to exclude neighbours, otherwise rename to the figure actually shown."
+        },
+        {
+          "asset": "char_franky",
+          "file": "char_franky.png",
+          "page": 15,
+          "panel": "panel 4, foreground left",
+          "verdict": "ok",
+          "claimed": "char_franky",
+          "actual": "char_franky",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Franky",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dark hat",
+            "chain necklace",
+            "stitch scars",
+            "oversized iron fist"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_robin",
+          "file": "char_robin.png",
+          "page": 15,
+          "panel": "panel 4, centre",
+          "verdict": "ok",
+          "claimed": "char_robin",
+          "actual": "char_robin",
+          "evidence": [
+            "https://one-piecewiki.com/wiki/nico-robin/",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long dark hair",
+            "black dress",
+            "finger to lips"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_giant_warrior_pirates",
+          "file": "char_giant_warrior_pirates.png",
+          "page": 3,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_giant_warrior_pirates",
+          "actual": "char_giant_warrior_pirates (Oimo left, Kashii right)",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "horn/crested helmets, laughing",
+            "left: light hair, flat nose, chin stubble (Oimo)",
+            "right: dark hair, semi-beard (Kashii)"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_oimo",
+          "file": "char_oimo.png",
+          "page": 3,
+          "panel": "panel 2, left",
+          "verdict": "ok",
+          "claimed": "char_oimo",
+          "actual": "char_oimo",
+          "evidence": [
+            "https://onepiecewiki.org/characters/oimo"
+          ],
+          "features_matched": [
+            "flat/pig-like nose",
+            "light long hair",
+            "chin stubble",
+            "crested helmet"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_kashii",
+          "file": "char_kashii.png",
+          "page": 3,
+          "panel": "panel 2, right",
+          "verdict": "ok",
+          "claimed": "char_kashii",
+          "actual": "char_kashii",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Kashii",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long dark hair",
+            "semi-bearded chin",
+            "horned viking helmet"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_shanks",
+          "file": "char_shanks.png",
+          "page": 6,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_shanks",
+          "actual": "char_shanks",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Shanks",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "light/grey-filled hair in B&W",
+            "beard stubble",
+            "high-collar black coat",
+            "serious profile"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_bartolomeo",
+          "file": "char_bartolomeo.png",
+          "page": 5,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "char_bartolomeo",
+          "actual": "char_bartolomeo",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Bartolomeo",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "caption 'BARTOLOMEO THE CANNIBAL'",
+            "wild light hair, no eyebrows",
+            "sharp fangs, grinning"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_barto_crew",
+          "file": "char_barto_crew.png",
+          "page": 8,
+          "panel": "panel 8",
+          "verdict": "uncertain",
+          "claimed": "char_barto_crew",
+          "actual": "char_barto_crew",
+          "evidence": [
+            "https://dexerto.com/anime/one-piece-chapter-1126-luffys-most-loyal-ally-bartolomeo-2895292"
+          ],
+          "features_matched": [
+            "unnamed shouting men in pirate attire, Gartel/Shanks sequence",
+            "neither Bartolomeo nor Shanks",
+            "centre dotted vest + neckerchief"
+          ],
+          "features_mismatched": [
+            "crop shows three men, not two",
+            "right figure bare-chested with cross straps, not patterned top",
+            "right edge includes panel 9 sliver beyond divider",
+            "web sources do not name most Barto Club members"
+          ],
+          "fix": "Confirm panel numbering/speaker side against full page-008; trim at panel divider (x~384) to drop panel 9 sliver; correct entry to three figures, right figure bare-chested with cross straps."
+        },
+        {
+          "asset": "char_teach",
+          "file": "char_teach.png",
+          "page": 10,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_teach",
+          "actual": "char_teach",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Marshall_D._Teach",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "tricorn hat, skull Jolly Roger",
+            "split beard",
+            "fur-trimmed coat",
+            "clover trousers",
+            "pistol"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_pizarro",
+          "file": "char_pizarro.png",
+          "page": 11,
+          "panel": "panel 2",
+          "verdict": "wrong",
+          "claimed": "char_pizarro",
+          "actual": "char_sanjuan_wolf",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Sanjuan_Wolf",
+            "https://onepiece.fandom.com/wiki/Avalo_Pizarro",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "spiky round hair/beard",
+            "round eyes with dark markings",
+            "shirtless broad torso, studded belt",
+            "holding small shop/building, Hachinosu"
+          ],
+          "features_mismatched": [
+            "no white horns on black plates, cat slit eyes, droopy whisker mustache of Pizarro",
+            "no cyan mane/fur coat/crown; Pizarro controls island skull",
+            "spotted waistband is Wolf's studded belt"
+          ],
+          "fix": "Rename char_pizarro.png to char_sanjuan_wolf.png, update index; source a separate Pizarro crop from Hachinosu meeting p10-11. (Paired with char_devon fix: p14 skull IS Pizarro.)"
+        },
+        {
+          "asset": "char_garp",
+          "file": "char_garp.png",
+          "page": 12,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_garp",
+          "actual": "char_garp",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Monkey_D._Garp",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "old weathered/bandaged face, grey beard",
+            "heavy chains around neck/torso",
+            "dialogue about Kuzan / going for the kill"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_kuzan",
+          "file": "char_kuzan.png",
+          "page": 12,
+          "panel": "panel 1, centre silhouette",
+          "verdict": "ok",
+          "claimed": "char_kuzan",
+          "actual": "char_kuzan",
+          "evidence": [
+            "https://one-piecewiki.com/wiki/kuzan/",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "tall slim back-to-viewer silhouette",
+            "long dark trench coat past knees",
+            "line 'WELL, WE CAUGHT GARP' / 'NOW, LEMME HEAR IT, KUZAN'"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_devon",
+          "file": "char_devon.png",
+          "page": 14,
+          "panel": "panel 2",
+          "verdict": "wrong",
+          "claimed": "char_devon",
+          "actual": "char_pizarro",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Shima_Shima_no_Mi",
+            "https://onepiecewiki.org/characters/catarina-devon"
+          ],
+          "features_matched": [
+            "huge stone/tiled skull head with bandage patches",
+            "long arms of island buildings",
+            "grabbing/docking a ship",
+            "injured/docking dialogue"
+          ],
+          "features_mismatched": [
+            "Devon is a tall woman, pigtails, long nose, Inu Inu no Mi \u00e2\u20ac\u201d not a skull/island form",
+            "skull is Pizarro's Shima Shima no Mi Hachinosu form",
+            "Devon is aboard the ship being docked"
+          ],
+          "fix": "Rename to char_pizarro (island/Shima Shima form), keep p14 panel 2 and box; do not overwrite p11 file \u00e2\u20ac\u201d first rename p11 to char_sanjuan_wolf (see above). Also source a separate human-form char_devon crop aboard the ship (p14 panel 2/4)."
+        },
+        {
+          "asset": "char_pudding",
+          "file": "char_pudding.png",
+          "page": 12,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_pudding",
+          "actual": "char_pudding",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Charlotte_Pudding",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "light pigtail hair, bangs covering forehead/third eye",
+            "round eyes, pouting lips, 'HMPH!!'",
+            "held by Teach; sole three-eyed young woman"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_unknown_p12_glasses_man",
+          "file": "char_unknown_p12_glasses_man.png",
+          "page": 12,
+          "panel": "panel 6",
+          "verdict": "wrong",
+          "claimed": "char_unknown_p12_glasses_man",
+          "actual": "char_kuzan",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Kuzan",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "round glasses/sunglasses",
+            "dark bandana, curly chin-length tips",
+            "thin moustache/beard",
+            "hand raising glasses",
+            "'TO BE HONEST...' \u00e2\u20ac\u201d Kuzan reporting Garp survived"
+          ],
+          "features_mismatched": [
+            "labelled unnamed older man, not Kuzan",
+            "head covering is bandana, not hat"
+          ],
+          "fix": "Rename to char_kuzan_p12_front, keep existing char_kuzan back silhouette; update features to round sunglasses, bandana, fanned curly hair, moustache/beard. Page 12 panel 6, front view correct."
+        },
+        {
+          "asset": "char_gartel_street_men",
+          "file": "char_gartel_street_men.png",
+          "page": 6,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "char_gartel_street_men",
+          "actual": "char_gartel_street_men",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "three older men in hats/coats, Gartel street",
+            "anchor tattoo",
+            "bearded pipe-smoker",
+            "white-haired speaker"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_hongo",
+          "file": "char_hongo.png",
+          "page": 6,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_hongo",
+          "actual": "char_hongo",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Hongo",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dirty-blond slicked hair tied back",
+            "lean man, open coat",
+            "holding poison bottle, pointing",
+            "'STRAW HAT LUFFY TAKES THIS WITHIN A MONTH!!'"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_beckman",
+          "file": "char_beckman.png",
+          "page": 9,
+          "panel": "panel 4, right",
+          "verdict": "ok",
+          "claimed": "char_beckman",
+          "actual": "char_beckman",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Benn_Beckman",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "X-shaped scar on temple",
+            "slicked-back hair in profile",
+            "cigarette",
+            "'WHAT'RE YOU SMIRKING ABOUT?' to Shanks"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_laffitte",
+          "file": "char_laffitte.png",
+          "page": 13,
+          "panel": "panel 3, right",
+          "verdict": "ok",
+          "claimed": "char_laffitte",
+          "actual": "char_laffitte",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Laffitte",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "black top hat",
+            "gold hoop earring",
+            "long nose, wide grin, dark lips",
+            "siege dialogue"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_caribou",
+          "file": "char_caribou.png",
+          "page": 14,
+          "panel": "panel 4, right",
+          "verdict": "ok",
+          "claimed": "char_caribou",
+          "actual": "char_caribou",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Caribou",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dark shoulder-length hair, long nose",
+            "wide toothy grin, tongue out",
+            "spotted coat",
+            "'BIG BRO!! BIG SIS!! SAVE ME!!!'"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_chopper",
+          "file": "char_chopper.png",
+          "page": 4,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_chopper",
+          "actual": "char_chopper",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Tony_Tony_Chopper",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "spotted hood with ear flaps",
+            "large reindeer muzzle, downcast face"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_bonney",
+          "file": "char_bonney.png",
+          "page": 4,
+          "panel": "panel 6",
+          "verdict": "ok",
+          "claimed": "char_bonney",
+          "actual": "char_bonney",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Jewelry_Bonney",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long light hair",
+            "youthful face, distinct from Nami",
+            "smiling up; Bonney on Kuma's lap, horizon promise"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_sunny_deck",
+          "file": "loc_sunny_deck.png",
+          "page": 3,
+          "panel": "panel 1",
+          "verdict": "wrong",
+          "claimed": "loc_sunny_deck",
+          "actual": "loc_great_eirik_deck",
+          "evidence": [
+            "https://onepiecewiki.com/wiki/chapter-1126",
+            "https://onepiecewiki.com/wiki/great-eirik"
+          ],
+          "features_matched": [
+            "crowd of laughing horn-helmet giants",
+            "giant holding barrel",
+            "ship rigging, party SFX",
+            "p3 panel 1 wide party"
+          ],
+          "features_mismatched": [
+            "no Sunny features: no sun-god figurehead, striped Sunny sail, Sunny deck",
+            "opening party is aboard the Giant Warrior Pirates' Great Eirik, not the Sunny"
+          ],
+          "fix": "Rename to loc_great_eirik_deck; recrop tighter to main p3 panel 1 only, cutting right-edge panel 2 sliver and bottom-row sliver."
+        },
+        {
+          "asset": "loc_gartel_island",
+          "file": "loc_gartel_island.png",
+          "page": 5,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "loc_gartel_island",
+          "actual": "loc_gartel_island",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Gartel_Island",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "narration 'HERE AT GARTEL ISLAND IN THE NEW WORLD'",
+            "coastal town, pointed roofs, ship offshore",
+            "mountains behind"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_hachinosu",
+          "file": "loc_hachinosu.png",
+          "page": 10,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "loc_hachinosu",
+          "actual": "loc_hachinosu",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Hachinosu",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "sign 'HACHINOSU - PIRATE ISLAND'",
+            "giant cracked skull, bandage patches",
+            "town below, palms, sea"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_umit_shipping_hq",
+          "file": "loc_umit_shipping_hq.png",
+          "page": 13,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "loc_umit_shipping_hq",
+          "actual": "loc_umit_shipping_hq",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "narration 'NAVY UMIT SHIPPING HQ'",
+            "port, cranes, tall ships, pointed roofs",
+            "smoke/fires"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_red_port",
+          "file": "loc_red_port.png",
+          "page": 13,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "loc_red_port",
+          "actual": "loc_red_port",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Laffitte"
+          ],
+          "features_matched": [
+            "dialogue 'RED PORT'S BONDOLAS KEEP BREAKING DOWN'",
+            "domed buildings",
+            "crashing Bondola",
+            "Laffitte at right, not Teach"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_nami_unknown_place",
+          "file": "loc_nami_unknown_place.png",
+          "page": 16,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "loc_nami_unknown_place",
+          "actual": "loc_nami_unknown_place",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "'WHERE IS THIS FOREBODING PLACE?' + CH.1126/END",
+            "chandelier, arched vaulted ceiling",
+            "studded-block walls, barrel, planter"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed. Keep unnamed in index (later sources name it Bigstein Castle; not settled on p16)."
+        },
+        {
+          "asset": "prop_great_eirik",
+          "file": "prop_great_eirik.png",
+          "page": 15,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "prop_great_eirik",
+          "actual": "prop_great_eirik",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "Norse longship bow, horned cow-skull figurehead (not Sunny lion)",
+            "black-and-white striped sail",
+            "shield/wheel-lined hull"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_blackbeard_ship",
+          "file": "prop_blackbeard_ship.png",
+          "page": 14,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "prop_blackbeard_ship",
+          "actual": "prop_blackbeard_ship",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Saber_of_Xebec",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "Blackbeard warship, black sails",
+            "log/barrel hull",
+            "multi-window shiphouse",
+            "Hachinosu skull at left"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_poison_bottle",
+          "file": "prop_poison_bottle.png",
+          "page": 6,
+          "panel": "panel 4, lower inset",
+          "verdict": "ok",
+          "claimed": "prop_poison_bottle",
+          "actual": "prop_poison_bottle",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Hongo"
+          ],
+          "features_matched": [
+            "coffin-shaped bottle, skull-and-crossbones emblem",
+            "held in hand",
+            "Hongo presents poison, p6"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_skull_flag_gartel",
+          "file": "prop_skull_flag_gartel.png",
+          "page": 5,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "prop_skull_flag_gartel",
+          "actual": "prop_skull_flag_gartel",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Gartel_Island",
+            "https://onepiece.fandom.com/wiki/Red_Hair_Pirates"
+          ],
+          "features_matched": [
+            "black skull flag, crossed sabres (Red Hair Jolly Roger)",
+            "burning, flames/smoke"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "shot_s34",
+          "file": "shot_s34.png",
+          "page": 8,
+          "panel": "panel 4",
+          "verdict": "uncertain",
+          "claimed": "shot_s34",
+          "actual": "shot_s34",
+          "evidence": [
+            "https://onepiecewiki.com/wiki/chapter-1126/",
+            "https://onepiecewiki.com/wiki/shanks/"
+          ],
+          "features_matched": [
+            "dialogue 'I WISH I COULDA SEEN LUFFY-SENPAI BECOME PIRATE KING!'",
+            "left: Bartolomeo (wild hair, fangs)",
+            "right: stubbled halftone face, consistent with Shanks"
+          ],
+          "features_mismatched": [
+            "right face uncaptioned; Shanks' triple eye-scars not clearly visible, Shanks vs Beckman unsettled",
+            "panel numbering unverified: top-right strip straddles gutter, could be panel 3; source page-008 missing"
+          ],
+          "fix": "Keep shot-only, do not rename to char_shanks. Confirm panel count/gutter on page-008; renumber/recrop to single panel if needed; assign right face to Shanks only if triple eye-scar visible."
+        },
+        {
+          "asset": "shot_s45",
+          "file": "shot_s45.png",
+          "page": 9,
+          "panel": "panel 6",
+          "verdict": "ok",
+          "claimed": "shot_s45",
+          "actual": "shot_s45",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "narration 'IT IS UNKNOWN IF THERE ARE ANY SURVIVORS.'",
+            "diagonal rifle/staff, large dark hat",
+            "cut off at page edge after Barto Club ship sinking"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_kuma",
+          "file": "char_kuma.png",
+          "page": 4,
+          "panel": "panel 4",
+          "verdict": "uncertain",
+          "claimed": "char_kuma",
+          "actual": "char_kuma",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Bartholomew_Kuma",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "enormous seated figure, large dark long coat, side profile",
+            "holding small child in lap (Bonney, horizon promise)",
+            "'EHEHE' speech bubble"
+          ],
+          "features_mismatched": [
+            "bear-ear hat, glasses, spotted pants/jacket, paw-print hem not discernible",
+            "head partly cut, coat as black silhouette; ID rests on context/companion"
+          ],
+          "fix": "Recrop wider from p4 panel 4 to include full head/hat and spotted pants. Blocked: source page-004 missing from chapters/1126/source/."
+        },
+        {
+          "asset": "char_lilith",
+          "file": "char_lilith.png",
+          "page": 15,
+          "panel": "panel 4, right background",
+          "verdict": "uncertain",
+          "claimed": "char_lilith",
+          "actual": "char_lilith",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Vegapunk/Lilith",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "short wild light hair",
+            "dark hooded jacket",
+            "back view, background scale",
+            "Lilith confirmed among remaining crew on ship"
+          ],
+          "features_mismatched": [
+            "no face, Punk-02 marking, helmet or earpiece visible \u00e2\u20ac\u201d back view only"
+          ],
+          "fix": "Keep as uncertain until full p15 panel 4 inspected at high resolution; do not use as sole mesh reference."
+        },
+        {
+          "asset": "char_yasopp",
+          "file": "char_yasopp.png",
+          "page": 9,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_yasopp",
+          "actual": "char_yasopp",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Yasopp",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "star-patterned cape/coat (unique to Yasopp)",
+            "dreadlocked hair mass",
+            "back view; 'Hey, boss, mind stepping out the way?'"
+          ],
+          "features_mismatched": [
+            "long rifle not visible in crop (cut off); ID does not depend on it"
+          ],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_augur",
+          "file": "char_augur.png",
+          "page": 14,
+          "panel": "panel 4, left",
+          "verdict": "ok",
+          "claimed": "char_augur",
+          "actual": "char_augur",
+          "evidence": [
+            "https://onepiecewiki.org/characters/van-augur",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "broad black hat",
+            "long black cape silhouette",
+            "long rifle Senriku diagonally",
+            "arriving with Devon/Caribou"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_jinbe",
+          "file": "char_jinbe.png",
+          "page": 15,
+          "panel": "panel 4, top-right background",
+          "verdict": "uncertain",
+          "claimed": "char_jinbe",
+          "actual": "char_jinbe",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Jinbe",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dark hair, shouting expression, background right of p15 panel 4",
+            "position consistent with remaining crew incl. Jinbe"
+          ],
+          "features_mismatched": [
+            "no Jinbe features visible: lightning scar, oni eyebrows, bulb nose, fangs, topknot, chin tuft, kimono"
+          ],
+          "fix": "Keep tentative only; inspect full p15 panel 4 at higher resolution or recrop clearer Jinbe if exists. Do not use alone for mesh."
+        },
+        {
+          "asset": "prop_barto_ship",
+          "file": "prop_barto_ship.png",
+          "page": 8,
+          "panel": "panel 9",
+          "verdict": "wrong",
+          "claimed": "prop_barto_ship",
+          "actual": "Barto Club crew on Going Luffy-senpai",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "ship deck/railing behind figures",
+            "Barto Club context; figures not Luffy"
+          ],
+          "features_mismatched": [
+            "no Going Luffy-senpai features: no Luffy-face bow, antler sides, name/marking",
+            "hull occluded; dominant subjects are two crew figures",
+            "straddles panel gutter, cut-off figure at left",
+            "portrait close-up, not claimed wide ship view"
+          ],
+          "fix": "Recrop from p8 panel 9 right of gutter, widened to full hull/bow; if no unoccluded hull in panel 9, drop prop_barto_ship and rename crop to char_barto_crew_panel9."
+        },
+        {
+          "asset": "prop_booze_barrels",
+          "file": "prop_booze_barrels.png",
+          "page": 3,
+          "panel": "panel 4, Nami's barrel",
+          "verdict": "ok",
+          "claimed": "prop_booze_barrels",
+          "actual": "prop_booze_barrels",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "wooden barrel with metal hoops, raised overhead",
+            "p3 panel 4 absinthe party"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_bondola",
+          "file": "prop_bondola.png",
+          "page": 13,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "prop_bondola",
+          "actual": "prop_bondola",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Bondola",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "gondola hull tilted in crash",
+            "central enclosure, propeller starburst",
+            "guide ropes; Red Port Bondolas sabotaged/crashing"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "verdicts": [
+        {
+          "asset": "char_yamato",
+          "file": "char_yamato.png",
+          "page": 1,
+          "panel": "panel 1 (cover)",
+          "verdict": "ok",
+          "claimed": "char_yamato",
+          "actual": "char_yamato",
+          "evidence": [
+            "https://www.escapistmagazine.com/all-one-piece-chapter-1126-spoilers-recap/",
+            "https://onepiece.fandom.com/wiki/Yamato"
+          ],
+          "features_matched": [
+            "Caption 'ONI CHILD YAMATO'",
+            "oni horns",
+            "long wavy hair tied with rods",
+            "seated eating soba"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_some",
+          "file": "char_some.png",
+          "page": 1,
+          "panel": "panel 1 (cover)",
+          "verdict": "ok",
+          "claimed": "char_some",
+          "actual": "char_some",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Some",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "wavy hair in bun",
+            "checkerboard kimono top",
+            "obi/bag strap",
+            "soba-shop waitress, Kuri"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_luffy",
+          "file": "char_luffy.png",
+          "page": 3,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "char_luffy",
+          "actual": "char_luffy",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "black spiky hair",
+            "scar under eye",
+            "squeezed-shut laughing eyes",
+            "hands on giant's belly"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_nami",
+          "file": "char_nami.png",
+          "page": 3,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_nami",
+          "actual": "char_nami",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Nami"
+          ],
+          "features_matched": [
+            "long light hair, centre strand",
+            "cheek bandage",
+            "surprised expression",
+            "adult, not Bonney"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_nami_p16",
+          "file": "char_nami_p16.png",
+          "page": 16,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_nami_p16",
+          "actual": "char_nami_p16",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Nami"
+          ],
+          "features_matched": [
+            "braided hair",
+            "feathered cape, black buckled top",
+            "circle necklace",
+            "sword over shoulder",
+            "studded-block hall"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_usopp",
+          "file": "char_usopp.png",
+          "page": 3,
+          "panel": "panel 4, centre",
+          "verdict": "ok",
+          "claimed": "char_usopp",
+          "actual": "char_usopp",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Usopp",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long nose in profile",
+            "black curly hair",
+            "headphones",
+            "'50' jacket back",
+            "cigarette"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_brook",
+          "file": "char_brook.png",
+          "page": 15,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_brook",
+          "actual": "char_brook",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Brook",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "afro silhouette",
+            "skeleton in black coat",
+            "skull/shark guitar"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_sanji",
+          "file": "char_sanji.png",
+          "page": 3,
+          "panel": "panel 4, middle",
+          "verdict": "uncertain",
+          "claimed": "char_sanji",
+          "actual": "char_sanji",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Sanji",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "blond hair, side profile (view correctly side)",
+            "cigarette, dark coat, barrel",
+            "'strong booze' speaker in sequence"
+          ],
+          "features_mismatched": [
+            "goatee not legible",
+            "checkered waist may belong to neighbour",
+            "neighbours intrude; page-003 missing"
+          ],
+          "fix": "Keep uncertain, view=side. When page-003 restored, confirm barrel-holder is Sanji and tighten box; do not invent a box until then."
+        },
+        {
+          "asset": "char_franky",
+          "file": "char_franky.png",
+          "page": 15,
+          "panel": "panel 4, foreground left",
+          "verdict": "ok",
+          "claimed": "char_franky",
+          "actual": "char_franky",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Franky",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dark hat",
+            "chain necklace",
+            "stitch scars",
+            "oversized iron fist"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_robin",
+          "file": "char_robin.png",
+          "page": 15,
+          "panel": "panel 4, centre",
+          "verdict": "ok",
+          "claimed": "char_robin",
+          "actual": "char_robin",
+          "evidence": [
+            "https://one-piecewiki.com/wiki/nico-robin/",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long dark hair",
+            "black dress",
+            "finger to lips"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_giant_warrior_pirates",
+          "file": "char_giant_warrior_pirates.png",
+          "page": 3,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_giant_warrior_pirates",
+          "actual": "char_giant_warrior_pirates (Oimo left, Kashii right)",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "horn/crested helmets, laughing",
+            "left: light hair, flat nose, chin stubble (Oimo)",
+            "right: dark hair, semi-beard (Kashii)"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_oimo",
+          "file": "char_oimo.png",
+          "page": 3,
+          "panel": "panel 2, left",
+          "verdict": "ok",
+          "claimed": "char_oimo",
+          "actual": "char_oimo",
+          "evidence": [
+            "https://onepiecewiki.org/characters/oimo"
+          ],
+          "features_matched": [
+            "flat/pig-like nose",
+            "light long hair",
+            "chin stubble",
+            "crested helmet"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_kashii",
+          "file": "char_kashii.png",
+          "page": 3,
+          "panel": "panel 2, right",
+          "verdict": "ok",
+          "claimed": "char_kashii",
+          "actual": "char_kashii",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Kashii",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long dark hair",
+            "semi-bearded chin",
+            "horned viking helmet"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_shanks",
+          "file": "char_shanks.png",
+          "page": 6,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_shanks",
+          "actual": "char_shanks",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Shanks",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "light/grey-filled hair in B&W",
+            "beard stubble",
+            "high-collar black coat",
+            "serious profile"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_bartolomeo",
+          "file": "char_bartolomeo.png",
+          "page": 5,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "char_bartolomeo",
+          "actual": "char_bartolomeo",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Bartolomeo",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "caption 'BARTOLOMEO THE CANNIBAL'",
+            "wild light hair, no eyebrows",
+            "sharp fangs, grinning"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_barto_crew",
+          "file": "char_barto_crew.png",
+          "page": 8,
+          "panel": "panel 8",
+          "verdict": "wrong",
+          "claimed": "char_barto_crew",
+          "actual": "char_barto_crew",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://loresquare.com/one-piece/source/chapter/1126"
+          ],
+          "features_matched": [
+            "left horned/sharp-toothed + centre bald neckerchief/dotted vest are Barto Club",
+            "'HE WAS SOFTER THAN I EXPECTED!!'"
+          ],
+          "features_mismatched": [
+            "panel 8 has TWO figures, not three; third bare-chested figure belongs to panel 9",
+            "box extends past divider x~384 into panel 9"
+          ],
+          "fix": "Recrop from page-008 panel 8 to box [0, 1151, 384, 1606], keep asset/view front. Blocked: page-008 missing, Pillow missing."
+        },
+        {
+          "asset": "char_teach",
+          "file": "char_teach.png",
+          "page": 10,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_teach",
+          "actual": "char_teach",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Marshall_D._Teach",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "tricorn hat, skull Jolly Roger",
+            "split beard",
+            "fur-trimmed coat",
+            "clover trousers",
+            "pistol"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_sanjuan_wolf",
+          "file": "char_sanjuan_wolf.png",
+          "page": 11,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_sanjuan_wolf",
+          "actual": "char_sanjuan_wolf",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Sanjuan_Wolf",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "spiky round hair/beard",
+            "round eyes with dark markings",
+            "shirtless broad torso, studded belt",
+            "holding small shop over Hachinosu",
+            "no Pizarro horns/cat eyes/cyan mane"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_garp",
+          "file": "char_garp.png",
+          "page": 12,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_garp",
+          "actual": "char_garp",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Monkey_D._Garp",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "old weathered/bandaged face, grey beard",
+            "heavy chains around neck/torso",
+            "dialogue about Kuzan / going for the kill"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_kuzan",
+          "file": "char_kuzan.png",
+          "page": 12,
+          "panel": "panel 1, centre silhouette",
+          "verdict": "ok",
+          "claimed": "char_kuzan",
+          "actual": "char_kuzan",
+          "evidence": [
+            "https://one-piecewiki.com/wiki/kuzan/",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "tall slim back-to-viewer silhouette",
+            "long dark trench coat past knees",
+            "line 'WELL, WE CAUGHT GARP' / 'NOW, LEMME HEAR IT, KUZAN'"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_pizarro",
+          "file": "char_pizarro.png",
+          "page": 14,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_pizarro",
+          "actual": "char_pizarro",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Shima_Shima_no_Mi",
+            "https://onepiece.fandom.com/wiki/Avalo_Pizarro"
+          ],
+          "features_matched": [
+            "huge tiled skull head with bandage patches",
+            "long island arms docking a ship",
+            "Shima Shima no Mi Hachinosu form"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_pudding",
+          "file": "char_pudding.png",
+          "page": 12,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_pudding",
+          "actual": "char_pudding",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Charlotte_Pudding",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "light pigtail hair, bangs covering forehead/third eye",
+            "round eyes, pouting lips, 'HMPH!!'",
+            "held by Teach; sole three-eyed young woman"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_kuzan_p12_front",
+          "file": "char_kuzan_p12_front.png",
+          "page": 12,
+          "panel": "panel 6",
+          "verdict": "ok",
+          "claimed": "char_kuzan_p12_front",
+          "actual": "char_kuzan_p12_front",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Kuzan",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "round glasses being adjusted",
+            "dark bandana, fanned curly tips",
+            "thin moustache/beard",
+            "'TO BE HONEST...' in Kuzan/Garp sequence"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_gartel_street_men",
+          "file": "char_gartel_street_men.png",
+          "page": 6,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "char_gartel_street_men",
+          "actual": "char_gartel_street_men",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "three older men in hats/coats, Gartel street",
+            "anchor tattoo",
+            "bearded pipe-smoker",
+            "white-haired speaker"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_hongo",
+          "file": "char_hongo.png",
+          "page": 6,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_hongo",
+          "actual": "char_hongo",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Hongo",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dirty-blond slicked hair tied back",
+            "lean man, open coat",
+            "holding poison bottle, pointing",
+            "'STRAW HAT LUFFY TAKES THIS WITHIN A MONTH!!'"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_beckman",
+          "file": "char_beckman.png",
+          "page": 9,
+          "panel": "panel 4, right",
+          "verdict": "ok",
+          "claimed": "char_beckman",
+          "actual": "char_beckman",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Benn_Beckman",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "X-shaped scar on temple",
+            "slicked-back hair in profile",
+            "cigarette",
+            "'WHAT'RE YOU SMIRKING ABOUT?' to Shanks"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_laffitte",
+          "file": "char_laffitte.png",
+          "page": 13,
+          "panel": "panel 3, right",
+          "verdict": "ok",
+          "claimed": "char_laffitte",
+          "actual": "char_laffitte",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Laffitte",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "black top hat",
+            "gold hoop earring",
+            "long nose, wide grin, dark lips",
+            "siege dialogue"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_caribou",
+          "file": "char_caribou.png",
+          "page": 14,
+          "panel": "panel 4, right",
+          "verdict": "ok",
+          "claimed": "char_caribou",
+          "actual": "char_caribou",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Caribou",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dark shoulder-length hair, long nose",
+            "wide toothy grin, tongue out",
+            "spotted coat",
+            "'BIG BRO!! BIG SIS!! SAVE ME!!!'"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_chopper",
+          "file": "char_chopper.png",
+          "page": 4,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_chopper",
+          "actual": "char_chopper",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Tony_Tony_Chopper",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "spotted hood with ear flaps",
+            "large reindeer muzzle, downcast face"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_bonney",
+          "file": "char_bonney.png",
+          "page": 4,
+          "panel": "panel 6",
+          "verdict": "ok",
+          "claimed": "char_bonney",
+          "actual": "char_bonney",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Jewelry_Bonney",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long light hair",
+            "youthful face, distinct from Nami",
+            "smiling up; Bonney on Kuma's lap, horizon promise"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_great_eirik_deck",
+          "file": "loc_great_eirik_deck.png",
+          "page": 3,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "loc_great_eirik_deck",
+          "actual": "loc_great_eirik_deck",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Great_Eirik"
+          ],
+          "features_matched": [
+            "horn-helmet giants partying, barrel, rigging",
+            "Elbaf/duel dialogue",
+            "no Sunny figurehead/sail/deck"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_gartel_island",
+          "file": "loc_gartel_island.png",
+          "page": 5,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "loc_gartel_island",
+          "actual": "loc_gartel_island",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Gartel_Island",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "narration 'HERE AT GARTEL ISLAND IN THE NEW WORLD'",
+            "coastal town, pointed roofs, ship offshore",
+            "mountains behind"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_hachinosu",
+          "file": "loc_hachinosu.png",
+          "page": 10,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "loc_hachinosu",
+          "actual": "loc_hachinosu",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Hachinosu",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "sign 'HACHINOSU - PIRATE ISLAND'",
+            "giant cracked skull, bandage patches",
+            "town below, palms, sea"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_umit_shipping_hq",
+          "file": "loc_umit_shipping_hq.png",
+          "page": 13,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "loc_umit_shipping_hq",
+          "actual": "loc_umit_shipping_hq",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "narration 'NAVY UMIT SHIPPING HQ'",
+            "port, cranes, tall ships, pointed roofs",
+            "smoke/fires"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_red_port",
+          "file": "loc_red_port.png",
+          "page": 13,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "loc_red_port",
+          "actual": "loc_red_port",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Laffitte"
+          ],
+          "features_matched": [
+            "dialogue 'RED PORT'S BONDOLAS KEEP BREAKING DOWN'",
+            "domed buildings",
+            "crashing Bondola",
+            "Laffitte at right, not Teach"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_nami_unknown_place",
+          "file": "loc_nami_unknown_place.png",
+          "page": 16,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "loc_nami_unknown_place",
+          "actual": "loc_nami_unknown_place",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "'WHERE IS THIS FOREBODING PLACE?' + CH.1126/END",
+            "chandelier, arched vaulted ceiling",
+            "studded-block walls, barrel, planter"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed. Keep unnamed in index (later sources name it Bigstein Castle; not settled on p16)."
+        },
+        {
+          "asset": "prop_great_eirik",
+          "file": "prop_great_eirik.png",
+          "page": 15,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "prop_great_eirik",
+          "actual": "prop_great_eirik",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "Norse longship bow, horned cow-skull figurehead (not Sunny lion)",
+            "black-and-white striped sail",
+            "shield/wheel-lined hull"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_blackbeard_ship",
+          "file": "prop_blackbeard_ship.png",
+          "page": 14,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "prop_blackbeard_ship",
+          "actual": "prop_blackbeard_ship",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Saber_of_Xebec",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "Blackbeard warship, black sails",
+            "log/barrel hull",
+            "multi-window shiphouse",
+            "Hachinosu skull at left"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_poison_bottle",
+          "file": "prop_poison_bottle.png",
+          "page": 6,
+          "panel": "panel 4, lower inset",
+          "verdict": "ok",
+          "claimed": "prop_poison_bottle",
+          "actual": "prop_poison_bottle",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Hongo"
+          ],
+          "features_matched": [
+            "coffin-shaped bottle, skull-and-crossbones emblem",
+            "held in hand",
+            "Hongo presents poison, p6"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_skull_flag_gartel",
+          "file": "prop_skull_flag_gartel.png",
+          "page": 5,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "prop_skull_flag_gartel",
+          "actual": "prop_skull_flag_gartel",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Gartel_Island",
+            "https://onepiece.fandom.com/wiki/Red_Hair_Pirates"
+          ],
+          "features_matched": [
+            "black skull flag, crossed sabres (Red Hair Jolly Roger)",
+            "burning, flames/smoke"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "shot_s34",
+          "file": "shot_s34.png",
+          "page": 8,
+          "panel": "panel 4",
+          "verdict": "uncertain",
+          "claimed": "shot_s34",
+          "actual": "shot_s34",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Shanks"
+          ],
+          "features_matched": [
+            "'I WISH I COULDA SEEN LUFFY-SENPAI BECOME PIRATE KING!'",
+            "left: Bartolomeo",
+            "right: long-haired stubbled face consistent with Shanks"
+          ],
+          "features_mismatched": [
+            "panel 4 vs 3/gutter unconfirmed (page-008 missing)",
+            "Shanks' triple eye-scars not legible"
+          ],
+          "fix": "Keep shot-only, right face unassigned. Restore page-008 to confirm panel and enlarge right face before naming Shanks."
+        },
+        {
+          "asset": "shot_s45",
+          "file": "shot_s45.png",
+          "page": 9,
+          "panel": "panel 6",
+          "verdict": "ok",
+          "claimed": "shot_s45",
+          "actual": "shot_s45",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "narration 'IT IS UNKNOWN IF THERE ARE ANY SURVIVORS.'",
+            "diagonal rifle/staff, large dark hat",
+            "cut off at page edge after Barto Club ship sinking"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_kuma",
+          "file": "char_kuma.png",
+          "page": 4,
+          "panel": "panel 4",
+          "verdict": "uncertain",
+          "claimed": "char_kuma",
+          "actual": "char_kuma",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Bartholomew_Kuma",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "enormous seated figure, dark long coat, side profile",
+            "holding small child (Bonney) in lap",
+            "'EHEHE' bubble"
+          ],
+          "features_mismatched": [
+            "bear-ear hat, glasses, spotted pants not discernible",
+            "head partly cut/obscured"
+          ],
+          "fix": "Pending source: wider recrop page-004 panel 4 (full head/hat + spotted pants); keep uncertain, do not use as sole mesh reference."
+        },
+        {
+          "asset": "char_lilith",
+          "file": "char_lilith.png",
+          "page": 15,
+          "panel": "panel 4, right background",
+          "verdict": "uncertain",
+          "claimed": "char_lilith",
+          "actual": "char_lilith",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Vegapunk/Lilith",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "short wild light hair, dark hooded jacket",
+            "back view, right-background",
+            "Lilith in remaining-crew lineup"
+          ],
+          "features_mismatched": [
+            "no face, Punk-02, helmet, earpiece; bottom truncated"
+          ],
+          "fix": "Keep uncertain; settle with full-resolution p15 panel 4 check; do not use as sole mesh reference."
+        },
+        {
+          "asset": "char_yasopp",
+          "file": "char_yasopp.png",
+          "page": 9,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_yasopp",
+          "actual": "char_yasopp",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Yasopp",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "star-patterned cape/coat (unique to Yasopp)",
+            "dreadlocked hair mass",
+            "back view; 'Hey, boss, mind stepping out the way?'"
+          ],
+          "features_mismatched": [
+            "long rifle not visible in crop (cut off); ID does not depend on it"
+          ],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_augur",
+          "file": "char_augur.png",
+          "page": 14,
+          "panel": "panel 4, left",
+          "verdict": "ok",
+          "claimed": "char_augur",
+          "actual": "char_augur",
+          "evidence": [
+            "https://onepiecewiki.org/characters/van-augur",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "broad black hat",
+            "long black cape silhouette",
+            "long rifle Senriku diagonally",
+            "arriving with Devon/Caribou"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_jinbe",
+          "file": "char_jinbe.png",
+          "page": 15,
+          "panel": "panel 4",
+          "verdict": "uncertain",
+          "claimed": "char_jinbe",
+          "actual": "char_jinbe",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Jinbe",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dark hair, shouting face, top-right background position",
+            "square-patterned garment partly visible"
+          ],
+          "features_mismatched": [
+            "no lightning scar, oni eyebrows, bulb nose, fangs, topknot",
+            "crop includes neighbours, not tight"
+          ],
+          "fix": "Keep tentative/uncertain; restore page-015 panel 4, recrop tighter, confirm Jinbe traits before promoting to ok."
+        },
+        {
+          "asset": "char_barto_crew_panel9",
+          "file": "char_barto_crew_panel9.png",
+          "page": 8,
+          "panel": "panel 9",
+          "verdict": "uncertain",
+          "claimed": "char_barto_crew_panel9",
+          "actual": "char_barto_crew_panel9",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "hat/glasses figure in black vest on ship deck",
+            "not Bartolomeo or Shanks",
+            "hull occluded, confirming crew not ship view"
+          ],
+          "features_mismatched": [
+            "straddles gutter: left ~30% is panel 8 shouting figure",
+            "main figure cut at right/bottom",
+            "unnamed member; Barto Club vs Red Hair not independently settled"
+          ],
+          "fix": "Once page-008 restored, recrop just right of gutter (x~455-465) to x 616, y 1226-1584; confirm hat/glasses figure is panel 9 Barto Club."
+        },
+        {
+          "asset": "prop_booze_barrels",
+          "file": "prop_booze_barrels.png",
+          "page": 3,
+          "panel": "panel 4, Nami's barrel",
+          "verdict": "ok",
+          "claimed": "prop_booze_barrels",
+          "actual": "prop_booze_barrels",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "wooden barrel with metal hoops, raised overhead",
+            "p3 panel 4 absinthe party"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_bondola",
+          "file": "prop_bondola.png",
+          "page": 13,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "prop_bondola",
+          "actual": "prop_bondola",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Bondola",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "gondola hull tilted in crash",
+            "central enclosure, propeller starburst",
+            "guide ropes; Red Port Bondolas sabotaged/crashing"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "verdicts": [
+        {
+          "asset": "char_yamato",
+          "file": "char_yamato.png",
+          "page": 1,
+          "panel": "panel 1 (cover)",
+          "verdict": "ok",
+          "claimed": "char_yamato",
+          "actual": "char_yamato",
+          "evidence": [
+            "https://www.escapistmagazine.com/all-one-piece-chapter-1126-spoilers-recap/",
+            "https://onepiece.fandom.com/wiki/Yamato"
+          ],
+          "features_matched": [
+            "Caption 'ONI CHILD YAMATO'",
+            "oni horns",
+            "long wavy hair tied with rods",
+            "seated eating soba"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_some",
+          "file": "char_some.png",
+          "page": 1,
+          "panel": "panel 1 (cover)",
+          "verdict": "ok",
+          "claimed": "char_some",
+          "actual": "char_some",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Some",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "wavy hair in bun",
+            "checkerboard kimono top",
+            "obi/bag strap",
+            "soba-shop waitress, Kuri"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_luffy",
+          "file": "char_luffy.png",
+          "page": 3,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "char_luffy",
+          "actual": "char_luffy",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "black spiky hair",
+            "scar under eye",
+            "squeezed-shut laughing eyes",
+            "hands on giant's belly"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_nami",
+          "file": "char_nami.png",
+          "page": 3,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_nami",
+          "actual": "char_nami",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Nami"
+          ],
+          "features_matched": [
+            "long light hair, centre strand",
+            "cheek bandage",
+            "surprised expression",
+            "adult, not Bonney"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_nami_p16",
+          "file": "char_nami_p16.png",
+          "page": 16,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_nami_p16",
+          "actual": "char_nami_p16",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Nami"
+          ],
+          "features_matched": [
+            "braided hair",
+            "feathered cape, black buckled top",
+            "circle necklace",
+            "sword over shoulder",
+            "studded-block hall"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_usopp",
+          "file": "char_usopp.png",
+          "page": 3,
+          "panel": "panel 4, centre",
+          "verdict": "ok",
+          "claimed": "char_usopp",
+          "actual": "char_usopp",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Usopp",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long nose in profile",
+            "black curly hair",
+            "headphones",
+            "'50' jacket back",
+            "cigarette"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_brook",
+          "file": "char_brook.png",
+          "page": 15,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_brook",
+          "actual": "char_brook",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Brook",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "afro silhouette",
+            "skeleton in black coat",
+            "skull/shark guitar"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_sanji",
+          "file": "char_sanji.png",
+          "page": 3,
+          "panel": "panel 4, middle",
+          "verdict": "ok",
+          "claimed": "char_sanji",
+          "actual": "char_sanji",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Sanji",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "blond hair in profile, black suit, white collar",
+            "holding striped barrel, 'THIS IS SOME STRONG BOOZE!!' speaker",
+            "tight recrop between Brook and Usopp"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_franky",
+          "file": "char_franky.png",
+          "page": 15,
+          "panel": "panel 4, foreground left",
+          "verdict": "ok",
+          "claimed": "char_franky",
+          "actual": "char_franky",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Franky",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dark hat",
+            "chain necklace",
+            "stitch scars",
+            "oversized iron fist"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_robin",
+          "file": "char_robin.png",
+          "page": 15,
+          "panel": "panel 4, centre",
+          "verdict": "ok",
+          "claimed": "char_robin",
+          "actual": "char_robin",
+          "evidence": [
+            "https://one-piecewiki.com/wiki/nico-robin/",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long dark hair",
+            "black dress",
+            "finger to lips"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_giant_warrior_pirates",
+          "file": "char_giant_warrior_pirates.png",
+          "page": 3,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_giant_warrior_pirates",
+          "actual": "char_giant_warrior_pirates (Oimo left, Kashii right)",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "horn/crested helmets, laughing",
+            "left: light hair, flat nose, chin stubble (Oimo)",
+            "right: dark hair, semi-beard (Kashii)"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_oimo",
+          "file": "char_oimo.png",
+          "page": 3,
+          "panel": "panel 2, left",
+          "verdict": "ok",
+          "claimed": "char_oimo",
+          "actual": "char_oimo",
+          "evidence": [
+            "https://onepiecewiki.org/characters/oimo"
+          ],
+          "features_matched": [
+            "flat/pig-like nose",
+            "light long hair",
+            "chin stubble",
+            "crested helmet"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_kashii",
+          "file": "char_kashii.png",
+          "page": 3,
+          "panel": "panel 2, right",
+          "verdict": "ok",
+          "claimed": "char_kashii",
+          "actual": "char_kashii",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Kashii",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long dark hair",
+            "semi-bearded chin",
+            "horned viking helmet"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_shanks",
+          "file": "char_shanks.png",
+          "page": 6,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_shanks",
+          "actual": "char_shanks",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Shanks",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "light/grey-filled hair in B&W",
+            "beard stubble",
+            "high-collar black coat",
+            "serious profile"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_bartolomeo",
+          "file": "char_bartolomeo.png",
+          "page": 5,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "char_bartolomeo",
+          "actual": "char_bartolomeo",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Bartolomeo",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "caption 'BARTOLOMEO THE CANNIBAL'",
+            "wild light hair, no eyebrows",
+            "sharp fangs, grinning"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_barto_crew",
+          "file": "char_barto_crew.png",
+          "page": 8,
+          "panel": "panel 8",
+          "verdict": "ok",
+          "claimed": "char_barto_crew",
+          "actual": "char_barto_crew",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Barto_Club"
+          ],
+          "features_matched": [
+            "two unnamed Barto Club figures only, panel 9 figure excluded by x=384 trim",
+            "left: long hair, shouting, fangs",
+            "right: neckerchief, dark vest",
+            "'HE WAS SOFTER THAN I EXPECTED!!' fake-poison context"
+          ],
+          "features_mismatched": [
+            "right figure short light hair, not strictly bald; right arm slightly clipped at x=384"
+          ],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_teach",
+          "file": "char_teach.png",
+          "page": 10,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_teach",
+          "actual": "char_teach",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Marshall_D._Teach",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "tricorn hat, skull Jolly Roger",
+            "split beard",
+            "fur-trimmed coat",
+            "clover trousers",
+            "pistol"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_sanjuan_wolf",
+          "file": "char_sanjuan_wolf.png",
+          "page": 11,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_sanjuan_wolf",
+          "actual": "char_sanjuan_wolf",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Sanjuan_Wolf",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "spiky round hair/beard",
+            "round eyes with dark markings",
+            "shirtless broad torso, studded belt",
+            "holding small shop over Hachinosu",
+            "no Pizarro horns/cat eyes/cyan mane"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_garp",
+          "file": "char_garp.png",
+          "page": 12,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_garp",
+          "actual": "char_garp",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Monkey_D._Garp",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "old weathered/bandaged face, grey beard",
+            "heavy chains around neck/torso",
+            "dialogue about Kuzan / going for the kill"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_kuzan",
+          "file": "char_kuzan.png",
+          "page": 12,
+          "panel": "panel 1, centre silhouette",
+          "verdict": "ok",
+          "claimed": "char_kuzan",
+          "actual": "char_kuzan",
+          "evidence": [
+            "https://one-piecewiki.com/wiki/kuzan/",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "tall slim back-to-viewer silhouette",
+            "long dark trench coat past knees",
+            "line 'WELL, WE CAUGHT GARP' / 'NOW, LEMME HEAR IT, KUZAN'"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_pizarro",
+          "file": "char_pizarro.png",
+          "page": 14,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_pizarro",
+          "actual": "char_pizarro",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Shima_Shima_no_Mi",
+            "https://onepiece.fandom.com/wiki/Avalo_Pizarro"
+          ],
+          "features_matched": [
+            "huge tiled skull head with bandage patches",
+            "long island arms docking a ship",
+            "Shima Shima no Mi Hachinosu form"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_pudding",
+          "file": "char_pudding.png",
+          "page": 12,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_pudding",
+          "actual": "char_pudding",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Charlotte_Pudding",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "light pigtail hair, bangs covering forehead/third eye",
+            "round eyes, pouting lips, 'HMPH!!'",
+            "held by Teach; sole three-eyed young woman"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_kuzan_p12_front",
+          "file": "char_kuzan_p12_front.png",
+          "page": 12,
+          "panel": "panel 6",
+          "verdict": "ok",
+          "claimed": "char_kuzan_p12_front",
+          "actual": "char_kuzan_p12_front",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Kuzan",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "round glasses being adjusted",
+            "dark bandana, fanned curly tips",
+            "thin moustache/beard",
+            "'TO BE HONEST...' in Kuzan/Garp sequence"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_gartel_street_men",
+          "file": "char_gartel_street_men.png",
+          "page": 6,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "char_gartel_street_men",
+          "actual": "char_gartel_street_men",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "three older men in hats/coats, Gartel street",
+            "anchor tattoo",
+            "bearded pipe-smoker",
+            "white-haired speaker"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_hongo",
+          "file": "char_hongo.png",
+          "page": 6,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_hongo",
+          "actual": "char_hongo",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Hongo",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dirty-blond slicked hair tied back",
+            "lean man, open coat",
+            "holding poison bottle, pointing",
+            "'STRAW HAT LUFFY TAKES THIS WITHIN A MONTH!!'"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_beckman",
+          "file": "char_beckman.png",
+          "page": 9,
+          "panel": "panel 4, right",
+          "verdict": "ok",
+          "claimed": "char_beckman",
+          "actual": "char_beckman",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Benn_Beckman",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "X-shaped scar on temple",
+            "slicked-back hair in profile",
+            "cigarette",
+            "'WHAT'RE YOU SMIRKING ABOUT?' to Shanks"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_laffitte",
+          "file": "char_laffitte.png",
+          "page": 13,
+          "panel": "panel 3, right",
+          "verdict": "ok",
+          "claimed": "char_laffitte",
+          "actual": "char_laffitte",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Laffitte",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "black top hat",
+            "gold hoop earring",
+            "long nose, wide grin, dark lips",
+            "siege dialogue"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_caribou",
+          "file": "char_caribou.png",
+          "page": 14,
+          "panel": "panel 4, right",
+          "verdict": "ok",
+          "claimed": "char_caribou",
+          "actual": "char_caribou",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Caribou",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dark shoulder-length hair, long nose",
+            "wide toothy grin, tongue out",
+            "spotted coat",
+            "'BIG BRO!! BIG SIS!! SAVE ME!!!'"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_chopper",
+          "file": "char_chopper.png",
+          "page": 4,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "char_chopper",
+          "actual": "char_chopper",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Tony_Tony_Chopper",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "spotted hood with ear flaps",
+            "large reindeer muzzle, downcast face"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_bonney",
+          "file": "char_bonney.png",
+          "page": 4,
+          "panel": "panel 6",
+          "verdict": "ok",
+          "claimed": "char_bonney",
+          "actual": "char_bonney",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Jewelry_Bonney",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "long light hair",
+            "youthful face, distinct from Nami",
+            "smiling up; Bonney on Kuma's lap, horizon promise"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_great_eirik_deck",
+          "file": "loc_great_eirik_deck.png",
+          "page": 3,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "loc_great_eirik_deck",
+          "actual": "loc_great_eirik_deck",
+          "evidence": [
+            "https://onepiecewiki.com/wiki/chapter-1126/",
+            "https://onepiecewiki.com/wiki/great-eirik/"
+          ],
+          "features_matched": [
+            "horn-helmet giants partying, barrel, rigging",
+            "Elbaf/duel dialogue aboard Great Eirik",
+            "recrop [0,0,1440,900] contains only panel 1"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_gartel_island",
+          "file": "loc_gartel_island.png",
+          "page": 5,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "loc_gartel_island",
+          "actual": "loc_gartel_island",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Gartel_Island",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "narration 'HERE AT GARTEL ISLAND IN THE NEW WORLD'",
+            "coastal town, pointed roofs, ship offshore",
+            "mountains behind"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_hachinosu",
+          "file": "loc_hachinosu.png",
+          "page": 10,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "loc_hachinosu",
+          "actual": "loc_hachinosu",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Hachinosu",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "sign 'HACHINOSU - PIRATE ISLAND'",
+            "giant cracked skull, bandage patches",
+            "town below, palms, sea"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_umit_shipping_hq",
+          "file": "loc_umit_shipping_hq.png",
+          "page": 13,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "loc_umit_shipping_hq",
+          "actual": "loc_umit_shipping_hq",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "narration 'NAVY UMIT SHIPPING HQ'",
+            "port, cranes, tall ships, pointed roofs",
+            "smoke/fires"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_red_port",
+          "file": "loc_red_port.png",
+          "page": 13,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "loc_red_port",
+          "actual": "loc_red_port",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Laffitte"
+          ],
+          "features_matched": [
+            "dialogue 'RED PORT'S BONDOLAS KEEP BREAKING DOWN'",
+            "domed buildings",
+            "crashing Bondola",
+            "Laffitte at right, not Teach"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "loc_nami_unknown_place",
+          "file": "loc_nami_unknown_place.png",
+          "page": 16,
+          "panel": "panel 5",
+          "verdict": "ok",
+          "claimed": "loc_nami_unknown_place",
+          "actual": "loc_nami_unknown_place",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "'WHERE IS THIS FOREBODING PLACE?' + CH.1126/END",
+            "chandelier, arched vaulted ceiling",
+            "studded-block walls, barrel, planter"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed. Keep unnamed in index (later sources name it Bigstein Castle; not settled on p16)."
+        },
+        {
+          "asset": "prop_great_eirik",
+          "file": "prop_great_eirik.png",
+          "page": 15,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "prop_great_eirik",
+          "actual": "prop_great_eirik",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "Norse longship bow, horned cow-skull figurehead (not Sunny lion)",
+            "black-and-white striped sail",
+            "shield/wheel-lined hull"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_blackbeard_ship",
+          "file": "prop_blackbeard_ship.png",
+          "page": 14,
+          "panel": "panel 1",
+          "verdict": "ok",
+          "claimed": "prop_blackbeard_ship",
+          "actual": "prop_blackbeard_ship",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Saber_of_Xebec",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "Blackbeard warship, black sails",
+            "log/barrel hull",
+            "multi-window shiphouse",
+            "Hachinosu skull at left"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_poison_bottle",
+          "file": "prop_poison_bottle.png",
+          "page": 6,
+          "panel": "panel 4, lower inset",
+          "verdict": "ok",
+          "claimed": "prop_poison_bottle",
+          "actual": "prop_poison_bottle",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Hongo"
+          ],
+          "features_matched": [
+            "coffin-shaped bottle, skull-and-crossbones emblem",
+            "held in hand",
+            "Hongo presents poison, p6"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_skull_flag_gartel",
+          "file": "prop_skull_flag_gartel.png",
+          "page": 5,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "prop_skull_flag_gartel",
+          "actual": "prop_skull_flag_gartel",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Gartel_Island",
+            "https://onepiece.fandom.com/wiki/Red_Hair_Pirates"
+          ],
+          "features_matched": [
+            "black skull flag, crossed sabres (Red Hair Jolly Roger)",
+            "burning, flames/smoke"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "shot_s34",
+          "file": "shot_s34.png",
+          "page": 8,
+          "panel": "panel 4",
+          "verdict": "ok",
+          "claimed": "shot_s34",
+          "actual": "shot_s34",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Shanks",
+            "https://onepiecewiki.org/chapters/one-piece-1126"
+          ],
+          "features_matched": [
+            "three diagonal scars above eye \u2014 Shanks' trademark",
+            "light hair, stubble",
+            "box starts at gutter, excluding panel-3 Bartolomeo teeth; confirms panel 4"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "shot_s45",
+          "file": "shot_s45.png",
+          "page": 9,
+          "panel": "panel 6",
+          "verdict": "ok",
+          "claimed": "shot_s45",
+          "actual": "shot_s45",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "narration 'IT IS UNKNOWN IF THERE ARE ANY SURVIVORS.'",
+            "diagonal rifle/staff, large dark hat",
+            "cut off at page edge after Barto Club ship sinking"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_kuma",
+          "file": "char_kuma.png",
+          "page": 4,
+          "panel": "panel 4",
+          "verdict": "ok",
+          "claimed": "char_kuma",
+          "actual": "char_kuma",
+          "evidence": [
+            "https://onepiecewiki.org/characters/bartholomew-kuma",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "enormous seated figure, dark long coat, back view",
+            "spotted pants leg, bear-ear/curly hair mass",
+            "Bonney in lap, 'EHEHE' bubble"
+          ],
+          "features_mismatched": [
+            "glasses and chest emblem not visible from back view"
+          ],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_lilith",
+          "file": "char_lilith.png",
+          "page": 15,
+          "panel": "panel 4, right background",
+          "verdict": "ok",
+          "claimed": "char_lilith",
+          "actual": "char_lilith",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Lilith",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "short wild light hair, distinct from long-haired Bonney",
+            "dark hooded coat, back view, Great Eirik panel 4",
+            "tight recrop excludes Bonney"
+          ],
+          "features_mismatched": [
+            "helmet, Punk-02, earpiece, pink jumpsuit not visible in back B&W crop (not contradicted)"
+          ],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_yasopp",
+          "file": "char_yasopp.png",
+          "page": 9,
+          "panel": "panel 2",
+          "verdict": "ok",
+          "claimed": "char_yasopp",
+          "actual": "char_yasopp",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Yasopp",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "star-patterned cape/coat (unique to Yasopp)",
+            "dreadlocked hair mass",
+            "back view; 'Hey, boss, mind stepping out the way?'"
+          ],
+          "features_mismatched": [
+            "long rifle not visible in crop (cut off); ID does not depend on it"
+          ],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_augur",
+          "file": "char_augur.png",
+          "page": 14,
+          "panel": "panel 4, left",
+          "verdict": "ok",
+          "claimed": "char_augur",
+          "actual": "char_augur",
+          "evidence": [
+            "https://onepiecewiki.org/characters/van-augur",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "broad black hat",
+            "long black cape silhouette",
+            "long rifle Senriku diagonally",
+            "arriving with Devon/Caribou"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_jinbe",
+          "file": "char_jinbe.png",
+          "page": 15,
+          "panel": "panel 4, top-right background",
+          "verdict": "uncertain",
+          "claimed": "char_jinbe",
+          "actual": "char_jinbe",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Jinbe",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dark-haired male side profile, top-right background",
+            "rounded/bulbous nose, beard/chin-tuft mass",
+            "tight crop excluding Bonney/Lilith; Jinbe by elimination from remaining crew"
+          ],
+          "features_mismatched": [
+            "lightning scar, oni eyebrows, topknot, fangs, kimono not visible"
+          ],
+          "fix": "Keep uncertain; do not use alone for mesh. Settle with a larger/front Jinbe view or captioned panel showing scar/topknot/fangs."
+        },
+        {
+          "asset": "char_barto_crew_panel9",
+          "file": "char_barto_crew_panel9.png",
+          "page": 8,
+          "panel": "panel 9",
+          "verdict": "ok",
+          "claimed": "char_barto_crew_panel9",
+          "actual": "char_barto_crew_panel9",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126",
+            "https://onepiece.fandom.com/wiki/Barto_Club"
+          ],
+          "features_matched": [
+            "bucket hat full brim, smiling dot eyes, dark vest",
+            "before Going Luffy-senpai hull in panel 9",
+            "distinct from panel 8 goggles figure and Luffy"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_booze_barrels",
+          "file": "prop_booze_barrels.png",
+          "page": 3,
+          "panel": "panel 4, Nami's barrel",
+          "verdict": "ok",
+          "claimed": "prop_booze_barrels",
+          "actual": "prop_booze_barrels",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "wooden barrel with metal hoops, raised overhead",
+            "p3 panel 4 absinthe party"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_bondola",
+          "file": "prop_bondola.png",
+          "page": 13,
+          "panel": "panel 3",
+          "verdict": "ok",
+          "claimed": "prop_bondola",
+          "actual": "prop_bondola",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Bondola",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "gondola hull tilted in crash",
+            "central enclosure, propeller starburst",
+            "guide ropes; Red Port Bondolas sabotaged/crashing"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "char_devon",
+          "file": "char_devon.png",
+          "page": 14,
+          "panel": "panel 4, centre",
+          "verdict": "ok",
+          "claimed": "char_devon",
+          "actual": "char_devon",
+          "evidence": [
+            "https://onepiece.fandom.com/wiki/Catarina_Devon",
+            "https://onepiece.fandom.com/wiki/Chapter_1126"
+          ],
+          "features_matched": [
+            "dark hair in two pigtails, long nose in profile, grin",
+            "ornate patterned coat, sword at waist",
+            "between Augur and Caribou, 'YOU BROUGHT THAT GUY, DIDN'TCHA?'"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        },
+        {
+          "asset": "prop_barto_ship",
+          "file": "prop_barto_ship.png",
+          "page": 8,
+          "panel": "panel 9",
+          "verdict": "ok",
+          "claimed": "prop_barto_ship",
+          "actual": "prop_barto_ship",
+          "evidence": [
+            "https://onepiecewiki.com/wiki/going-luffy-senpai/",
+            "https://onepiece.fandom.com/wiki/Going_Luffy-senpai"
+          ],
+          "features_matched": [
+            "Luffy-face figurehead with arms stretched back",
+            "planked hull, portholes, black lower hull",
+            "under 'BARTO CLUB' lettering, p8 panel 9"
+          ],
+          "features_mismatched": [],
+          "fix": "No fix needed."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": 1126,
+  "status": "in_progress",
+  "round": 1,
+  "verdicts": [
+    {
+      "asset": "char_kuma",
+      "file": "char_kuma.png",
+      "page": 4,
+      "panel": "panel 4",
+      "verdict": "ok",
+      "claimed": "char_kuma",
+      "actual": "char_kuma",
+      "evidence": ["https://onepiece.fandom.com/wiki/Chapter_1126"],
+      "features_matched": ["dark coat", "patterned pants", "seated holding small figure"],
+      "features_mismatched": [],
+      "fix": "No fix needed."
+    }
+  ],
+  "history": []
+}

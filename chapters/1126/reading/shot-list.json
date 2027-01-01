@@ -30,7 +30,7 @@
       "action": "Giants celebrate having re-armed and returned to Elbaf's captains, trading stories of a duel to the death.",
       "assets": [
         "char_giant_warrior_pirates",
-        "loc_sunny_deck",
+        "loc_great_eirik_deck",
         "prop_booze_barrels"
       ],
       "dialogue": "You think a punch is enough to take down these stubborn oafs?",
@@ -84,7 +84,7 @@
         "char_sanji",
         "char_nami",
         "char_robin",
-        "loc_sunny_deck",
+        "loc_great_eirik_deck",
         "prop_booze_barrels"
       ],
       "dialogue": "It's called absinthe: 'The Green Fairy!' \u2026 Careful, there's a chance it'll make you hallucinate!!",
@@ -97,14 +97,14 @@
       "panel": "panel 5",
       "camera": "close_up",
       "duration_hint_s": 3,
-      "blocking": "Nami close-up, long blonde hair, bandage-like mark near her eye, mouth open in surprise.",
-      "action": "Nami asks whether the giants are still fighting and went for new weapons.",
+      "blocking": "Bonney close-up, long light hair, anti-eyebrow marking below her right eye, mouth open in surprise.",
+      "action": "Bonney asks whether the giants are still fighting and went for new weapons.",
       "assets": [
-        "char_nami"
+        "char_bonney_p3"
       ],
       "dialogue": "So you're still fighting?! You went for new weapons?",
       "uncertain": false,
-      "notes": ""
+      "notes": "FIX ROUND 5 (user correction): p3 panel 5 is Bonney, not Nami - golden anti-eyebrow below right eye, long light hair, childish face. Formerly char_nami; now char_bonney_p3. Real Nami is p3 panel 4, right."
     },
     {
       "id": "s07",
@@ -130,7 +130,7 @@
       "blocking": "The Sunny sailing on rough waves, small crew figures aboard, speed lines and clouds.",
       "action": "The giants explain they were still going at it bare-handed; sometimes weapons just break.",
       "assets": [
-        "loc_sunny_deck",
+        "loc_great_eirik_deck",
         "prop_great_eirik"
       ],
       "dialogue": "When we got there, these two were still going at it bare-handed!! Sometimes weapons just break!",
@@ -199,7 +199,7 @@
       "assets": [
         "char_kuma",
         "char_bonney",
-        "loc_sunny_deck"
+        "loc_great_eirik_deck"
       ],
       "dialogue": "EHEHE \u2661",
       "uncertain": false,
@@ -211,14 +211,14 @@
       "panel": "panel 5",
       "camera": "close_up",
       "duration_hint_s": 3,
-      "blocking": "Chopper close-up looking down, wearing his spotted/animal-print hood with ear-like flaps.",
+      "blocking": "Kuma close-up looking down, wearing his spotted cap/hat with bear-ear hair; long protruding chin, face shadowed under the cap.",
       "action": "Quiet reaction beat; the character looks down.",
       "assets": [
-        "char_chopper"
+        "char_kuma_front"
       ],
       "dialogue": "",
       "uncertain": false,
-      "notes": "CORRECTED: spotted hood + ear flaps + muzzle = Chopper."
+      "notes": "FIX ROUND 4 (user correction): p4 panel 5 is Kuma, NOT Chopper - middle of the 3-panel Kuma/Bonney sequence (panel 4 Kuma seated holding Bonney, panel 5 this close-up, panel 6 Bonney smiling up). Use char_kuma_front (close-up), not char_kuma (p4 panel 4 back/side seated)."
     },
     {
       "id": "s14",
@@ -233,7 +233,7 @@
       ],
       "dialogue": "We finally got to reach it together!",
       "uncertain": false,
-      "notes": "CORRECTED: NOT Nami \u2014 Jewelry Bonney with Kuma (web horizon promise). Real Nami is p3 panel 5."
+      "notes": "CORRECTED: NOT Nami - Jewelry Bonney with Kuma (web horizon promise). Real Nami is p3 panel 4, right (char_nami); p3 panel 5 is Bonney (char_bonney_p3)."
     },
     {
       "id": "s15",
@@ -614,7 +614,7 @@
       "action": "A Barto crew member cheers as the crew decide to get as far away as possible; the ship was just left to be.",
       "assets": [
         "prop_barto_ship",
-        "char_barto_crew"
+        "char_barto_crew_panel9"
       ],
       "dialogue": "Let's get as faaar away as possible! Wow!! They just left us be!!",
       "uncertain": true,
@@ -741,7 +741,7 @@
       ],
       "dialogue": "Koby was our ace in the hole, and you're tellin' me he got away?! \u2026 The world is on the brink!!",
       "uncertain": false,
-      "notes": ""
+      "notes": "Fix round 3: left figure confirmed human-form Pizarro (horned helmet, long nose, whisker moustache, 'I'm sowwy, sowwy, Teach!') - no duplicate entry; mesh reference is char_pizarro p14 panel 2 island form."
     },
     {
       "id": "s48",
@@ -767,7 +767,7 @@
       "blocking": "Pizarro, shirtless with spiky hair / beard and a spotted sash, holding a small building / shop in both hands; the skull island behind him, buildings falling.",
       "action": "Teach asks why Moria escaped too; Pizarro asks where the shop goes and tells someone to watch their ass and go to the left.",
       "assets": [
-        "char_pizarro",
+        "char_sanjuan_wolf",
         "loc_hachinosu"
       ],
       "dialogue": "And you let Moria escape, too?! \u2026 Where does this shop go?",
@@ -877,7 +877,7 @@
       "blocking": "An older man in a hat with glasses, hand to his mouth / chin, cropped at the right edge.",
       "action": "He begins: 'To be honest\u2026'",
       "assets": [
-        "char_unknown_p12_glasses_man"
+        "char_kuzan_p12_front"
       ],
       "dialogue": "To be honest\u2026",
       "uncertain": true,
@@ -987,7 +987,7 @@
       "blocking": "Devon, a huge stone / tiled skull-headed creature with long arms, reaching with both hands and grabbing the Blackbeard ship in front of its face.",
       "action": "Devon complains he is injured and docking them is always such a pain; the ship is caught in his grip.",
       "assets": [
-        "char_devon",
+        "char_pizarro",
         "prop_blackbeard_ship",
         "loc_hachinosu"
       ],
@@ -1020,7 +1020,8 @@
       "action": "A captive panics: it is a monster, do not take him \u2014 big bro, big sis, save me \u2014 while the crew tell him to quit jabberin'.",
       "assets": [
         "char_augur",
-        "char_caribou"
+        "char_caribou",
+        "char_devon"
       ],
       "dialogue": "Oh\u2026 Hell nah!!! It's a monster!!! Don't take me!!! Big bro!! Big sis!! Save me!!",
       "uncertain": true,
@@ -1053,7 +1054,7 @@
       "assets": [
         "char_brook",
         "char_giant_warrior_pirates",
-        "loc_sunny_deck"
+        "loc_great_eirik_deck"
       ],
       "dialogue": "Did we all pass out drunk?! What's going on?! I can't see it!! Where's the Sunny gone?!",
       "uncertain": true,
@@ -1080,19 +1081,18 @@
       "panel": "panel 4",
       "camera": "wide",
       "duration_hint_s": 4,
-      "blocking": "Deck: Franky (scarred, hat, chain necklace, fist up) at left; Robin (long dark hair, finger to lips) at centre; background right: Jinbe (uncertain, partly obscured), Bonney (small blonde back turned) and Lilith (child with backpack).",
+      "blocking": "Deck: Franky (scarred, hat, chain necklace, fist up) at left; Robin (long dark hair, finger to lips) at centre; background right: obscured face/fragments only, Bonney (small blonde back turned) and Lilith (child with backpack). No readable Jinbe.",
       "action": "The crew debate whether the fish here are so massive they might have swallowed them, and decide they have to find Luffy before heading to Elbaf.",
       "assets": [
         "char_franky",
         "char_robin",
-        "char_jinbe",
         "char_bonney",
         "char_lilith",
-        "loc_sunny_deck"
+        "loc_great_eirik_deck"
       ],
       "dialogue": "Maybe they were swallowed by a fish. We've got to find them! We can't head to Elbaf like this!!",
       "uncertain": true,
-      "notes": "CORRECTED: Luffy/Nami are gone with the Sunny \u2014 not in this panel. Right background is Jinbe (uncertain, face obscured), Bonney (back) and Lilith (child). Franky/Robin by visual + remaining-crew web list."
+      "notes": "FIX ROUND 5: no readable Jinbe in chapter - obscured background face only, p15 panel 4; char_jinbe dropped (do not invent a character that is not there). CORRECTED: Luffy/Nami are gone with the Sunny - not in this panel. Right background is Bonney (back) and Lilith (child); Franky/Robin by visual + remaining-crew web list."
     },
     {
       "id": "s70",
@@ -1193,8 +1193,8 @@
     {
       "id": "char_nami",
       "kind": "character",
-      "best_reference": "p3, panel 5",
-      "notes": "Face close-up only. Real Nami; p4 panel 6 is Bonney, not Nami."
+      "best_reference": "p3, panel 4, right",
+      "notes": "FIX ROUND 5: adult blonde barrel-holder, light top + shorts, holding barrel overhead. Face partly obscured/turned by barrel, legs truncated at page bottom; uncertain. Robin (dark-haired seated figure) excluded at left."
     },
     {
       "id": "char_usopp",
@@ -1263,6 +1263,12 @@
       "notes": "Two distinct designs in one crop, none named."
     },
     {
+      "id": "char_barto_crew_panel9",
+      "kind": "character",
+      "best_reference": "p8, panel 9",
+      "notes": "Bucket-hat crew member front, ship hull behind. Not Luffy. Unnamed."
+    },
+    {
       "id": "char_teach",
       "kind": "character",
       "best_reference": "p10, panel 2",
@@ -1271,8 +1277,14 @@
     {
       "id": "char_pizarro",
       "kind": "character",
+      "best_reference": "p14, panel 2 (island form)",
+      "notes": "Island (Shima Shima no Mi) form grabbing the ship. Human form also p10 panel 2 (horned helmet, whisker moustache, grabbed by Teach) and p12 panel 1. Previously mis-assigned p11 panel 2 (that is Sanjuan Wolf)."
+    },
+    {
+      "id": "char_sanjuan_wolf",
+      "kind": "character",
       "best_reference": "p11, panel 2",
-      "notes": "Full body."
+      "notes": "Shirtless, spiky hair/beard, holding a small shop. Formerly mislabelled char_pizarro in shot-list s49."
     },
     {
       "id": "char_garp",
@@ -1289,8 +1301,8 @@
     {
       "id": "char_devon",
       "kind": "character",
-      "best_reference": "p14, panel 2",
-      "notes": "Only this one action."
+      "best_reference": "p14, panel 4, centre (human form)",
+      "notes": "Human form: pigtails, long nose, ornate coat. Panel 2 island skull form is Pizarro, not Devon; panel 1 ship deck shows no figure."
     },
     {
       "id": "char_pudding",
@@ -1299,10 +1311,10 @@
       "notes": "Formerly char_three_eyed_girl. Third eye not clearly visible in this crop; identity from web + three-eyed dialogue."
     },
     {
-      "id": "char_unknown_p12_glasses_man",
+      "id": "char_kuzan_p12_front",
       "kind": "character",
       "best_reference": "p12, panel 6",
-      "notes": "Unnamed, head/shoulders only, cropped at right edge."
+      "notes": "Formerly char_unknown_p12_glasses_man (wrong). Round sunglasses, bandana, fanned hair. Head/shoulders only, cropped at right edge."
     },
     {
       "id": "char_gartel_street_men",
@@ -1337,8 +1349,14 @@
     {
       "id": "char_chopper",
       "kind": "character",
+      "best_reference": "p4, panel 1",
+      "notes": "FIX ROUND 4: real Chopper - small figure falling/reclining next to Franky in p4 panel 1, spotted dark hood, front face/muzzle, side ear flaps; antlers NOT legible, uncertain. Former p4 panel 5 best_reference was Kuma (now char_kuma_front)."
+    },
+    {
+      "id": "char_kuma_front",
+      "kind": "character",
       "best_reference": "p4, panel 5",
-      "notes": "Formerly shot_s13 (unknown). Face close-up."
+      "notes": "FIX ROUND 4: renamed from char_chopper (wrong). Front close-up, face looking down/shadowed under spotted bear-ear cap, long protruding chin. Second view alongside char_kuma (p4, panel 4, back/side seated holding Bonney)."
     },
     {
       "id": "char_bonney",
@@ -1347,10 +1365,16 @@
       "notes": "Formerly char_nami (p4 panel 6). Face close-up only."
     },
     {
-      "id": "loc_sunny_deck",
+      "id": "char_bonney_p3",
+      "kind": "character",
+      "best_reference": "p3, panel 5",
+      "notes": "FIX ROUND 5: formerly char_nami (p3 panel 5, wrong). Golden anti-eyebrow below right eye, long light hair, childish face. Second Bonney view alongside char_bonney (p4, panel 6). Face close-up only."
+    },
+    {
+      "id": "loc_great_eirik_deck",
       "kind": "location",
       "best_reference": "p3, panel 1",
-      "notes": "Crowd/SFX, deck geometry is context only."
+      "notes": "Great Eirik deck party (giants crowd). Formerly loc_sunny_deck (wrong). Crowd/SFX, deck geometry is context only."
     },
     {
       "id": "loc_gartel_island",
@@ -1431,16 +1455,10 @@
       "notes": "Silhouette/side only, face not shown. Added."
     },
     {
-      "id": "char_jinbe",
-      "kind": "character",
-      "best_reference": "p15, panel 4, top-right background",
-      "notes": "UNCERTAIN: face partly obscured, identification by elimination only. Do not rely on this alone for mesh."
-    },
-    {
       "id": "prop_barto_ship",
       "kind": "prop",
-      "best_reference": "p8, panel 9",
-      "notes": "Figure in front is a Barto crew member in bucket hat, NOT Luffy. Hull partly occluded."
+      "best_reference": "p8, panel 9 (bow)",
+      "notes": "Least-occluded bow: Luffy-face figurehead + hull. Figure in front is a Barto crew member in bucket hat, NOT Luffy. p8 panel 2 ship tiny; p9 panel 5 ship truncated."
     },
     {
       "id": "prop_booze_barrels",

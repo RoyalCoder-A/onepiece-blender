@@ -12,7 +12,7 @@ blocks. You sculpt messy meshes and feed the result to a video model.
 |---|---|---|---|---|
 | 0 | Intake | agent | `source/pages/page-*.png` | .cbz unpacked, page count confirmed |
 | 1 | Reading | agent (`manga-reader`) | `reading/reading-notes.md`, `reading/shot-list.json` | every shot cites page/panel |
-| 2 | References | agent (`reference-curator`) | `references/*.png`, `references/index.json` | **you approve the crops** |
+| 2 | References | agent (`reference-curator`, then `reference-verifier` ×N) | `references/*.png`, `references/index.json`, `references/verification.json` | verification loop clean (no `wrong` verdicts), then **you approve the crops** |
 | 3 | Messy meshes | **you** | `meshes_in/<asset>_messy.{blend,obj,fbx,glb}` | one mesh per reference |
 | 4 | Rigging | agent (`mesh-rigger`) | `rigged/<asset>_rigged.blend` | `rig_check --require-pass` + stress poses looked at |
 | 5 | Scene | agent (`scene-director`) | `scenes/chNNN_scene.blend`, `renders/low/*.png` | `camera_frame --require-pass` per shot, frames 1/middle/last looked at |

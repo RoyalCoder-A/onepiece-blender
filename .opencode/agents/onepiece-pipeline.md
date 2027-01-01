@@ -14,7 +14,15 @@ Your job is sequencing and gates, not doing every step yourself:
 2. Delegate one stage at a time:
    - intake (.cbz -> PNG pages) -> `onepiece-chapter-intake` skill, directly
    - reading -> `manga-reader` (skill: `onepiece-manga-reading`)
-   - references -> `reference-curator` (skill: `onepiece-reference-crops`)
+   - references -> `reference-curator` (skill: `onepiece-reference-crops`),
+     then the verification loop: spawn up to 16 `reference-verifier`
+     subagents in parallel, one crop per agent, merge verdicts into
+     `references/verification.json`, send only non-`ok` crops back to
+     `reference-curator`, re-verify only the fixed ones — repeat until
+     no `wrong` verdict remains. After each fix round, check coverage:
+     every shot-list asset has a reference and vice versa (a rename
+     that orphans an asset is not a fix). Never present the reference
+     gate before the loop is clean.
    - rigging -> `mesh-rigger` (skills: `onepiece-rigging`, `blender-character-rigging`)
    - scene -> `scene-director` (skills: `onepiece-scene`, `blender-animation`,
      `blender-camera-framing`, `blender-stylized-npr`)

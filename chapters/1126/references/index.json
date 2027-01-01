@@ -68,28 +68,6 @@
       "notes": "Close-up face/hands only; mesh face/expression, not body. NOT p8 panel 9 (that figure is a Barto crew member)."
     },
     {
-      "asset": "char_nami",
-      "file": "char_nami.png",
-      "source": "page-003.png",
-      "page": 3,
-      "panel": "panel 5",
-      "view": "front",
-      "box": [
-        1287,
-        1084,
-        1483,
-        1321
-      ],
-      "source_size": [
-        2200,
-        1634
-      ],
-      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; dialogue 'SO YOU'RE STILL FIGHTING?! YOU WENT FOR NEW WEAPONS?'",
-      "features_matched": "long blonde hair, bandage/plaster on cheek, surprised face",
-      "uncertain": false,
-      "notes": "Face close-up only. Real Nami; p4 panel 6 is Bonney, not Nami."
-    },
-    {
       "asset": "char_nami_p16",
       "file": "char_nami_p16.png",
       "source": "page-016.png",
@@ -161,21 +139,21 @@
       "source": "page-003.png",
       "page": 3,
       "panel": "panel 4, middle",
-      "view": "three_quarter",
+      "view": "side",
       "box": [
-        378,
-        1301,
-        562,
-        1579
+        335,
+        1195,
+        495,
+        1340
       ],
       "source_size": [
         2200,
         1634
       ],
-      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; p3 panel 4 blond man holding barrel, 'YOU TELL HER, USOPP!!'",
-      "features_matched": "blond hair, black coat, holding barrel, sitting",
+      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; p3 panel 4 blond man holding barrel, 'THIS IS SOME STRONG BOOZE!!' bubble above",
+      "features_matched": "blond hair, black suit, holding striped barrel, face in profile looking left; spiral brows, cigarette and goatee NOT legible at this size",
       "uncertain": true,
-      "notes": "Small, blond hair partly obscured by barrel. Added; was missed in draft."
+      "notes": "Fix round 3: recropped tight, final box 335,1195,495,1340 - barrel-holder only, excludes Brook (left), Usopp foreground (right) and the checkered-waist neighbour figure below (bottom 1340). Still uncertain: face small, spiral brows/cigarette/goatee not legible."
     },
     {
       "asset": "char_franky",
@@ -341,17 +319,17 @@
       "box": [
         0,
         1151,
-        508,
+        384,
         1606
       ],
       "source_size": [
         1100,
         1606
       ],
-      "identity_source": "p8 panel 8 dialogue; web Barto Club crew, unnamed",
-      "features_matched": "horned large figure shouting + smaller man behind, patterned tops",
-      "uncertain": false,
-      "notes": "Two distinct designs in one crop, none named."
+      "identity_source": "p8 panel 8 dialogue; web Barto Club crew, unnamed; verification round 2: two figures only",
+      "features_matched": "TWO Barto Club crew figures only: left horned/long-haired shouting, centre bald with neckerchief; panel-9 hat figure and panel-8 goggles/bare-chested figure at x>=385 excluded",
+      "uncertain": true,
+      "notes": "Fix round 3: trimmed to panel 8 only, final box 0,1151,384,1606; gutter at x~445 confirmed. 2 figures in index; bald man's right arm slightly cut by the 384 edge."
     },
     {
       "asset": "char_teach",
@@ -376,8 +354,8 @@
       "notes": "Best full-body view; Pizarro partly in frame at left."
     },
     {
-      "asset": "char_pizarro",
-      "file": "char_pizarro.png",
+      "asset": "char_sanjuan_wolf",
+      "file": "char_sanjuan_wolf.png",
       "source": "page-011.png",
       "page": 11,
       "panel": "panel 2",
@@ -392,10 +370,10 @@
         1100,
         1606
       ],
-      "identity_source": "p10-11 dialogue 'Pizarro'; web Avalo Pizarro",
-      "features_matched": "spiky hair/beard, shirtless, spotted sash, holding small building",
+      "identity_source": "https://onepiece.fandom.com/wiki/Sanjuan_Wolf ; https://onepiece.fandom.com/wiki/Chapter_1126 ; verification round 1: p11 panel 2 figure is Sanjuan Wolf, not Avalo Pizarro (former char_pizarro)",
+      "features_matched": "spiky hair/beard, round eyes with dark markings, shirtless broad torso, studded belt, holding small shop/building, Hachinosu",
       "uncertain": false,
-      "notes": "Full body."
+      "notes": "Fix round 1: renamed from char_pizarro (wrong). Full body. Not Pizarro: no white horns on black plates, cat slit eyes, droopy whisker moustache, cyan mane/fur coat/crown. Keep page/panel/box; no recrop needed."
     },
     {
       "asset": "char_garp",
@@ -442,8 +420,8 @@
       "notes": "Back/silhouette only, no face. Real Kuzan; chained face is Garp."
     },
     {
-      "asset": "char_devon",
-      "file": "char_devon.png",
+      "asset": "char_pizarro",
+      "file": "char_pizarro.png",
       "source": "page-014.png",
       "page": 14,
       "panel": "panel 2",
@@ -458,10 +436,10 @@
         1100,
         1606
       ],
-      "identity_source": "p14 panel 2 dialogue 'Docking you guys is always such a pain'; web Catarina Devon",
-      "features_matched": "huge stone/tiled skull head, long arms, grabbing ship",
+      "identity_source": "https://onepiece.fandom.com/wiki/Shima_Shima_no_Mi ; https://onepiece.fandom.com/wiki/Avalo_Pizarro ; p14 panel 2 dialogue 'Docking you guys is always such a pain' - verification round 1: skull/island figure is Avalo Pizarro in Shima Shima no Mi form, not Catarina Devon",
+      "features_matched": "huge stone/tiled skull head with bandage patches, long arms of island buildings, grabbing/docking a ship, Shima Shima no Mi / Hachinosu island form",
       "uncertain": false,
-      "notes": "Only this one action."
+      "notes": "Fix round 1: renamed from char_devon (wrong) AFTER p11 crop renamed to char_sanjuan_wolf, so names do not clash. Keep page/panel/box. Human-form char_devon is missing - PENDING-SOURCE: look aboard the ship p14 panel 2/4 once pages are back; do not invent a box (no char_devon entry/file yet). Only this island-form action. Fix round 3: p10 panel 2 left figure is human-form Pizarro (horned helmet, long nose, whisker moustache, 'I'm sowwy, sowwy, Teach!') grabbed by Teach - no duplicate entry; this p14 panel 2 island form remains the mesh reference."
     },
     {
       "asset": "char_pudding",
@@ -486,8 +464,8 @@
       "notes": "Formerly char_three_eyed_girl. Third eye not clearly visible in this crop; identity from web + three-eyed dialogue."
     },
     {
-      "asset": "char_unknown_p12_glasses_man",
-      "file": "char_unknown_p12_glasses_man.png",
+      "asset": "char_kuzan_p12_front",
+      "file": "char_kuzan_p12_front.png",
       "source": "page-012.png",
       "page": 12,
       "panel": "panel 6",
@@ -502,10 +480,10 @@
         2200,
         1634
       ],
-      "identity_source": "p12 panel 6 'To be honest...' \u2014 name not captioned",
-      "features_matched": "older man, hat, glasses, beard, hand to mouth",
-      "uncertain": true,
-      "notes": "Unnamed, head/shoulders only, cropped at right edge."
+      "identity_source": "https://onepiece.fandom.com/wiki/Kuzan ; https://onepiece.fandom.com/wiki/Chapter_1126 ; p12 panel 6 'TO BE HONEST...' - Kuzan reporting Garp survived (verification round 1)",
+      "features_matched": "round sunglasses/glasses, dark bandana, fanned curly chin-length hair, thin moustache/beard, hand raising glasses",
+      "uncertain": false,
+      "notes": "Fix round 1: renamed from char_unknown_p12_glasses_man (wrong). Keep page/panel/box/view front. Head/shoulders only, cropped at right edge. Keep existing char_kuzan (p12 panel 1 back silhouette) as a separate entry."
     },
     {
       "asset": "char_gartel_street_men",
@@ -618,28 +596,6 @@
       "notes": "Formerly char_unknown_p14_captive. Face partly cut, identification by web arrival + dialogue."
     },
     {
-      "asset": "char_chopper",
-      "file": "char_chopper.png",
-      "source": "page-004.png",
-      "page": 4,
-      "panel": "panel 5",
-      "view": "front",
-      "box": [
-        433,
-        640,
-        687,
-        1000
-      ],
-      "source_size": [
-        1100,
-        1606
-      ],
-      "identity_source": "web Chopper: spotted hood with ear flaps; p4 panel 5 face looking down",
-      "features_matched": "spotted/animal-print hood, ear flaps, muzzle",
-      "uncertain": false,
-      "notes": "Formerly shot_s13 (unknown). Face close-up."
-    },
-    {
       "asset": "char_bonney",
       "file": "char_bonney.png",
       "source": "page-004.png",
@@ -662,8 +618,8 @@
       "notes": "Formerly char_nami (p4 panel 6). Face close-up only."
     },
     {
-      "asset": "loc_sunny_deck",
-      "file": "loc_sunny_deck.png",
+      "asset": "loc_great_eirik_deck",
+      "file": "loc_great_eirik_deck.png",
       "source": "page-003.png",
       "page": 3,
       "panel": "panel 1",
@@ -671,17 +627,17 @@
       "box": [
         0,
         0,
-        1607,
-        1033
+        1440,
+        900
       ],
       "source_size": [
         2200,
         1634
       ],
-      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; p3 panel 1 Sunny deck party",
-      "features_matched": "deck crowd, horn-helmet giants, barrels, SFX",
+      "identity_source": "https://onepiecewiki.com/wiki/chapter-1126 ; https://onepiecewiki.com/wiki/great-eirik ; verification round 1: p3 panel 1 party is aboard the Great Eirik, not the Sunny",
+      "features_matched": "crowd of laughing horn-helmet giants, giant holding barrel, ship rigging, party SFX; no Sunny figurehead, striped Sunny sail, or Sunny deck",
       "uncertain": false,
-      "notes": "Crowd/SFX, deck geometry is context only."
+      "notes": "Fix round 3: recropped tighter to main panel 1 only, final box 0,0,1440,900 (right border x~1440, bottom border y~900) - panel-2 sliver at right and bottom-row sliver cut. Crowd/SFX, deck geometry is context only."
     },
     {
       "asset": "loc_gartel_island",
@@ -889,19 +845,19 @@
       "panel": "panel 4",
       "view": "detail",
       "box": [
-        774,
-        0,
+        918,
+        200,
         1100,
-        425
+        420
       ],
       "source_size": [
         1100,
         1606
       ],
-      "identity_source": "p8 panel 4 \u2014 face not captioned",
-      "features_matched": "partial face, stubble, long hair, looking on; Bartolomeo teeth left",
+      "identity_source": "https://onepiecewiki.com/wiki/chapter-1126/ ; https://onepiecewiki.com/wiki/shanks/ ; p8 panel 4",
+      "features_matched": "half face at right, blond hair, stubble, halftone profile, one eye with three diagonal scar lines above it (Shanks' triple eye-scars)",
       "uncertain": true,
-      "notes": "Shot-only, identity not assigned. Right face likely Shanks by context, not confirmed."
+      "notes": "Fix round 3: confirmed panel 4 (not panel 3) - vertical gutter at x~918 separates Barto teeth (panel 3, left) from face (panel 4, right); recropped to single panel 4, final box 918,200,1100,420. Right face assigned to Shanks on triple eye-scars + blond hair/stubble. Still uncertain: half-face cut at page edge, not captioned. Keep shot-only asset id."
     },
     {
       "asset": "shot_s45",
@@ -931,21 +887,21 @@
       "source": "page-004.png",
       "page": 4,
       "panel": "panel 4",
-      "view": "side",
+      "view": "back",
       "box": [
-        228,
-        669,
-        412,
-        981
+        80,
+        715,
+        432,
+        958
       ],
       "source_size": [
         1100,
         1606
       ],
       "identity_source": "web: Bonney sits on Kuma's lap, horizon promise, p4 panel 4; dialogue 'EHEHE \u2661'",
-      "features_matched": "large dark coat, patterned pants, seated on railing holding small figure",
+      "features_matched": "enormous seated figure, dark long coat, back of head with spotted bear-ear hat, spotted pants leg at lower left, small figure (Bonney) in lap; glasses NOT visible (back/profile head)",
       "uncertain": true,
-      "notes": "Side/back, head partly cut. Kuma holding Bonney; identity from web, not captioned."
+      "notes": "Fix round 3: wider recrop, final box 80,715,432,958 - full head/hat and spotted pants leg now included, head no longer cut. Hat + pants confirmed, glasses not confirmable. Side/back, holding Bonney; identity from web, not captioned."
     },
     {
       "asset": "char_lilith",
@@ -955,41 +911,19 @@
       "panel": "panel 4, right background",
       "view": "back",
       "box": [
-        932,
-        1330,
-        1058,
+        950,
+        1410,
+        1085,
         1606
       ],
       "source_size": [
         1100,
         1606
       ],
-      "identity_source": "web remaining crew p15 includes Lilith; child with backpack right background",
-      "features_matched": "small child, light hair, dark coat/backpack, back view",
+      "identity_source": "web remaining crew p15 includes Lilith; short wild-haired hooded figure, right background, separate from Bonney",
+      "features_matched": "short wild light hair, dark hooded jacket, back view; no face, Punk-02 marking, helmet or earpiece visible; separate from blonde long-haired Bonney back at x~845-925",
       "uncertain": true,
-      "notes": "Back view only, small, truncated at bottom. Added, uncertain."
-    },
-    {
-      "asset": "char_yasopp",
-      "file": "char_yasopp.png",
-      "source": "page-009.png",
-      "page": 9,
-      "panel": "panel 2",
-      "view": "back",
-      "box": [
-        185,
-        139,
-        330,
-        451
-      ],
-      "source_size": [
-        1100,
-        1606
-      ],
-      "identity_source": "web: Yasopp shoots Going Luffy-senpai p9; dialogue 'Hey, boss, mind stepping out the way?'",
-      "features_matched": "back view, star-patterned coat, long rifle held up",
-      "uncertain": true,
-      "notes": "Back only, face not shown. Added."
+      "notes": "Fix round 3: recropped tighter, final box 950,1410,1085,1606. Confirmed separate figure from Bonney (Bonney is the blonde long-hair back to the left). Back view only, truncated at page bottom. Do not use as sole mesh reference."
     },
     {
       "asset": "char_augur",
@@ -1014,48 +948,26 @@
       "notes": "Silhouette/side only, face not shown. Added."
     },
     {
-      "asset": "char_jinbe",
-      "file": "char_jinbe.png",
-      "source": "page-015.png",
-      "page": 15,
-      "panel": "panel 4, top-right background",
-      "view": "front",
-      "box": [
-        808,
-        1163,
-        992,
-        1417
-      ],
-      "source_size": [
-        1100,
-        1606
-      ],
-      "identity_source": "web remaining crew p15 includes Jinbe; face top-right background",
-      "features_matched": "dark hair, spotted hat/face, shouting, behind Robin/giant",
-      "uncertain": true,
-      "notes": "UNCERTAIN: face partly obscured, identification by elimination only. Do not rely on this alone for mesh."
-    },
-    {
-      "asset": "prop_barto_ship",
-      "file": "prop_barto_ship.png",
+      "asset": "char_barto_crew_panel9",
+      "file": "char_barto_crew_panel9.png",
       "source": "page-008.png",
       "page": 8,
       "panel": "panel 9",
-      "view": "wide",
+      "view": "front",
       "box": [
-        384,
-        1226,
-        616,
-        1584
+        460,
+        1220,
+        675,
+        1606
       ],
       "source_size": [
         1100,
         1606
       ],
-      "identity_source": "p8 panel 9 'BARTO CLUB' ship; narration p9 ship sunk",
-      "features_matched": "Barto Club hull, black/white marking, waves; crew figure in front",
+      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; p8 panel 9",
+      "features_matched": "bucket-hat Barto Club crew member front, smiling dot eyes, dark vest, ship hull behind; no glasses - the goggles figure is panel 8, left of the gutter",
       "uncertain": true,
-      "notes": "Figure in front is a Barto crew member in bucket hat, NOT Luffy. Hull partly occluded."
+      "notes": "Fix round 3: recropped right of the vertical gutter (x~455), final box 460,1220,675,1606 (right widened from 616 to include the full hat brim, bottom to page edge). Panel-8 shouting figures excluded. Unnamed crew member, not Luffy."
     },
     {
       "asset": "prop_booze_barrels",
@@ -1100,6 +1012,160 @@
       "features_matched": "small airship/Bondola falling, broken, over domes",
       "uncertain": false,
       "notes": "Small/background, partly broken."
+    },
+    {
+      "asset": "char_devon",
+      "file": "char_devon.png",
+      "source": "page-014.png",
+      "page": 14,
+      "panel": "panel 4, centre",
+      "view": "side",
+      "box": [
+        305,
+        1310,
+        465,
+        1606
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "https://onepiece.fandom.com/wiki/Catarina_Devon ; p14 panel 4 centre, dialogue 'YOU BROUGHT THAT GUY, DIDN'TCHA?'; web: Devon pigtails, long witch-like nose, Inu Inu no Mi",
+      "features_matched": "dark hair in two pigtail masses, long nose in profile, grin, ornate spotted coat, sword at waist, long skirt; between Augur (left silhouette) and Caribou (right)",
+      "uncertain": false,
+      "notes": "NEW fix round 3: human form is panel 4 centre, NOT aboard the ship in panels 1-2 (panel 1 ship deck empty of figures; panel 2 ship is tiny in Pizarro's hands). Island skull form in panel 2 is Pizarro, not Devon. Face small but pigtails + long nose match web."
+    },
+    {
+      "asset": "prop_barto_ship",
+      "file": "prop_barto_ship.png",
+      "source": "page-008.png",
+      "page": 8,
+      "panel": "panel 9",
+      "view": "front",
+      "box": [
+        605,
+        1300,
+        835,
+        1530
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "https://onepiece.fandom.com/wiki/Chapter_1126 ; p8 panel 9; 'BARTO CLUB' lettering in wider panel above bow",
+      "features_matched": "Luffy-face bow figurehead, hull with windows/portholes, ladder bow, black hull, antler-like sides; crew member excluded by starting right of him",
+      "uncertain": false,
+      "notes": "NEW fix round 3: least-occluded hull/bow - p8 panel 9, final box 605,1300,835,1530. p8 panel 2 ship is tiny/distant; p9 panel 5 right-edge ship is truncated with no Barto marking. Bow crop only; wider panel 9 also shows 'BARTO CLUB' lettering and waves."
+    },
+    {
+      "asset": "char_kuma_front",
+      "file": "char_kuma_front.png",
+      "source": "page-004.png",
+      "page": 4,
+      "panel": "panel 5",
+      "view": "front",
+      "box": [
+        433,
+        640,
+        687,
+        1000
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "user correction (FIX ROUND 4) + web Kuma: spotted hat with bear-ear hair, long protruding chin; p4 Kuma/Bonney sequence - panel 4 Kuma seated holding Bonney EHEHE, panel 5 this close-up, panel 6 Bonney smiling up we finally got to reach it together",
+      "features_matched": "spotted cap/hat with bear-ear (black ear loop at left), spotted pattern, long protruding chin looking down, face shadowed under cap",
+      "uncertain": false,
+      "notes": "FIX ROUND 4: renamed from char_chopper (wrong). Front close-up, face looking down/shadowed under cap; keep box 433,640,687,1000. Second view alongside char_kuma (p4 panel 4, back/side seated holding Bonney)."
+    },
+    {
+      "asset": "char_chopper",
+      "file": "char_chopper.png",
+      "source": "page-004.png",
+      "page": 4,
+      "panel": "panel 1",
+      "view": "front",
+      "box": [
+        282,
+        322,
+        392,
+        458
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web Chopper: spotted hood, reindeer antlers / ear flaps, muzzle, short stature; p4 panel 1 party - small figure falling/reclining next to Franky (stitched torso/chain at left edge)",
+      "features_matched": "spotted dark hood with white spots, front face with small nose/muzzle, dark hair tuft, side hood/ear flaps, small scale beside Franky; antlers NOT legible at this size, holding bones/legs kicking",
+      "uncertain": true,
+      "notes": "FIX ROUND 4: real Chopper, replaces p4 panel 5 (that is Kuma, now char_kuma_front). Small/falling, antlers not visible, Franky sliver at left edge; do not use as sole body reference. Scanned p3 panels 1,4 and p4 panels 1-3 - no clearer Chopper."
+    },
+    {
+      "asset": "char_bonney_p3",
+      "file": "char_bonney_p3.png",
+      "source": "page-003.png",
+      "page": 3,
+      "panel": "panel 5",
+      "view": "front",
+      "box": [
+        1287,
+        1084,
+        1483,
+        1321
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "user correction FIX ROUND 5 + web: https://onepiece.fandom.com/wiki/Jewelry_Bonney - golden anti-eyebrow below right eye; p3 panel 5 sequence",
+      "features_matched": "golden anti-eyebrow marking below right eye, long light hair, childish face, bandage/plaster on cheek",
+      "uncertain": false,
+      "notes": "FIX ROUND 5: formerly char_nami (p3 panel 5, wrong - that is Bonney, not Nami). Face close-up only. Second Bonney view alongside char_bonney (p4 panel 6). Keep page 3, panel 5, view front, box 1287,1084,1483,1321."
+    },
+    {
+      "asset": "char_nami",
+      "file": "char_nami.png",
+      "source": "page-003.png",
+      "page": 3,
+      "panel": "panel 4, right",
+      "view": "three_quarter",
+      "box": [
+        910,
+        1285,
+        1040,
+        1634
+      ],
+      "source_size": [
+        2200,
+        1634
+      ],
+      "identity_source": "user correction FIX ROUND 5 + dialogue 'C'MON, NAMI!' / 'TELL HER, USOPP!!' - p3 panel 4 right, adult blonde barrel-holder",
+      "features_matched": "long blonde hair, light top, shorts, holding barrel overhead",
+      "uncertain": true,
+      "notes": "FIX ROUND 5: new real Nami, p3 panel 4 right. Face partly obscured/turned by barrel overhead, legs truncated at page bottom; Robin (dark-haired seated figure) excluded at left, Usopp/Brook neighbours excluded. Do not use alone for face."
+    },
+    {
+      "asset": "char_yasopp",
+      "file": "char_yasopp.png",
+      "source": "page-009.png",
+      "page": 9,
+      "panel": "panel 2",
+      "view": "back",
+      "box": [
+        220,
+        165,
+        398,
+        408
+      ],
+      "source_size": [
+        1100,
+        1606
+      ],
+      "identity_source": "web: Yasopp shoots Going Luffy-senpai p9; dialogue 'Hey, boss, mind stepping out the way?'",
+      "features_matched": "star-patterned cape/coat back, long dark hair (back of head), long rifle held up diagonally, rifle tip included",
+      "uncertain": false,
+      "notes": "FIX ROUND 5: recropped wider, final box 220,165,398,408 - whole back + hair + rifle tip included, Shanks (right neighbour) excluded. Back only, face not shown."
     }
   ]
 }

@@ -18,8 +18,13 @@ ever runs on a different machine.
    agent unpacks the chapter to sorted PNG pages in
    `chapters/NNN/source/pages/` before anything else.
 1. **Read** — agent reads the manga chapter and writes reading notes + a shot list.
-2. **References** — agent crops reference images (one per asset / shot) and shows
-   them to the user. **Stop and wait for approval.**
+2. **References** — agent crops reference images (one per asset / shot),
+   then a verification loop: up to 16 independent `reference-verifier`
+   agents in parallel, one crop each, comparing every crop with online
+   references. Non-`ok` verdicts go back to the extractor to fix, only
+   the fixed crops are re-verified, and the loop repeats until no
+   `wrong` verdict remains. Then agent shows them to the user.
+   **Stop and wait for approval.**
 3. **Messy meshes** — user sculpts one messy mesh per reference and drops it in
    `chapters/NNN/meshes_in/`. **Stop and wait for the meshes.**
 4. **Rig** — agent rigs each mesh in Blender on this machine.
@@ -88,6 +93,9 @@ Update it at every gate; `/status` reads it.
   owns the gates. Use for most work.
 - `manga-reader` — reads a chapter, writes notes + shot list.
 - `reference-curator` — crops references, builds `references/index.json`.
+- `reference-verifier` — checks one crop against online references,
+  returns one `ok`/`wrong`/`uncertain` verdict; spawned ≤16 in parallel
+  by the pipeline lead, one crop per agent.
 - `mesh-rigger` — rigs messy meshes in local Blender.
 - `scene-director` — builds the low-quality manga scene.
 - `qa-reviewer` — checks rigs, framing, renders before a gate passes.

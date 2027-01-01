@@ -1,0 +1,57 @@
+HERMES NOTES - One Piece manga to anime pipeline
+================================================
+Changes found in investigation, to apply in Hermes as well.
+This repo = OpenCode / Blender side. Hermes = comic reference to mesh side.
+
+DONE IN THIS REPO
+-----------------
+1. Pixal3D: single image originally, multi-view now.
+   - Use 4 views: front, left, back, right (90 degrees apart).
+   - Same character, same pose, same scale in all 4 views.
+   - Square images, on black or transparent background.
+   - First view given = front. The mesh is posed to that view.
+   - Paper also tested 2 and 6 views, but 4 is the ComfyUI standard.
+
+2. Triangles fixed by agent (step 1.5 in onepiece-rigging).
+   - Added to: .opencode/skills/onepiece-rigging/SKILL.md
+   - Added to: .opencode/agents/mesh-rigger.md
+   - Generated meshes only: auto_retopo (Quadriflow) -> uv_pack
+     -> bake_maps (basecolor / normal / AO from high-poly source).
+   - Hand-sculpted messy meshes: no retopology. User art untouched.
+
+FOR HERMES TO DO
+----------------
+3. T-pose (user will do this).
+   - Character standing straight, arms out, feet on the ground.
+   - Do not send a seated, close-up, or action-pose mesh.
+
+4. Separate parts - generate each part separately (best way).
+   - Generate body, hair, shirt, hat, weapon as separate Pixal3D runs.
+   - Then line them up in Blender in the T-pose, same scale / height.
+   - Fallback: one full mesh, then split by texture color in Blender
+     (skin / hair / clothes). Edges need cleaning where colors touch.
+   - Only separate what moves differently: hair, hat, long coat,
+     weapon, skirt. A simple shirt can stay joined to the body.
+
+5. Deliverable format.
+   - Files: chapters/NNN/meshes_in/<asset>_pixal.glb
+     (or <asset>_generated.*)
+   - 4-view turnaround in the T-pose, parts separate as above.
+   - Same naming as the reference crop: char_luffy, prop_..., loc_...
+   - The Blender agent can tell a generated mesh by name, or by mesh:
+     one single dense triangle-only mesh.
+
+RULES TO KEEP
+-------------
+- Never invent a design. Anchor in the verified manga crop.
+- Keep the high-poly source. The low retopo copy is for rigging.
+- If a retopo loses the silhouette (fingers, hat, weapon fused),
+  fix it or rig the triangles - a bad retopo is worse than triangles.
+- Low quality is on purpose. The video model adds the detail.
+
+OPEN / NEXT TO DECIDE
+---------------------
+- Handoff: export blocking VIDEO + first/last frame per shot
+  (currently only still frames 1 / middle / last).
+- Lock aspect ratio (e.g. 16:9) before rendering.
+- Animatic with scratch dialogue, then audio / lip-sync / edit stage.
